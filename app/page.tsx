@@ -49,7 +49,7 @@ export default function Home() {
         <p className="muted small">Based on {month}. {abujaNote} Collection costs and savings are not counted.</p>
       </Section>
 
-      <Section title="Who leads the Federal Government?" note="It receives the largest single share.">
+      <Section title="Who leads the Federal Government?" note={`It received ₦${outOf100.federal} of every ₦100 shared in ${month}.`}>
         <div className="lead"><GovernmentOfficialCard id="federal" roles={['President', 'Vice President']} /><Link className="button" href="/federal">See the federal page</Link></div>
       </Section>
 

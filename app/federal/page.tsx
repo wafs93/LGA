@@ -21,7 +21,7 @@ export default function Federal() {
   // The election note removes itself once the vote has passed and the site is rebuilt.
   const vote = new Date() < new Date('2027-01-17')
   return <>
-    <section className="top-band"><div className="wrap"><Breadcrumbs items={[['Home', '/'], ['Federal Government']]} /><h1>Federal Government</h1><p>The largest single share of the money goes here.</p></div></section>
+    <section className="top-band"><div className="wrap"><Breadcrumbs items={[['Home', '/'], ['Federal Government']]} /><h1>Federal Government</h1><p>It pays for the army, federal highways and federal universities.</p></div></section>
     <Section title={`Money received in ${year}`} note={`Before deductions. ${abujaNote}`}>
       <div className="grid three">
         <AllocationCard label={period(latest.national)} value={nairaShort(f.latest)}><Change value={f.change} from={previousMonth(f.series.points)} /></AllocationCard>
