@@ -12,6 +12,7 @@ Live site: https://lga-bice.vercel.app
 - `data/faac/`: one file a month, built from the official reports. `checks.json` says which months passed.
 - `lib/data.ts`: loads the figures and does every calculation. Months that fail their checks are left out.
 - `lib/people.ts`: names of officials. Each needs a source, a link and the date it was checked.
+- `public/people/`: official portraits. Add `federal-president.jpg`, `federal-vice-president.jpg` or `lagos-governor.jpg` and it shows by itself. Use only pictures you have the right to use.
 - `lib/photos.ts`: photos and their credits.
 - `scripts/faac_reader.py`: reads the official PDFs and checks them.
 

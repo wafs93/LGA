@@ -1,3 +1,6 @@
+import fs from 'fs'
+import path from 'path'
+import { slugify } from '@/lib/site'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
@@ -73,10 +76,17 @@ export function AllocationTable({ money, gross, valueName, caption }: { money: M
   )
 }
 
+/** A portrait shows by itself once its file is added, e.g. public/people/federal-president.jpg */
+const portrait = (id: string, role: string) => {
+  const file = `/people/${id.replace('/', '-')}-${slugify(role)}.jpg`
+  return fs.existsSync(path.join(process.cwd(), 'public', file)) ? file : null
+}
+
 export function GovernmentOfficialCard({ id, roles }: { id: string; roles: string[] }) {
   return <ul className="officials">{roles.map(role => {
     const p = people[id]?.find(x => x.role === role)
-    return <li key={role}><span className="label">{role}</span><b>{p ? p.name : 'Not yet confirmed'}</b>
+    const photo = p && portrait(id, role)
+    return <li key={role} className={photo ? 'with-photo' : ''}>{photo && <Image src={photo} alt={p.name} width={72} height={90} />}<span className="label">{role}</span><b>{p ? p.name : 'Not yet confirmed'}</b>
       {p ? <span className="status ok">Checked {p.checked}{p.url && <>. <a href={p.url}>{p.source}</a></>}</span> : <span className="status no">We show a name only after checking a recent source</span>}</li>
   })}</ul>
 }
