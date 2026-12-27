@@ -41,7 +41,7 @@ export default function GlobalSearch({ onGo }: { onGo?: () => void }) {
           if (e.key === 'Escape' && q) { e.preventDefault(); e.stopPropagation(); setQ('') }
         }} />
       <ul id={`${id}-list`} role="listbox" aria-label="Places" hidden={!open || !found.length}>
-        {found.map((p, i) => <li key={p[2]} id={`${id}-${i}`} role="option" aria-selected={i === at} onMouseEnter={() => setAt(i)} onMouseDown={e => { e.preventDefault(); go(p[2]) }}>{p[0]}<span>{p[1]}</span></li>)}
+        {found.map((p, i) => <li key={p[0] + p[2]} id={`${id}-${i}`} role="option" aria-selected={i === at} onMouseEnter={() => setAt(i)} onMouseDown={e => { e.preventDefault(); go(p[2]) }}>{p[0]}<span>{p[1]}</span></li>)}
       </ul>
       {open && !found.length && <p className="empty" role="status">{failed ? 'Search did not load. ' : `Nothing found for “${q.trim()}”. Check the spelling, or try your state. `}<a href="/states">See all states</a></p>}
     </div>

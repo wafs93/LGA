@@ -4,6 +4,7 @@ import Directory from '@/components/Directory'
 import SocialShareCard from '@/components/SocialShareCard'
 import { AllocationCard, AllocationChart, AllocationTable, Breadcrumbs, Change, GovernmentOfficialCard, Photo, Section, SourceAttribution, TransparencyStatus, previousMonth } from '@/components/ui'
 import { findState, latest, monthOf, period, span, states, yearLabel } from '@/lib/data'
+import { lcdas } from '@/lib/lcdas'
 import { naira, nairaShort, percent } from '@/lib/format'
 
 type Props = { params: { slug: string } }
@@ -36,7 +37,7 @@ export default function StatePage({ params }: Props) {
       <GovernmentOfficialCard id={s.slug} roles={fct ? ['FCT Minister'] : ['Governor', 'Deputy Governor']} /><TransparencyStatus id={s.slug} name={s.title} /></div></Section>
     <Photo id={s.slug} className="band" sizes="100vw" />
     <Section id="councils" title={`${s.lgas.length} ${councils}`} note={`${span(s.lgas[0].money.series)}, after deductions.`}>
-      <Directory what={councils} month={monthOf(latest.lgas)} year={latest.lgas.slice(0, 4)} totalName={yearLabel(s.lgas[0].money.series)} items={s.lgas.map(l => ({ name: l.name, href: `/state/${s.slug}/${l.slug}`, latest: l.money.latest, total: l.money.total }))} />
+      <Directory what={councils} month={monthOf(latest.lgas)} year={latest.lgas.slice(0, 4)} totalName={yearLabel(s.lgas[0].money.series)} items={s.lgas.map(l => ({ name: l.name, href: `/state/${s.slug}/${l.slug}`, latest: l.money.latest, total: l.money.total, also: s.slug === 'lagos' ? lcdas[l.slug]?.join(' ') : undefined }))} />
     </Section>
     <Section title="Share this page" tone="paper"><SocialShareCard path={`/state/${s.slug}`} name={s.title} text={`${s.title} received ${naira(s.net.total)} after deductions (${span(s.net.series)}).`} /></Section>
   </>

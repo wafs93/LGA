@@ -1,0 +1,23 @@
+/** Lagos development areas (LCDAs). The federal report does not list them, so search leads to the council they belong to. */
+export const lcdas: Record<string, string[]> = {
+  agege: ['Orile-Agege'],
+  'ajeromi-ifelodun': ['Ifelodun'],
+  alimosho: ['Agbado/Oke-Odo', 'Ayobo-Ipaja', 'Egbe-Idimu', 'Igando-Ikotun', 'Mosan-Okunola'],
+  'amowo-odofin': ['Oriade'],
+  apapa: ['Apapa-Iganmu'],
+  badagry: ['Badagry West', 'Olorunda'],
+  epe: ['Eredo', 'Ikosi-Ejinrin'],
+  'eti-osa': ['Eti-Osa East', 'Ikoyi-Obalende', 'Iru-Victoria Island'],
+  'ibeju-lekki': ['Lekki'],
+  'ifako-ijaye': ['Ojokoro'],
+  ikeja: ['Ojodu', 'Onigbongbo'],
+  ikorodu: ['Igbogbo-Bayeku', 'Ijede', 'Ikorodu North', 'Ikorodu West', 'Imota'],
+  kosofe: ['Agboyi-Ketu', 'Ikosi-Isheri'],
+  'lagos-island': ['Lagos Island East'],
+  'lagos-mainland': ['Yaba'],
+  mushin: ['Odi Olowo-Ojuwoye'],
+  ojo: ['Iba', 'Oto-Awori'],
+  'oshodi-isolo': ['Ejigbo', 'Isolo'],
+  somolu: ['Bariga'],
+  surulere: ['Coker-Aguda', 'Itire-Ikate'],
+}

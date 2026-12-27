@@ -128,3 +128,4 @@ dialog > div { padding: 12px 16px 16px; } .bar { display: flex; justify-content:
 .vote { margin-top: 20px; }
 .caution { border-left: 4px solid var(--gold); background: var(--paper, #F5F4EF); padding: 12px 16px; margin-bottom: 24px; max-width: 760px; }
 .officials .with-photo { position: relative; padding-left: 104px; min-height: 120px; } .officials .with-photo img { position: absolute; left: 16px; top: 14px; width: 72px; height: 90px; object-fit: cover; object-position: top; border-radius: 4px; }
+#lcdas { scroll-margin-top: 90px; }

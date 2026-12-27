@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { nairaShort } from '@/lib/format'
 import { slugify } from '@/lib/site'
 
-export type Item = { name: string; href: string; latest: number; total: number; zone?: string; councils?: number }
+export type Item = { name: string; href: string; latest: number; total: number; zone?: string; councils?: number; also?: string }
 type Sort = 'name' | 'latest' | 'total'
 
 /** Search, sort and list places. Used for all states and for a state's local governments. */
@@ -14,7 +14,7 @@ export default function Directory({ items, zones, what, month, year, totalName, 
   const [zone, setZone] = useState('')
   const [table, setTable] = useState(!views)
   const k = slugify(q)
-  const shown = items.filter(i => slugify(i.name).includes(k) && (!zone || i.zone === zone))
+  const shown = items.filter(i => slugify(`${i.name} ${i.also ?? ''}`).includes(k) && (!zone || i.zone === zone))
     .sort((a, b) => (sort === 'name' ? a.name.localeCompare(b.name) : b[sort] - a[sort]))
   return (
     <div className="directory">

@@ -104,6 +104,10 @@ const lgaKeys = keys.filter(k => k.startsWith(latest.lgas.slice(0, 4)) && checks
 const COMMON: Record<string, string> = {
   'ogun/egbado-north': 'Yewa North (Egbado North)', 'ogun/egbado-south': 'Yewa South (Egbado South)',
   'ogun/shagamu': 'Sagamu', 'ogun/odedah': 'Odeda', 'lagos/amowo-odofin': 'Amuwo-Odofin',
+  'oyo/ifeloju': 'Ibarapa East (Ifeloju)', 'oyo/ifedapo': 'Surulere (Ifedapo)', 'oyo/ori-ire': 'Oriire', 'oyo/orelope': 'Oorelope',
+  'oyo/ogbomosho-north': 'Ogbomoso North', 'oyo/ogbomosho-south': 'Ogbomoso South',
+  'rivers/ahoada': 'Ahoada East', 'rivers/akukutoru': 'Akuku-Toru', 'rivers/asaritoru': 'Asari-Toru', 'rivers/gonaka': 'Gokana',
+  'rivers/obua-odual': 'Abua/Odual', 'rivers/omumma': 'Omuma', 'fct-abuja/abuja-municipal': 'Abuja Municipal (AMAC)',
 }
 
 export const states: State[] = Object.keys(councils).sort().map(key => {
