@@ -1,0 +1,392 @@
+#!/usr/bin/env python3
+"""
+Reads the official OAGF FAAC disbursement PDFs and checks every figure
+against the totals printed in the same report.
+
+  python scripts/faac_reader.py                 read every PDF in scripts/downloads
+  python scripts/faac_reader.py --download 2026 fetch that year's PDFs first
+
+Output: data/faac/YYYY-MM.json (one file a month) and data/faac/checks.json.
+This script never writes to the database.
+
+"Month" means the month the money was SHARED. The January 2025 report covers
+December 2024 revenue.
+"""
+import argparse
+import json
+import re
+import sys
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+
+import pdfplumber
+
+ROOT = Path(__file__).resolve().parent.parent
+PDF_DIR = ROOT / "scripts" / "downloads"
+OUT_DIR = ROOT / "data" / "faac"
+INDEX_URL = "https://oagf.gov.ng/publications/faac-report/"
+MONTHS = ["january", "february", "march", "april", "may", "june", "july",
+          "august", "september", "october", "november", "december"]
+STATES = ["ABIA", "ADAMAWA", "AKWA IBOM", "ANAMBRA", "BAUCHI", "BAYELSA", "BENUE",
+          "BORNO", "CROSS RIVER", "DELTA", "EBONYI", "EDO", "EKITI", "ENUGU", "GOMBE",
+          "IMO", "JIGAWA", "KADUNA", "KANO", "KATSINA", "KEBBI", "KOGI", "KWARA",
+          "LAGOS", "NASARAWA", "NIGER", "OGUN", "ONDO", "OSUN", "OYO", "PLATEAU",
+          "RIVERS", "SOKOTO", "TARABA", "YOBE", "ZAMFARA"]
+FCT = "FCT ABUJA"
+NUMBER = re.compile(r"^\(?-?[\d,]+(\.\d+)?\)?$")
+
+
+def squash(text):
+    return re.sub(r"[^A-Z0-9]", "", str(text or "").upper())
+
+
+STATE_KEYS = {squash(s): s for s in STATES}
+STATE_KEYS.update({"NASSARAWA": "NASARAWA", "FCT": FCT, "FCTABUJA": FCT, "ABUJA": FCT,
+                   "ABUJAFCT": FCT, "FCTABUJACOUNCILS": FCT})
+
+
+def number(cell):
+    """'6 7,697,005.55' -> Decimal; '-' -> 0; anything else -> None."""
+    text = re.sub(r"\s", "", str(cell or ""))
+    if text in ("-", "(-)"):
+        return Decimal(0)
+    if not NUMBER.match(text):
+        return None
+    try:
+        value = Decimal(text.strip("()").replace(",", ""))
+    except InvalidOperation:
+        return None
+    return -value if text.startswith("(") else value
+
+
+def close(a, b, tolerance=Decimal(2)):
+    return a is not None and b is not None and abs(a - b) <= tolerance
+
+
+def clean(name):
+    return re.sub(r"\s+", " ", str(name)).strip()
+
+
+# ---------------------------------------------------------------- states
+
+HEADINGS = [  # (field, words the heading must contain, words it must not)
+    ("derivation", ["13%", "SHAREOFDERIVATION"], []),
+    ("fx_derivation", ["13%", "EXCHANGEGAIN"], []),
+    ("aug_derivation", ["13%", "AUGMENTATION"], []),
+    ("solid_derivation", ["13%", "SOLIDMINERAL"], []),
+    ("fx_total", ["TOTALEXCHANGEGAIN"], []),
+    ("aug_total", ["TOTALAUGMENTATION"], []),
+    ("solid_total", ["TOTALSOLIDMINERAL"], []),
+    ("fx", ["EXCHANGEGAIN"], ["TOTAL", "13%"]),
+    ("aug", ["AUGMENTATION"], ["TOTAL", "13%"]),
+    ("solid", ["SOLIDMINERAL"], ["TOTAL", "13%"]),
+    ("emtl", ["ELECTRONICMONEY"], []),
+    ("ecology_transfer", ["TRANSFER", "ECOLOGY"], []),
+    ("ecology_net", ["NETSHAREOFECOLOGY"], []),
+    ("ecology", ["TOTALSHAREOFECOLOGY"], []),
+    ("vat_net", ["NETVAT"], []),
+    ("vat_deduction", ["VATDEDUCTION"], []),
+    ("vat", ["GROSSVAT"], []),
+    ("vat", ["VALUEADDEDTAX"], []),
+    ("statutory_net", ["NETSTATUTORY"], []),
+    ("statutory", ["STATUTORYALLOCATION"], ["NET"]),
+    ("total_gross", ["TOTALGROSS"], []),
+    ("total_net", ["TOTALNET"], []),
+    ("statutory_gross_total", ["GROSSTOTAL"], []),
+    ("deduction", ["DEDUCTION"], ["DEBT", "CONTRACT", "OTHER"]),
+]
+# Money shared on top of the usual allocation in some months.
+EXTRAS = ("fx", "aug", "solid")
+
+
+# Some reports print long headings with their lines on top of each other, which
+# shuffles the letters. The letters are all still there, so compare them sorted.
+SHUFFLED = {"".join(sorted(k)): v for k, v in {
+    "ELECTRONICMONEYTRANSFERLEVYEMTL": "emtl",
+    "TOTALSHAREOFECOLOGY": "ecology",
+    "TRANSFEROF50SHAREOFECOLOGYTONDDCHYPPADEC": "ecology_transfer",
+}.items()}
+
+
+def field_for(cell):
+    shuffled = SHUFFLED.get("".join(sorted(squash(cell))))
+    if shuffled:
+        return shuffled
+    heading = re.sub(r"[^A-Z0-9%]", "", str(cell or "").upper())
+    for field, need, avoid in HEADINGS:
+        if all(n in heading for n in need) and not any(a in heading for a in avoid):
+            return field
+    return None
+
+
+def map_columns(header):
+    columns = {}
+    for i, cell in enumerate(header):
+        field = field_for(cell)
+        if field and field not in columns:
+            columns[field] = i
+    return columns
+
+
+def with_totals(values):
+    """Give every row the same <extra>_total field, whichever columns the month used."""
+    for extra in EXTRAS:
+        if f"{extra}_total" not in values:
+            values[f"{extra}_total"] = values.get(extra) or Decimal(0)
+    return values
+
+
+def read_states(pdf):
+    for page in pdf.pages[:4]:
+        for table in page.extract_tables():
+            head = next((i for i, r in enumerate(table)
+                         if any("BENEFICIARIES" in squash(c) for c in r)
+                         and any("DERIVATION" in squash(c) for c in r)), None)
+            if head is None:
+                continue
+            columns = map_columns(table[head])
+            name_col = next(i for i, c in enumerate(table[head]) if "BENEFICIARIES" in squash(c))
+            rows, total = {}, None
+            for row in table[head + 1:]:
+                key = squash(row[name_col])
+                values = with_totals({f: number(row[i]) for f, i in columns.items()})
+                if key in STATE_KEYS and values.get("total_gross") is not None:
+                    rows[STATE_KEYS[key]] = values
+                elif key == "TOTAL":
+                    total = values
+            if rows:
+                return rows, total
+    return {}, None
+
+
+def read_fct(pdf):
+    """FCT is paid from the Federal table (Table II), so it is read separately."""
+    for table in pdf.pages[0].extract_tables():
+        head = next((r for r in table if any(squash(c) == "BENEFICIARIES" for c in r)), None)
+        row = next((r for r in table if any(squash(c) == "FCTABUJA" for c in r)), None)
+        if not head or not row:
+            continue
+        columns = map_columns(head)
+        if "deduction" not in columns:
+            continue  # Table I only repeats the gross figures
+        got = with_totals({f: number(row[i]) for f, i in columns.items()})
+        total = number(row[next(i for i, c in enumerate(head) if squash(c).endswith("TOTAL"))])
+        # Deductions are printed in brackets, so they arrive as negatives.
+        got.update(derivation=Decimal(0), ecology=Decimal(0), vat_net=got["vat"],
+                   total_net=total, total_gross=total - got.pop("deduction"))
+        return got
+    return None
+
+
+# ---------------------------------------------------------------- LGAs
+
+def lga_fields(pdf):
+    """The figure columns of the council table, in order, from its own headings."""
+    for table in pdf.pages[2].extract_tables():
+        for row in table[:4]:
+            names = [i for i, c in enumerate(row) if "LOCALGOVERNMENT" in squash(c)]
+            if names:
+                fields = []
+                for cell in row[names[0] + 1:]:
+                    if not cell:
+                        break
+                    fields.append("total" if "TOTALNET" in squash(cell) else field_for(cell) or squash(cell))
+                    if fields[-1] == "total":
+                        return ["statutory" if f == "statutory_net" else f for f in fields]
+    return None
+
+
+def split_blocks(row):
+    """A row holds one or two councils side by side: a name, then its figures."""
+    row = list(row)
+    for k in range(1, len(row)):
+        spill = re.match(r"^([A-Z]{1,3}) (\d[\d ,]*\.\d\d)$", str(row[k] or ""))
+        if spill and row[k - 1]:  # "IBADAN NORTH EAS" | "T 9 4,284,370.03"
+            row[k - 1] += spill.group(1)
+            row[k] = spill.group(2)
+    blocks, i = [], 0
+    while i < len(row):
+        if row[i] and number(row[i]) is None and re.search("[A-Za-z]", str(row[i])):
+            start, j = i, i + 1
+            while j < len(row) and number(row[j]) is None:
+                if row[j] and re.search("[A-Za-z]", str(row[j])):
+                    start = j
+                j += 1
+            figures = []
+            while j < len(row):
+                value = number(row[j])
+                if value is None and row[j] == "" and figures and j + 1 < len(row) \
+                        and number(row[j + 1]) is not None and "." in row[j + 1]:
+                    value = Decimal(0)  # a cell left blank instead of "-"
+                if value is None:
+                    break
+                figures.append(value)
+                j += 1
+            blocks.append((start, clean(row[start]), figures))
+            i = j
+        else:
+            i += 1
+    return blocks
+
+
+def read_lgas(pdf, width):
+    left, right = [], []
+    for page in pdf.pages[2:]:
+        for table in page.find_tables():
+            # Left names start near x=26-74, right names from x=326.
+            middle = page.width * 0.3
+            content = table.extract()
+            named = {STATE_KEYS[squash(c)] for r in content for c in r[:4] if squash(c) in STATE_KEYS}
+            if len(named) > 25:
+                continue  # the state-by-state summary at the end, not councils
+            for row, data in zip(table.rows, content):
+                for index, name, figures in split_blocks(data):
+                    if len(figures) < width:
+                        continue
+                    cell = row.cells[index]
+                    side = left if (cell[0] if cell else table.bbox[0]) < middle else right
+                    side.append((name, figures[:width]))
+    # The list runs down the left half of every page, then down the right half.
+    result, problems, block = {}, [], []
+    for name, figures in left + right:
+        if "TOTAL" in name.upper():
+            key = squash(re.sub("TOTAL", "", name, flags=re.I))
+            state = STATE_KEYS.get(key)
+            if state:
+                result[state] = {"rows": block, "total": figures}
+                block = []
+            elif key != "GRAND":
+                problems.append(f"unknown total row: {name}")
+        else:
+            block.append((name, figures))
+    if block:
+        problems.append(f"{len(block)} councils after the last state total, first {block[0][0]}")
+    return result, problems
+
+
+# ---------------------------------------------------------------- checks
+
+LGA_COUNTS = dict(zip(STATES, [17, 21, 31, 21, 20, 8, 23, 27, 18, 25, 13, 18, 16, 17, 11, 27, 27,
+                               23, 44, 34, 21, 21, 16, 20, 13, 25, 20, 18, 30, 33, 17, 23, 23, 16,
+                               17, 14]))
+LGA_COUNTS[FCT] = 6
+
+
+def read_report(path):
+    name = path.stem.lower()
+    month = next(i for i, m in enumerate(MONTHS, 1) if m in name)
+    year = int(re.search(r"20\d\d", name).group())
+    key = f"{year}-{month:02d}"
+    problems = []
+    with pdfplumber.open(path) as pdf:
+        cover = re.sub(r"\s+", " ", pdf.pages[0].extract_text() or "")
+        said = re.search(r"Shared\s+in\s+([A-Za-z]+)\W+(20\d\d)?", cover, re.I)
+        if not said or said.group(1).lower() != MONTHS[month - 1]:
+            problems.append(f"cover page month does not match the file name: {said.group(0) if said else 'not found'}")
+        states, total = read_states(pdf)
+        fct = read_fct(pdf)
+        fields = lga_fields(pdf)
+        lgas, lga_problems = read_lgas(pdf, len(fields))
+
+    state_problems, notes = [], []
+    if set(states) - {FCT} != set(STATES):
+        state_problems.append(f"missing states: {sorted(set(STATES) - set(states))}")
+    if not total:
+        state_problems.append("no total row")
+    else:
+        for field, expected in total.items():
+            got = sum((r[field] or Decimal(0)) for r in states.values())
+            if expected == 0 and field.endswith("_derivation") and got > 0:
+                # July 2025 prints "-" here. The combined total beside it still agrees.
+                notes.append(f"{field}: the report leaves this total blank, rows add to {got}")
+            elif not close(got, expected):
+                state_problems.append(f"{field}: rows add to {got}, report says {expected}")
+    for state, r in states.items():
+        parts = sum((r.get(f) or Decimal(0)) for f in
+                    ("statutory", "derivation", "fx_total", "aug_total", "solid_total", "emtl", "ecology", "vat"))
+        if not close(parts, r["total_gross"]):
+            state_problems.append(f"{state}: parts add to {parts}, total is {r['total_gross']}")
+    extra = states.pop(FCT, None)
+    if fct and extra:
+        # March 2025: FCT's solid minerals derivation is listed with the states.
+        for field in ("solid_total", "total_gross", "total_net"):
+            fct[field] += extra[field] or Decimal(0)
+        notes.append(f"FCT includes {extra['total_net']} listed in the states table")
+    if not fct:
+        state_problems.append("FCT row not found")
+
+    out_lgas = {}
+    for state, want in LGA_COUNTS.items():
+        block = lgas.get(state)
+        if not block:
+            lga_problems.append(f"{state}: no councils found")
+            continue
+        rows, report_total = block["rows"], block["total"]
+        if len(rows) != want:
+            lga_problems.append(f"{state}: {len(rows)} councils, expected {want}")
+        for i, field in enumerate(fields):
+            got = sum(f[i] for _, f in rows)
+            if not close(got, report_total[i]):
+                lga_problems.append(f"{state} {field}: rows add to {got}, report says {report_total[i]}")
+        added = [f for f in fields if f not in ("ecology", "ecology_transfer", "total")]
+        for name, figures in rows:
+            values = dict(zip(fields, figures))
+            parts = sum(values[f] for f in added)
+            if not close(parts, values["total"]):
+                lga_problems.append(f"{state}, {name}: parts add to {parts}, total is {values['total']}")
+        out_lgas[state] = [{"name": n, **dict(zip(fields, f))} for n, f in rows]
+
+    if fct:
+        states[FCT] = fct
+    return key, {"month": key, "source": path.name, "states": states, "lgas": out_lgas}, {
+        "states_ok": not (problems or state_problems),
+        "lgas_ok": not (problems or lga_problems),
+        "state_count": len(states), "lga_count": sum(map(len, out_lgas.values())),
+        "notes": notes, "problems": problems + state_problems + lga_problems}
+
+
+def download(year):
+    import requests
+    from bs4 import BeautifulSoup
+    PDF_DIR.mkdir(parents=True, exist_ok=True)
+    found = 0
+    for page in range(1, 9):
+        url = INDEX_URL if page == 1 else f"{INDEX_URL}page/{page}/"
+        response = requests.get(url, timeout=60)
+        if response.status_code != 200:
+            break
+        for a in BeautifulSoup(response.text, "html.parser").find_all("a", href=True):
+            file = a["href"].rsplit("/", 1)[-1]
+            if re.fullmatch(rf"Disbursement-[A-Za-z]+-{year}\.pdf", file):
+                target = PDF_DIR / file
+                if not target.exists():
+                    data = requests.get(a["href"], timeout=180)
+                    data.raise_for_status()
+                    target.write_bytes(data.content)
+                    print("downloaded", file)
+                found += 1
+    if not found:
+        sys.exit(f"No reports found for {year}")
+
+
+def main():
+    args = argparse.ArgumentParser()
+    args.add_argument("--download", type=int, metavar="YEAR")
+    options = args.parse_args()
+    if options.download:
+        download(options.download)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    checks = {}
+    for path in PDF_DIR.glob("Disbursement-*.pdf"):
+        key, data, check = read_report(path)
+        (OUT_DIR / f"{key}.json").write_text(json.dumps(data, indent=1, default=str) + "\n")
+        checks[key] = check
+        print(key, "states", "PASS" if check["states_ok"] else "FAIL", check["state_count"],
+              "| LGAs", "PASS" if check["lgas_ok"] else "FAIL", check["lga_count"], flush=True)
+        for p in check["problems"][:6]:
+            print("    ", p)
+    (OUT_DIR / "checks.json").write_text(json.dumps(dict(sorted(checks.items())), indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main()

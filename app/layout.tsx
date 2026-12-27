@@ -1,27 +1,25 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
+import Link from 'next/link'
+import { latest } from '@/lib/data'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'NaijaTrack — Follow Every Naira',
-  description: "Nigeria's most advanced government transparency platform. Track FAAC allocations to all 36 states and 774 LGAs.",
-  openGraph: {
-    title: 'NaijaTrack — Follow Every Naira',
-    description: "Track how much Federal Government sends to your state and LGA every month.",
-  }
+  metadataBase: new URL('https://lga-bice.vercel.app'),
+  title: { default: 'NaijaTrack: see the money your local government received', template: '%s | NaijaTrack' },
+  description: 'See how much public money each Nigerian state and local government receives every month, who runs it, and what is known about the spending.',
+  openGraph: { images: ['/photos/gate.jpg'], siteName: 'NaijaTrack', type: 'website' },
 }
+export const viewport: Viewport = { width: 'device-width', initialScale: 1 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" /></head>
       <body>
-        {children}
-        <footer>
-          <div className="footer-inner">
-            <span className="footer-logo">Naija<span>Track</span></span>
-            <p>Data sourced from <a href="https://oagf.gov.ng" target="_blank" rel="noopener">OAGF</a> and <a href="https://rmafc.gov.ng" target="_blank" rel="noopener">RMAFC</a> monthly FAAC communiqués. Updated automatically each month.</p>
-            <p style={{marginTop: 8}}>Built for Nigerian citizens. <a href="mailto:hello@naijatrack.ng">Contact us</a> · <a href="#">Methodology</a></p>
-          </div>
-        </footer>
+        <p className="note">Figures shown run to {latest}. 2026 figures are being added.</p>
+        <nav><div className="w"><Link href="/">NaijaTrack</Link><Link href="/federal">President</Link><Link href="/states">States</Link><Link href="/about">About</Link></div></nav>
+        <main>{children}</main>
+        <footer><div className="w"><p>Source: monthly reports from the <a href="https://oagf.gov.ng/publications/faac-report/">Office of the Accountant General of the Federation</a>. NaijaTrack is independent and supports no party.</p></div></footer>
       </body>
     </html>
   )

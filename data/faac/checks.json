@@ -1,0 +1,102 @@
+{
+ "2025-01": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-02": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-03": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [
+   "FCT includes 222373875.33 listed in the states table"
+  ],
+  "problems": []
+ },
+ "2025-04": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-05": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-06": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-07": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [
+   "fx_derivation: the report leaves this total blank, rows add to 2502524585.57"
+  ],
+  "problems": []
+ },
+ "2025-08": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-09": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-10": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-11": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2025-12": {
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ }
+}
