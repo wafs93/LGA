@@ -1007,6 +1007,7 @@
     "ecology_net": "8182733.62",
     "vat": "260591176.29",
     "total": "532778294.38",
+    "unsure": true,
     "slug": "yola-north"
    },
    {
@@ -1018,6 +1019,7 @@
     "ecology_net": "7326561.85",
     "vat": "274016124.04",
     "total": "545996478.17",
+    "unsure": true,
     "slug": "lamurde"
    },
    {
@@ -1029,6 +1031,7 @@
     "ecology_net": "7445425.06",
     "vat": "259623195.13",
     "total": "527380471.48",
+    "unsure": true,
     "slug": "madagali"
    },
    {
@@ -1040,6 +1043,7 @@
     "ecology_net": "7289550.44",
     "vat": "285172289.76",
     "total": "590619578.27",
+    "unsure": true,
     "slug": "maiha"
    },
    {
@@ -1051,6 +1055,7 @@
     "ecology_net": "8452390.45",
     "vat": "286496863.47",
     "total": "586122065.43",
+    "unsure": true,
     "slug": "mayo-belwa"
    },
    {
@@ -1062,6 +1067,7 @@
     "ecology_net": "8194091.97",
     "vat": "283918424.99",
     "total": "570871021.34",
+    "unsure": true,
     "slug": "michika"
    },
    {
@@ -1073,6 +1079,7 @@
     "ecology_net": "7819135.31",
     "vat": "270425816.09",
     "total": "539018338.40",
+    "unsure": true,
     "slug": "mubi-north"
    },
    {
@@ -1084,6 +1091,7 @@
     "ecology_net": "7284501.75",
     "vat": "247132093.18",
     "total": "502277651.74",
+    "unsure": true,
     "slug": "mubi-south"
    },
    {
@@ -1095,6 +1103,7 @@
     "ecology_net": "6922877.34",
     "vat": "282697476.47",
     "total": "566653271.29",
+    "unsure": true,
     "slug": "numan"
    },
    {
@@ -1106,6 +1115,7 @@
     "ecology_net": "7842480.33",
     "vat": "309291356.80",
     "total": "664061856.41",
+    "unsure": true,
     "slug": "shelleng"
    },
    {
@@ -1117,6 +1127,7 @@
     "ecology_net": "9871470.44",
     "vat": "223552486.67",
     "total": "534917335.84",
+    "unsure": true,
     "slug": "song"
    },
    {
@@ -1128,6 +1139,7 @@
     "ecology_net": "8457686.95",
     "vat": "312674414.37",
     "total": "608007039.21",
+    "unsure": true,
     "slug": "toungo"
    },
    {
@@ -3036,6 +3048,7 @@
     "ecology_net": "4772904.98",
     "vat": "307677252.14",
     "total": "599537891.09",
+    "unsure": true,
     "slug": "warri-south"
    },
    {
@@ -3047,6 +3060,7 @@
     "ecology_net": "3927821.10",
     "vat": "408935517.91",
     "total": "749849573.67",
+    "unsure": true,
     "slug": "warri-north"
    },
    {
@@ -4249,6 +4263,7 @@
     "ecology_net": "6775892.34",
     "vat": "262274916.37",
     "total": "505589104.58",
+    "unsure": true,
     "slug": "gagarawa"
    },
    {
@@ -4260,6 +4275,7 @@
     "ecology_net": "6646970.45",
     "vat": "352960365.28",
     "total": "686255544.10",
+    "unsure": true,
     "slug": "buji"
    },
    {
@@ -4271,6 +4287,7 @@
     "ecology_net": "9330521.67",
     "vat": "251926417.55",
     "total": "508518788.37",
+    "unsure": true,
     "slug": "dutse"
    },
    {
@@ -4537,6 +4554,7 @@
     "ecology_net": "4102105.20",
     "vat": "478819833.13",
     "total": "949564503.85",
+    "unsure": true,
     "slug": "kajuru"
    },
    {
@@ -4548,6 +4566,7 @@
     "ecology_net": "6743675.76",
     "vat": "334778994.58",
     "total": "672145572.22",
+    "unsure": true,
     "slug": "igabi"
    },
    {
@@ -4559,6 +4578,7 @@
     "ecology_net": "4517654.44",
     "vat": "311281069.10",
     "total": "598708817.33",
+    "unsure": true,
     "slug": "ikara"
    },
    {
@@ -4570,6 +4590,7 @@
     "ecology_net": "3939385.79",
     "vat": "386475162.12",
     "total": "759135913.44",
+    "unsure": true,
     "slug": "jaba"
    },
    {
@@ -4581,6 +4602,7 @@
     "ecology_net": "5248973.27",
     "vat": "365469117.60",
     "total": "780301447.27",
+    "unsure": true,
     "slug": "jema-a"
    },
    {
@@ -4592,6 +4614,7 @@
     "ecology_net": "5790163.53",
     "vat": "434605404.10",
     "total": "827296798.64",
+    "unsure": true,
     "slug": "kachia"
    },
    {
@@ -4603,6 +4626,7 @@
     "ecology_net": "5469972.66",
     "vat": "461850294.43",
     "total": "883290758.85",
+    "unsure": true,
     "slug": "kaduna-north"
    },
    {
@@ -4614,6 +4638,7 @@
     "ecology_net": "5840051.47",
     "vat": "363438673.50",
     "total": "734100068.86",
+    "unsure": true,
     "slug": "kaduna-south"
    },
    {
@@ -4625,6 +4650,7 @@
     "ecology_net": "5046821.02",
     "vat": "284150166.47",
     "total": "584777910.07",
+    "unsure": true,
     "slug": "kagarko"
    },
    {
@@ -5311,6 +5337,7 @@
     "ecology_net": "7688826.11",
     "vat": "282666819.79",
     "total": "581164382.61",
+    "unsure": true,
     "slug": "dan-musa"
    },
    {
@@ -5322,6 +5349,7 @@
     "ecology_net": "8232425.03",
     "vat": "270453677.17",
     "total": "553710627.70",
+    "unsure": true,
     "slug": "dandume"
    },
    {
@@ -6975,6 +7003,7 @@
     "ecology_net": "5594261.95",
     "vat": "514862790.90",
     "total": "955060639.64",
+    "unsure": true,
     "slug": "remo-north"
    },
    {
@@ -6986,6 +7015,7 @@
     "ecology_net": "12561678.12",
     "vat": "262114254.75",
     "total": "557774304.38",
+    "unsure": true,
     "slug": "ifo"
    },
    {
@@ -6997,6 +7027,7 @@
     "ecology_net": "7475760.50",
     "vat": "368263019.79",
     "total": "704910391.71",
+    "unsure": true,
     "slug": "ijebu-east"
    },
    {
@@ -7008,6 +7039,7 @@
     "ecology_net": "9340231.76",
     "vat": "236170165.30",
     "total": "465782909.26",
+    "unsure": true,
     "slug": "ijebu-north"
    },
    {
@@ -7041,6 +7073,7 @@
     "ecology_net": "5870714.40",
     "vat": "245059377.66",
     "total": "492081556.98",
+    "unsure": true,
     "slug": "ijebu-north-east"
    },
    {
@@ -7052,6 +7085,7 @@
     "ecology_net": "6749131.75",
     "vat": "286636850.47",
     "total": "545770544.83",
+    "unsure": true,
     "slug": "imeko-afon"
    },
    {
@@ -7063,6 +7097,7 @@
     "ecology_net": "7069163.02",
     "vat": "334441587.45",
     "total": "646613750.85",
+    "unsure": true,
     "slug": "ipokia"
    },
    {
@@ -7074,6 +7109,7 @@
     "ecology_net": "8571381.42",
     "vat": "261658913.49",
     "total": "532511268.26",
+    "unsure": true,
     "slug": "obafemi-owode"
    },
    {
@@ -7085,6 +7121,7 @@
     "ecology_net": "7195503.52",
     "vat": "272432275.57",
     "total": "520345103.59",
+    "unsure": true,
     "slug": "odedah"
    },
    {
@@ -7096,6 +7133,7 @@
     "ecology_net": "6687472.00",
     "vat": "239401442.45",
     "total": "476310504.16",
+    "unsure": true,
     "slug": "odogbolu"
    },
    {
@@ -7107,6 +7145,7 @@
     "ecology_net": "6352043.11",
     "vat": "231462534.01",
     "total": "440675903.83",
+    "unsure": true,
     "slug": "ogun-waterside"
    },
    {
@@ -7153,6 +7192,7 @@
     "ecology_net": "4471904.28",
     "vat": "255018569.39",
     "total": "502183634.57",
+    "unsure": true,
     "slug": "akoko-south-west"
    },
    {
@@ -7164,6 +7204,7 @@
     "ecology_net": "3316888.13",
     "vat": "344660451.71",
     "total": "661970000.64",
+    "unsure": true,
     "slug": "akoko-south-east"
    },
    {
@@ -7795,6 +7836,7 @@
     "ecology_net": "6633832.61",
     "vat": "340268220.79",
     "total": "589395168.25",
+    "unsure": true,
     "slug": "ido"
    },
    {
@@ -7806,6 +7848,7 @@
     "ecology_net": "9852992.49",
     "vat": "363924631.86",
     "total": "618602493.42",
+    "unsure": true,
     "slug": "saki-west"
    },
    {
@@ -7817,6 +7860,7 @@
     "ecology_net": "6718820.38",
     "vat": "349390285.05",
     "total": "637816334.83",
+    "unsure": true,
     "slug": "ifeloju"
    },
    {
@@ -8015,6 +8059,7 @@
     "ecology_net": "7926140.85",
     "vat": "446783331.35",
     "total": "801569531.11",
+    "unsure": true,
     "slug": "ifedapo"
    }
   ],

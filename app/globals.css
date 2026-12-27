@@ -126,3 +126,4 @@ dialog > div { padding: 12px 16px 16px; } .bar { display: flex; justify-content:
 .prose { max-width: 760px; } .prose h2 { margin-top: 28px; font-size: 21px; } .prose p { margin-top: 8px; } .prose .search { margin-top: 16px; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 .vote { margin-top: 20px; }
+.caution { border-left: 4px solid var(--gold); background: var(--paper, #F5F4EF); padding: 12px 16px; margin-bottom: 24px; max-width: 760px; }

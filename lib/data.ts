@@ -11,10 +11,11 @@ const DIR = path.join(process.cwd(), 'data')
 const read = (...p: string[]) => JSON.parse(fs.readFileSync(path.join(DIR, ...p), 'utf8'))
 
 type Check = { national_ok: boolean; states_ok: boolean; lgas_ok: boolean }
-type Row = Record<string, string | null>
+type Row = { [field: string]: string | null | undefined }
+type LgaRow = Row & { unsure?: any }
 type Tiers = Record<'federal' | 'states' | 'councils' | 'derivation' | 'total', string>
 type Federal = Record<'crf' | 'ecology' | 'stabilization' | 'natural_resources' | 'fct' | 'total', string>
-type Report = { url: string | null; national: { shared: Tiers; federal_net: Federal }; states: Record<string, Row>; lgas: Record<string, Row[]> }
+type Report = { url: string | null; national: { shared: Tiers; federal_net: Federal }; states: Record<string, Row>; lgas: Record<string, LgaRow[]> }
 
 const checks: Record<string, Check> = read('faac', 'checks.json')
 const councils: Record<string, { name: string; slug: string }[]> = read('councils.json')
@@ -90,11 +91,14 @@ export type Money = ReturnType<typeof build>
 
 // ---- places. Amounts are after deductions unless the name says gross.
 
-export type Lga = { name: string; slug: string; money: Money }
+/** unsure: the report seems to have put this council's money on another council's line. */
+export type Lga = { name: string; slug: string; money: Money; unsure: boolean }
 export type State = { name: string; title: string; slug: string; zone: string; net: Money; gross: Money; lgas: Lga[] }
 
 const num = (v: string | null | undefined) => (v === null || v === undefined ? null : Number(v))
 const caps = (s: string) => s.toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCase())
+
+const lgaKeys = keys.filter(k => k.startsWith(latest.lgas.slice(0, 4)) && checks[k].lgas_ok)
 
 export const states: State[] = Object.keys(councils).sort().map(key => {
   const name = key === 'FCT ABUJA' ? 'FCT Abuja' : caps(key)
@@ -104,7 +108,7 @@ export const states: State[] = Object.keys(councils).sort().map(key => {
     net: build('states_ok', latest.states, r => num(r.states[key]?.total_net)),
     gross: build('states_ok', latest.states, r => num(r.states[key]?.total_gross)),
     lgas: councils[key].map(c => ({
-      ...c, money: build('lgas_ok', latest.lgas, r => num(r.lgas[key]?.find(l => l.slug === c.slug)?.total)),
+      ...c, unsure: lgaKeys.some(k => reports[k].lgas[key]?.some(l => l.slug === c.slug && l.unsure)), money: build('lgas_ok', latest.lgas, r => num(r.lgas[key]?.find(l => l.slug === c.slug)?.total)),
     })).sort((a, b) => a.name.localeCompare(b.name)),
   }
 })
@@ -138,3 +142,6 @@ export const federalSplit = (() => {
 })()
 
 export const reportUrl = (key: string) => reports[key]?.url || null
+
+/** From February 2026 the reports list Abuja's VAT with the states. */
+export const abujaNote = latest.national >= '2026-02' ? "Abuja (FCT) is in the federal share, except its VAT, which the report lists with the states." : 'The federal share includes Abuja (FCT).'

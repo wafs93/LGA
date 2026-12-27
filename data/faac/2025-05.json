@@ -8350,6 +8350,7 @@
     "ecology_net": "3611576.26",
     "vat": "177406165.88",
     "total": "381866014.65",
+    "unsure": true,
     "slug": "akoko-south-west"
    },
    {
@@ -8363,6 +8364,7 @@
     "ecology_net": "2678768.08",
     "vat": "243383513.78",
     "total": "494628292.77",
+    "unsure": true,
     "slug": "akoko-south-east"
    },
    {
@@ -9108,6 +9110,7 @@
     "ecology_net": "5357581.66",
     "vat": "243062457.00",
     "total": "444171064.95",
+    "unsure": true,
     "slug": "ido"
    },
    {
@@ -9121,6 +9124,7 @@
     "ecology_net": "7957422.95",
     "vat": "260473818.99",
     "total": "473076674.43",
+    "unsure": true,
     "slug": "saki-west"
    },
    {
@@ -9134,6 +9138,7 @@
     "ecology_net": "5426219.04",
     "vat": "249776390.16",
     "total": "480224102.21",
+    "unsure": true,
     "slug": "ifeloju"
    },
    {
@@ -9368,6 +9373,7 @@
     "ecology_net": "6401268.97",
     "vat": "321458674.52",
     "total": "603862516.34",
+    "unsure": true,
     "slug": "ifedapo"
    }
   ],

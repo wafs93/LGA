@@ -140,7 +140,7 @@ def with_totals(values):
 
 
 def read_states(pdf):
-    for page in pdf.pages[:4]:
+    for page in pdf.pages[:14]:  # usually page 2, but February 2026 has it on page 10
         for table in page.extract_tables():
             head = next((i for i, r in enumerate(table)
                          if any("BENEFICIARIES" in squash(c) for c in r)
@@ -175,7 +175,7 @@ def read_fct(pdf):
         got = with_totals({f: number(row[i]) for f, i in columns.items()})
         total = number(row[next(i for i, c in enumerate(head) if squash(c).endswith("TOTAL"))])
         # Deductions are printed in brackets, so they arrive as negatives.
-        got.update(derivation=Decimal(0), ecology=Decimal(0), vat_net=got["vat"],
+        got.update(derivation=Decimal(0), ecology=Decimal(0), vat_net=got.get("vat"),
                    total_net=total, total_gross=total - got.pop("deduction"))
         return got
     return None
@@ -223,19 +223,22 @@ def read_national(pdf):
 # ---------------------------------------------------------------- LGAs
 
 def lga_fields(pdf):
-    """The figure columns of the council table, in order, from its own headings."""
-    for table in pdf.pages[2].extract_tables():
-        for row in table[:4]:
-            names = [i for i, c in enumerate(row) if "LOCALGOVERNMENT" in squash(c)]
-            if names:
+    """The page where the council tables start, and their figure columns in order.
+    The page differs between reports, so it is found by its headings."""
+    for number_, page in enumerate(pdf.pages[1:8], 1):
+        for table in page.extract_tables():
+            for row in table[:6]:
+                names = [i for i, c in enumerate(row) if "LOCALGOVERNMENT" in squash(c)]
+                if not names or not any("TOTALNET" in squash(c) for c in row):
+                    continue
                 fields = []
                 for cell in row[names[0] + 1:]:
                     if not cell:
                         break
                     fields.append("total" if "TOTALNET" in squash(cell) else field_for(cell) or squash(cell))
                     if fields[-1] == "total":
-                        return ["statutory" if f == "statutory_net" else f for f in fields]
-    return None
+                        return number_, ["statutory" if f == "statutory_net" else f for f in fields]
+    raise ValueError("council table headings not found")
 
 
 def split_blocks(row):
@@ -266,14 +269,20 @@ def split_blocks(row):
                 j += 1
             blocks.append((start, clean(row[start]), figures))
             i = j
+        elif row[i] and number(row[i]) is not None:
+            start, figures = i, []  # figures with no name: a total row left unlabelled
+            while i < len(row) and number(row[i]) is not None:
+                figures.append(number(row[i]))
+                i += 1
+            blocks.append((start, "", figures))
         else:
             i += 1
     return blocks
 
 
-def read_lgas(pdf, width):
+def read_lgas(pdf, start, width):
     left, right = [], []
-    for page in pdf.pages[2:]:
+    for page in pdf.pages[start:]:
         for table in page.find_tables():
             # Left names start near x=26-74, right names from x=326.
             middle = page.width * 0.3
@@ -290,7 +299,18 @@ def read_lgas(pdf, width):
                     side.append((name, figures[:width]))
     # The list runs down the left half of every page, then down the right half.
     result, problems, block = {}, [], []
+    order = list(LGA_COUNTS)
     for name, figures in left + right:
+        # Bauchi's total is printed as "BAUCHI STATE" or with no label at all. It is
+        # accepted as a total only if it equals the councils above it.
+        adds_up = len(block) > 1 and all(close(sum(f[i] for _, f in block), v) for i, v in enumerate(figures))
+        if not name:
+            state = next((s for s in order if s not in result), None)
+            if not adds_up or len(block) != LGA_COUNTS.get(state):
+                continue  # e.g. Kano's part total at the foot of the left half
+            name = f"{state} TOTAL"
+        elif adds_up and STATE_KEYS.get(re.sub("STATE$", "", squash(name))):
+            name = re.sub(r"\s*STATE\s*$", "", name, flags=re.I) + " TOTAL"
         if "TOTAL" in name.upper():
             key = squash(re.sub("TOTAL", "", name, flags=re.I))
             state = STATE_KEYS.get(key)
@@ -304,6 +324,21 @@ def read_lgas(pdf, width):
     if block:
         problems.append(f"{len(block)} councils after the last state total, first {block[0][0]}")
     return result, problems
+
+
+def read_lga_summary(pdf, start, width):
+    """The report prints the council totals a second time, one line a state."""
+    for page in pdf.pages[start:]:
+        for table in page.extract_tables():
+            rows = {}
+            for row in table:
+                i = next((i for i, c in enumerate(row[:4]) if squash(c) in STATE_KEYS), None)
+                figures = [number(c) for c in row[i + 1:i + 1 + width]] if i is not None else []
+                if len(figures) == width and None not in figures:
+                    rows[STATE_KEYS[squash(row[i])]] = figures
+            if len(rows) > 25:
+                return rows
+    return {}
 
 
 # ---------------------------------------------------------------- checks
@@ -348,8 +383,9 @@ def read_report(path):
         states, total = read_states(pdf)
         fct = read_fct(pdf)
         national, national_problems = read_national(pdf)
-        fields = lga_fields(pdf)
-        lgas, lga_problems = read_lgas(pdf, len(fields))
+        start, fields = lga_fields(pdf)
+        lgas, lga_problems = read_lgas(pdf, start, len(fields))
+        summary = read_lga_summary(pdf, start, len(fields))
 
     state_problems, notes = [], []
     if set(states) - {FCT} != set(STATES):
@@ -371,9 +407,10 @@ def read_report(path):
             state_problems.append(f"{state}: parts add to {parts}, total is {r['total_gross']}")
     extra = states.pop(FCT, None)
     if fct and extra:
-        # March 2025: FCT's solid minerals derivation is listed with the states.
-        for field in ("solid_total", "total_gross", "total_net"):
-            fct[field] += extra[field] or Decimal(0)
+        # Some months list part of FCT's money with the states: solid minerals
+        # derivation in March 2025, and VAT from February 2026.
+        for field in ("solid_total", "vat", "vat_net", "total_gross", "total_net"):
+            fct[field] = (fct.get(field) or Decimal(0)) + (extra.get(field) or Decimal(0))
         notes.append(f"FCT includes {extra['total_net']} listed in the states table")
     if not fct:
         state_problems.append("FCT row not found")
@@ -389,7 +426,10 @@ def read_report(path):
             lga_problems.append(f"{state}: {len(rows)} councils, expected {want}")
         for i, field in enumerate(fields):
             got = sum(f[i] for _, f in rows)
-            if not close(got, report_total[i]):
+            again = summary.get(state)
+            if not close(got, report_total[i]) and again and close(got, again[i]):
+                notes.append(f"{state} {field}: the report prints two totals, {report_total[i]} and {again[i]}. The councils add to the second")
+            elif not close(got, report_total[i]):
                 lga_problems.append(f"{state} {field}: rows add to {got}, report says {report_total[i]}")
         added = [f for f in fields if f not in ("ecology", "ecology_transfer", "total")]
         for name, figures in rows:
@@ -398,6 +438,15 @@ def read_report(path):
             if not close(parts, values["total"]):
                 lga_problems.append(f"{state}, {name}: parts add to {parts}, total is {values['total']}")
         out_lgas[state] = [{"name": n, **dict(zip(fields, f))} for n, f in rows]
+
+    # Ecology is a fixed part of the main allocation, so the two should have the same
+    # ratio in every council. Where they do not, the report has printed one of them on
+    # another council's line. The figure is kept as printed and the page says so.
+    ratios = sorted(r["statutory"] / r["ecology"] for rows in out_lgas.values() for r in rows if r.get("ecology"))
+    for rows in out_lgas.values():
+        for r in rows:
+            if r.get("ecology") and abs(r["statutory"] / r["ecology"] / ratios[len(ratios) // 2] - 1) > Decimal("0.01"):
+                r["unsure"] = True
 
     known = json.loads(COUNCILS.read_text())
     for state, rows in out_lgas.items():

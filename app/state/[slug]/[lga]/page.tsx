@@ -29,10 +29,10 @@ export default function LgaPage({ params }: Props) {
       <h1>{l.name}</h1><p>{s.slug === 'fct-abuja' ? 'Area council' : 'Local government'} in <Link href={`/state/${s.slug}`}>{s.title}</Link></p>
       <p className="huge">{naira(m.total)}</p><p>Received, {span(m.series)}, after deductions{m.yearChange !== null && `. ${percent(m.yearChange)} on the same months of ${Number(year) - 1}`}</p>
       <p className="latest"><b>{naira(m.latest)}</b> in {period(latest.lgas)} <Change value={m.change} from={previousMonth(m.series.points)} /></p></div></section>
-    <Section title="Month by month"><div className="split"><AllocationChart money={m} label={l.name} /><AllocationTable money={m} valueName="Received" caption={`${l.name}, ${year}`} /></div><SourceAttribution latestKey={latest.lgas} /></Section>
+    <Section title="Month by month">{l.unsure && <p className="caution"><b>Check this amount with care.</b> The official report seems to have mixed up {l.name} with another council in {s.title}. We show the figure as printed. The state total is not affected. <Link href="/about#mixed">Why we think so</Link></p>}<div className="split"><AllocationChart money={m} label={l.name} /><AllocationTable money={m} valueName="Received" caption={`${l.name}, ${year}`} /></div><SourceAttribution latestKey={latest.lgas} /></Section>
     <Section title="Who is in charge" tone="paper"><div className="grid three">
       <GovernmentOfficialCard id={id} roles={['Chairman']} /><div className="card"><h3>What a local government takes care of</h3><Duties items={duties.local} /></div><TransparencyStatus id={id} name={l.name} /></div></Section>
-    <Section title={`Share ${l.name}`}><SocialShareCard path={`/state/${id}`} name={l.name} text={`${l.name}, ${s.title} received ${naira(m.total)} after deductions (${span(m.series)}).`} /></Section>
+    <Section title={`Share ${l.name}`}><SocialShareCard path={`/state/${id}`} name={l.name} text={`${l.name}, ${s.title} received ${naira(m.total)} after deductions (${span(m.series)}).${l.unsure ? ' The official report may have mixed up this council with another.' : ''}`} /></Section>
     <Section title={`More in ${s.title}`} tone="paper"><div className="grid four">{near.map(x => <LocalGovernmentCard key={x.slug} href={`/state/${s.slug}/${x.slug}`} name={x.name} amount={nairaShort(x.money.total)} note={span(x.money.series)} />)}</div><Link className="button" href={`/state/${s.slug}#councils`}>See all {s.lgas.length}</Link></Section>
   </>
 }

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import GlobalSearch from '@/components/GlobalSearch'
 import Quiz from '@/components/Quiz'
 import { AllocationCard, Change, Duties, GovernmentOfficialCard, Photo, Section, SourceAttribution, previousMonth } from '@/components/ui'
-import { allLgas, latest, national, outOf100, period, rank, span, states } from '@/lib/data'
+import { abujaNote, allLgas, latest, national, outOf100, period, rank, span, states } from '@/lib/data'
 import { duties } from '@/lib/duties'
 import { naira, nairaShort } from '@/lib/format'
 import { photos } from '@/lib/photos'
@@ -46,7 +46,7 @@ export default function Home() {
       <Section title="Out of every ₦100, who gets what?" tone="paper">
         <div className="strip" role="img" aria-label={SHARES.map(([k, n]) => `${n} ₦${outOf100[k]}`).join(', ')}>{SHARES.map(([k]) => <span key={k} className={k} style={{ flexGrow: outOf100[k] }}>₦{outOf100[k]}</span>)}</div>
         <ul className="legend">{SHARES.map(([k, name, who]) => <li key={k}><i className={k} /><div><b>{name}</b><span className="muted">{who}</span></div><b className="figure">₦{outOf100[k]}</b></li>)}</ul>
-        <p className="muted small">Based on {month}. The federal share includes Abuja (FCT). Collection costs and savings are not counted.</p>
+        <p className="muted small">Based on {month}. {abujaNote} Collection costs and savings are not counted.</p>
       </Section>
 
       <Section title="Who leads the Federal Government?" note="It receives the largest single share.">

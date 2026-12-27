@@ -9145,6 +9145,7 @@
     "ecology_net": "5394070.33",
     "vat": "252367122.89",
     "total": "452398805.59",
+    "unsure": true,
     "slug": "ido"
    },
    {
@@ -9158,6 +9159,7 @@
     "ecology_net": "8011618.27",
     "vat": "332251431.91",
     "total": "556397616.42",
+    "unsure": true,
     "slug": "saki-west"
    },
    {
@@ -9171,6 +9173,7 @@
     "ecology_net": "5463175.19",
     "vat": "259208497.75",
     "total": "484550501.00",
+    "unsure": true,
     "slug": "ifeloju"
    },
    {
@@ -9405,6 +9408,7 @@
     "ecology_net": "6444865.85",
     "vat": "270108981.69",
     "total": "544887075.81",
+    "unsure": true,
     "slug": "ifedapo"
    }
   ],

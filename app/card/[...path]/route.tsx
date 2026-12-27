@@ -16,7 +16,7 @@ const fonts = [
   font('Inter', 'inter-latin-600', 600), font('InterExt', 'inter-ext-600', 600), font('Inter', 'inter-latin-700', 700), font('InterExt', 'inter-ext-700', 700),
 ]
 
-function find(parts: string[]): { name: string; where: string; money: Money; month: string; basis: string } | null {
+function find(parts: string[]): { name: string; where: string; money: Money; month: string; basis: string; unsure?: boolean } | null {
   if (parts.length > 2 || !parts[parts.length - 1].endsWith('.png')) return null
   const p = parts.map(x => x.replace(/\.png$/, ''))
   if (p[0] === 'home') return { name: 'Follow the money in your community', where: 'Shared to all governments in Nigeria', money: national.all, month: latest.national, basis: 'before deductions' }
@@ -25,7 +25,7 @@ function find(parts: string[]): { name: string; where: string; money: Money; mon
   if (!s) return null
   if (p.length === 1) return { name: s.title, where: 'State government', money: s.net, month: latest.states, basis: 'after deductions' }
   const l = s.lgas.find(x => x.slug === p[1])
-  return l ? { name: l.name, where: s.title, money: l.money, month: latest.lgas, basis: 'after deductions' } : null
+  return l ? { name: l.name, where: s.title, money: l.money, month: latest.lgas, basis: 'after deductions', unsure: l.unsure } : null
 }
 
 export function GET(_: Request, { params }: { params: { path: string[] } }) {
@@ -43,7 +43,7 @@ export function GET(_: Request, { params }: { params: { path: string[] } }) {
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', borderTop: '2px solid #38524C', paddingTop: 24, fontSize: 25, color: '#B9CCC5' }}>
         <div style={{ display: 'flex', flexDirection: 'column' }}><div style={{ display: 'flex' }}>{`${period(c.month)}: ${naira(c.money.latest)}`}</div><div style={{ display: 'flex' }}>Source: Accountant General of the Federation</div></div>
-        <div style={{ display: 'flex' }}>Money received, not money spent</div>
+        <div style={{ display: 'flex' }}>{c.unsure ? 'The report may have mixed up this amount' : 'Money received, not money spent'}</div>
       </div>
     </div>,
     { width: 1200, height: 630, fonts },

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { AllocationCard, AllocationChart, AllocationTable, Breadcrumbs, Change, Duties, GovernmentOfficialCard, Photo, Section, SourceAttribution, TransparencyStatus, previousMonth } from '@/components/ui'
-import { federalSplit, latest, national, outOf100, period, span, yearLabel } from '@/lib/data'
+import { abujaNote, federalSplit, latest, national, outOf100, period, span, yearLabel } from '@/lib/data'
 import { duties } from '@/lib/duties'
 import { naira, nairaShort, percent } from '@/lib/format'
 
@@ -22,7 +22,7 @@ export default function Federal() {
   const vote = new Date() < new Date('2027-01-17')
   return <>
     <section className="top-band"><div className="wrap"><Breadcrumbs items={[['Home', '/'], ['Federal Government']]} /><h1>Federal Government</h1><p>The largest single share of the money goes here.</p></div></section>
-    <Section title={`Money received in ${year}`} note="Before deductions. The federal share includes Abuja (FCT).">
+    <Section title={`Money received in ${year}`} note={`Before deductions. ${abujaNote}`}>
       <div className="grid three">
         <AllocationCard label={period(latest.national)} value={nairaShort(f.latest)}><Change value={f.change} from={previousMonth(f.series.points)} /></AllocationCard>
         <AllocationCard label={yearLabel(f.series)} value={nairaShort(f.total)}>{f.yearChange === null ? span(f.series) : `${percent(f.yearChange)} on the same months of ${Number(year) - 1}`}</AllocationCard>
