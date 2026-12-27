@@ -1,6 +1,24 @@
 {
  "month": "2025-07",
  "source": "Disbursement-July-2025.pdf",
+ "url": null,
+ "national": {
+  "shared": {
+   "federal": "645383126280.50",
+   "states": "607417617582.51",
+   "councils": "444853519540.14",
+   "derivation": "120758109407.41",
+   "total": "4332629195840.91"
+  },
+  "federal_net": {
+   "crf": "488646149790.05",
+   "ecology": "10369824489.65",
+   "stabilization": "5184912244.83",
+   "natural_resources": "17421305142.61",
+   "fct": "16604608332.03",
+   "total": "538226799999.17"
+  }
+ },
  "states": {
   "ABIA": {
    "statutory": "5782325261.13",
@@ -824,7 +842,8 @@
     "ecology_transfer": "3308043.06",
     "ecology_net": "3308043.06",
     "vat": "199839326.23",
-    "total": "434517045.86"
+    "total": "434517045.86",
+    "slug": "aba-north"
    },
    {
     "name": "ABA SOUTH",
@@ -837,7 +856,8 @@
     "ecology_transfer": "5519038.91",
     "ecology_net": "5519038.91",
     "vat": "349707308.93",
-    "total": "740916979.02"
+    "total": "740916979.02",
+    "slug": "aba-south"
    },
    {
     "name": "AROCHUKWU",
@@ -850,7 +870,8 @@
     "ecology_transfer": "3883251.52",
     "ecology_net": "3883251.52",
     "vat": "229550102.86",
-    "total": "504522369.98"
+    "total": "504522369.98",
+    "slug": "arochukwu"
    },
    {
     "name": "BENDE",
@@ -863,7 +884,8 @@
     "ecology_transfer": "3956612.72",
     "ecology_net": "3956612.72",
     "vat": "239926941.45",
-    "total": "520342541.55"
+    "total": "520342541.55",
+    "slug": "bende"
    },
    {
     "name": "IKWUANO",
@@ -876,7 +898,8 @@
     "ecology_transfer": "3601292.48",
     "ecology_net": "3601292.48",
     "vat": "214290157.59",
-    "total": "469478458.80"
+    "total": "469478458.80",
+    "slug": "ikwuano"
    },
    {
     "name": "ISIALA NGWA NORTH",
@@ -889,7 +912,8 @@
     "ecology_transfer": "3719204.27",
     "ecology_net": "3719204.27",
     "vat": "221746985.53",
-    "total": "485258357.24"
+    "total": "485258357.24",
+    "slug": "isiala-ngwa-north"
    },
    {
     "name": "ISIALA NGWA SOUTH",
@@ -902,7 +926,8 @@
     "ecology_transfer": "3608624.31",
     "ecology_net": "3608624.31",
     "vat": "212759567.98",
-    "total": "468373304.03"
+    "total": "468373304.03",
+    "slug": "isiala-ngwa-south"
    },
    {
     "name": "ISUIKWUATO",
@@ -915,7 +940,8 @@
     "ecology_transfer": "3518633.72",
     "ecology_net": "3518633.72",
     "vat": "203133575.74",
-    "total": "452213399.21"
+    "total": "452213399.21",
+    "slug": "isuikwuato"
    },
    {
     "name": "NNEOCHI",
@@ -928,7 +954,8 @@
     "ecology_transfer": "3796104.72",
     "ecology_net": "3796104.72",
     "vat": "226576088.14",
-    "total": "495514075.28"
+    "total": "495514075.28",
+    "slug": "nneochi"
    },
    {
     "name": "OBIOMA NGWA",
@@ -941,7 +968,8 @@
     "ecology_transfer": "3852278.18",
     "ecology_net": "3852278.18",
     "vat": "234871400.64",
-    "total": "507993554.35"
+    "total": "507993554.35",
+    "slug": "obioma-ngwa"
    },
    {
     "name": "OHAFIA",
@@ -954,7 +982,8 @@
     "ecology_transfer": "4212774.32",
     "ecology_net": "4212774.32",
     "vat": "265049739.00",
-    "total": "563959167.14"
+    "total": "563959167.14",
+    "slug": "ohafia"
    },
    {
     "name": "OSISIOMA",
@@ -967,7 +996,8 @@
     "ecology_transfer": "4056152.78",
     "ecology_net": "4056152.78",
     "vat": "252964192.06",
-    "total": "540717425.04"
+    "total": "540717425.04",
+    "slug": "osisioma"
    },
    {
     "name": "UGWUNAGBO",
@@ -980,7 +1010,8 @@
     "ecology_transfer": "3097367.73",
     "ecology_net": "3097367.73",
     "vat": "188057907.58",
-    "total": "407935838.02"
+    "total": "407935838.02",
+    "slug": "ugwunagbo"
    },
    {
     "name": "UKWA EAST",
@@ -993,7 +1024,8 @@
     "ecology_transfer": "2926589.43",
     "ecology_net": "2926589.43",
     "vat": "176805634.27",
-    "total": "384607912.08"
+    "total": "384607912.08",
+    "slug": "ukwa-east"
    },
    {
     "name": "UKWA WEST",
@@ -1006,7 +1038,8 @@
     "ecology_transfer": "3047436.84",
     "ecology_net": "3047436.84",
     "vat": "190870383.76",
-    "total": "407499543.70"
+    "total": "407499543.70",
+    "slug": "ukwa-west"
    },
    {
     "name": "UMUAHIA NORTH",
@@ -1019,7 +1052,8 @@
     "ecology_transfer": "4542745.60",
     "ecology_net": "4542745.60",
     "vat": "253451176.31",
-    "total": "574153013.83"
+    "total": "574153013.83",
+    "slug": "umuahia-north"
    },
    {
     "name": "UMUAHIA SOUTH",
@@ -1032,7 +1066,8 @@
     "ecology_transfer": "3925198.69",
     "ecology_net": "3925198.69",
     "vat": "214563494.08",
-    "total": "491682072.09"
+    "total": "491682072.09",
+    "slug": "umuahia-south"
    }
   ],
   "ADAMAWA": [
@@ -1047,7 +1082,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8050838.67",
     "vat": "264622196.98",
-    "total": "552149403.66"
+    "total": "552149403.66",
+    "slug": "demsa"
    },
    {
     "name": "FUFORE",
@@ -1060,7 +1096,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9835286.04",
     "vat": "277429693.34",
-    "total": "626814404.60"
+    "total": "626814404.60",
+    "slug": "fufore"
    },
    {
     "name": "GANYE",
@@ -1073,7 +1110,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8374748.88",
     "vat": "256964985.44",
-    "total": "555259482.53"
+    "total": "555259482.53",
+    "slug": "ganye"
    },
    {
     "name": "GIREI",
@@ -1086,7 +1124,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7332213.31",
     "vat": "240814920.11",
-    "total": "502569850.67"
+    "total": "502569850.67",
+    "slug": "girei"
    },
    {
     "name": "GOMBI",
@@ -1099,7 +1138,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7255487.82",
     "vat": "248600036.08",
-    "total": "508080258.46"
+    "total": "508080258.46",
+    "slug": "gombi"
    },
    {
     "name": "GUYUK",
@@ -1112,7 +1152,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7757162.00",
     "vat": "263454003.24",
-    "total": "540844361.26"
+    "total": "540844361.26",
+    "slug": "guyuk"
    },
    {
     "name": "HONG",
@@ -1125,7 +1166,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8449409.28",
     "vat": "259352060.97",
-    "total": "560320138.91"
+    "total": "560320138.91",
+    "slug": "hong"
    },
    {
     "name": "JADA",
@@ -1138,7 +1180,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8838786.95",
     "vat": "259042721.75",
-    "total": "573365147.10"
+    "total": "573365147.10",
+    "slug": "jada"
    },
    {
     "name": "YOLA-NORTH",
@@ -1151,7 +1194,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7684885.48",
     "vat": "273147263.73",
-    "total": "548503783.95"
+    "total": "548503783.95",
+    "slug": "yola-north"
    },
    {
     "name": "LAMURDE",
@@ -1164,7 +1208,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6880804.32",
     "vat": "232670724.32",
-    "total": "478551162.63"
+    "total": "478551162.63",
+    "slug": "lamurde"
    },
    {
     "name": "MADAGALI",
@@ -1177,7 +1222,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6992435.73",
     "vat": "243103935.59",
-    "total": "493298880.95"
+    "total": "493298880.95",
+    "slug": "madagali"
    },
    {
     "name": "MAIHA",
@@ -1190,7 +1236,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6846044.73",
     "vat": "231918456.81",
-    "total": "476570741.21"
+    "total": "476570741.21",
+    "slug": "maiha"
    },
    {
     "name": "MAYO-BELWA",
@@ -1203,7 +1250,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7938136.05",
     "vat": "251773960.69",
-    "total": "534838350.92"
+    "total": "534838350.92",
+    "slug": "mayo-belwa"
    },
    {
     "name": "MICHIKA",
@@ -1216,7 +1264,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7695552.77",
     "vat": "252803354.44",
-    "total": "527586592.00"
+    "total": "527586592.00",
+    "slug": "michika"
    },
    {
     "name": "MUBI NORTH",
@@ -1229,7 +1278,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7343408.97",
     "vat": "250799518.46",
-    "total": "513399943.76"
+    "total": "513399943.76",
+    "slug": "mubi-north"
    },
    {
     "name": "MUBI SOUTH",
@@ -1242,7 +1292,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6841303.21",
     "vat": "240313724.26",
-    "total": "485190928.31"
+    "total": "485190928.31",
+    "slug": "mubi-south"
    },
    {
     "name": "NUMAN",
@@ -1255,7 +1306,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6501680.49",
     "vat": "222210984.72",
-    "total": "454591784.72"
+    "total": "454591784.72",
+    "slug": "numan"
    },
    {
     "name": "SHELLENG",
@@ -1268,7 +1320,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7365333.65",
     "vat": "249850657.12",
-    "total": "513160009.37"
+    "total": "513160009.37",
+    "slug": "shelleng"
    },
    {
     "name": "SONG",
@@ -1281,7 +1334,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9270877.36",
     "vat": "270518117.22",
-    "total": "600205605.43"
+    "total": "600205605.43",
+    "slug": "song"
    },
    {
     "name": "TOUNGO",
@@ -1294,7 +1348,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7943110.30",
     "vat": "203886070.46",
-    "total": "484909675.80"
+    "total": "484909675.80",
+    "slug": "toungo"
    },
    {
     "name": "YOLA-SOUTH",
@@ -1307,7 +1362,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7697473.16",
     "vat": "271422922.60",
-    "total": "547131985.71"
+    "total": "547131985.71",
+    "slug": "yola-south"
    }
   ],
   "AKWA IBOM": [
@@ -1322,7 +1378,8 @@
     "ecology_transfer": "3695696.97",
     "ecology_net": "3695696.97",
     "vat": "229923747.57",
-    "total": "490179240.12"
+    "total": "490179240.12",
+    "slug": "abak"
    },
    {
     "name": "EASTERN OBOLO",
@@ -1335,7 +1392,8 @@
     "ecology_transfer": "2885594.57",
     "ecology_net": "2885594.57",
     "vat": "192714455.63",
-    "total": "396434612.92"
+    "total": "396434612.92",
+    "slug": "eastern-obolo"
    },
    {
     "name": "EKET",
@@ -1348,7 +1406,8 @@
     "ecology_transfer": "3809802.31",
     "ecology_net": "3809802.31",
     "vat": "245777737.84",
-    "total": "514486530.89"
+    "total": "514486530.89",
+    "slug": "eket"
    },
    {
     "name": "EKPE ATAI",
@@ -1361,7 +1420,8 @@
     "ecology_transfer": "2920646.20",
     "ecology_net": "2920646.20",
     "vat": "199371170.34",
-    "total": "405770576.32"
+    "total": "405770576.32",
+    "slug": "ekpe-atai"
    },
    {
     "name": "ESSIEN UDIM",
@@ -1374,7 +1434,8 @@
     "ecology_transfer": "3924868.91",
     "ecology_net": "3924868.91",
     "vat": "255304722.58",
-    "total": "532239665.75"
+    "total": "532239665.75",
+    "slug": "essien-udim"
    },
    {
     "name": "ETIM EKPO",
@@ -1387,7 +1448,8 @@
     "ecology_transfer": "3420965.38",
     "ecology_net": "3420965.38",
     "vat": "213972644.69",
-    "total": "454901309.76"
+    "total": "454901309.76",
+    "slug": "etim-ekpo"
    },
    {
     "name": "ETINAN",
@@ -1400,7 +1462,8 @@
     "ecology_transfer": "3879970.55",
     "ecology_net": "3879970.55",
     "vat": "244227251.98",
-    "total": "517612491.14"
+    "total": "517612491.14",
+    "slug": "etinan"
    },
    {
     "name": "IBENO",
@@ -1413,7 +1476,8 @@
     "ecology_transfer": "3108822.75",
     "ecology_net": "3108822.75",
     "vat": "199743040.61",
-    "total": "418892900.24"
+    "total": "418892900.24",
+    "slug": "ibeno"
    },
    {
     "name": "IBESIKPO ASUTAN",
@@ -1426,7 +1490,8 @@
     "ecology_transfer": "3607896.37",
     "ecology_net": "3607896.37",
     "vat": "228981518.31",
-    "total": "483252323.12"
+    "total": "483252323.12",
+    "slug": "ibesikpo-asutan"
    },
    {
     "name": "IBIONO IBOM",
@@ -1439,7 +1504,8 @@
     "ecology_transfer": "3925224.23",
     "ecology_net": "3925224.23",
     "vat": "253870298.14",
-    "total": "530763039.40"
+    "total": "530763039.40",
+    "slug": "ibiono-ibom"
    },
    {
     "name": "IKA",
@@ -1452,7 +1518,8 @@
     "ecology_transfer": "3020961.26",
     "ecology_net": "3020961.26",
     "vat": "198586689.87",
-    "total": "411737852.10"
+    "total": "411737852.10",
+    "slug": "ika"
    },
    {
     "name": "IKONO",
@@ -1465,7 +1532,8 @@
     "ecology_transfer": "3573254.32",
     "ecology_net": "3573254.32",
     "vat": "226519595.00",
-    "total": "478332590.53"
+    "total": "478332590.53",
+    "slug": "ikono"
    },
    {
     "name": "IKOT ABASI",
@@ -1478,7 +1546,8 @@
     "ecology_transfer": "3574261.77",
     "ecology_net": "3574261.77",
     "vat": "226575967.69",
-    "total": "478459737.72"
+    "total": "478459737.72",
+    "slug": "ikot-abasi"
    },
    {
     "name": "IKOT EKPENE",
@@ -1491,7 +1560,8 @@
     "ecology_transfer": "3686319.31",
     "ecology_net": "3686319.31",
     "vat": "231812469.57",
-    "total": "491520632.66"
+    "total": "491520632.66",
+    "slug": "ikot-ekpene"
    },
    {
     "name": "INI",
@@ -1504,7 +1574,8 @@
     "ecology_transfer": "3367813.94",
     "ecology_net": "3367813.94",
     "vat": "211025158.28",
-    "total": "448221121.44"
+    "total": "448221121.44",
+    "slug": "ini"
    },
    {
     "name": "ITU",
@@ -1517,7 +1588,8 @@
     "ecology_transfer": "3438707.69",
     "ecology_net": "3438707.69",
     "vat": "224212104.44",
-    "total": "466814213.34"
+    "total": "466814213.34",
+    "slug": "itu"
    },
    {
     "name": "MBO",
@@ -1530,7 +1602,8 @@
     "ecology_transfer": "3209829.23",
     "ecology_net": "3209829.23",
     "vat": "213306594.24",
-    "total": "439917619.81"
+    "total": "439917619.81",
+    "slug": "mbo"
    },
    {
     "name": "MKPAT ENIN",
@@ -1543,7 +1616,8 @@
     "ecology_transfer": "3987906.59",
     "ecology_net": "3987906.59",
     "vat": "248373250.21",
-    "total": "529253632.52"
+    "total": "529253632.52",
+    "slug": "mkpat-enin"
    },
    {
     "name": "NSIT IBOM",
@@ -1556,7 +1630,8 @@
     "ecology_transfer": "3327612.79",
     "ecology_net": "3327612.79",
     "vat": "215485232.93",
-    "total": "450166893.82"
+    "total": "450166893.82",
+    "slug": "nsit-ibom"
    },
    {
     "name": "NSIT UBIUM",
@@ -1569,7 +1644,8 @@
     "ecology_transfer": "3501203.47",
     "ecology_net": "3501203.47",
     "vat": "224779621.11",
-    "total": "471636820.30"
+    "total": "471636820.30",
+    "slug": "nsit-ubium"
    },
    {
     "name": "OBAT AKARA",
@@ -1582,7 +1658,8 @@
     "ecology_transfer": "3641760.14",
     "ecology_net": "3641760.14",
     "vat": "234277708.92",
-    "total": "491084551.77"
+    "total": "491084551.77",
+    "slug": "obat-akara"
    },
    {
     "name": "OKOBO",
@@ -1595,7 +1672,8 @@
     "ecology_transfer": "3130188.16",
     "ecology_net": "3130188.16",
     "vat": "213327911.64",
-    "total": "434550876.09"
+    "total": "434550876.09",
+    "slug": "okobo"
    },
    {
     "name": "ONNA",
@@ -1608,7 +1686,8 @@
     "ecology_transfer": "3268525.36",
     "ecology_net": "3268525.36",
     "vat": "222478288.91",
-    "total": "453484655.14"
+    "total": "453484655.14",
+    "slug": "onna"
    },
    {
     "name": "ORON",
@@ -1621,7 +1700,8 @@
     "ecology_transfer": "3347889.23",
     "ecology_net": "3347889.23",
     "vat": "205466053.02",
-    "total": "441057045.23"
+    "total": "441057045.23",
+    "slug": "oron"
    },
    {
     "name": "ORUK ANAM",
@@ -1634,7 +1714,8 @@
     "ecology_transfer": "3944555.15",
     "ecology_net": "3944555.15",
     "vat": "245823688.69",
-    "total": "523652879.29"
+    "total": "523652879.29",
+    "slug": "oruk-anam"
    },
    {
     "name": "UDUNG UKO",
@@ -1647,7 +1728,8 @@
     "ecology_transfer": "2938325.59",
     "ecology_net": "2938325.59",
     "vat": "189272879.17",
-    "total": "396402229.43"
+    "total": "396402229.43",
+    "slug": "udung-uko"
    },
    {
     "name": "UKANAFUN",
@@ -1660,7 +1742,8 @@
     "ecology_transfer": "3605349.50",
     "ecology_net": "3605349.50",
     "vat": "224212104.44",
-    "total": "478090308.90"
+    "total": "478090308.90",
+    "slug": "ukanafun"
    },
    {
     "name": "UQUO",
@@ -1673,7 +1756,8 @@
     "ecology_transfer": "2939371.97",
     "ecology_net": "2939371.97",
     "vat": "194210463.67",
-    "total": "401638647.02"
+    "total": "401638647.02",
+    "slug": "uquo"
    },
    {
     "name": "URUAN",
@@ -1686,7 +1770,8 @@
     "ecology_transfer": "3833412.92",
     "ecology_net": "3833412.92",
     "vat": "220075106.89",
-    "total": "489194547.50"
+    "total": "489194547.50",
+    "slug": "uruan"
    },
    {
     "name": "URUE OFFONG/ORUK",
@@ -1699,7 +1784,8 @@
     "ecology_transfer": "3171960.48",
     "ecology_net": "3171960.48",
     "vat": "197743468.11",
-    "total": "421073302.67"
+    "total": "421073302.67",
+    "slug": "urue-offong-oruk"
    },
    {
     "name": "UYO",
@@ -1712,7 +1798,8 @@
     "ecology_transfer": "4794572.94",
     "ecology_net": "4794572.94",
     "vat": "310684969.75",
-    "total": "649027466.78"
+    "total": "649027466.78",
+    "slug": "uyo"
    }
   ],
   "ANAMBRA": [
@@ -1727,7 +1814,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10785657.59",
     "vat": "336650111.39",
-    "total": "724422643.30"
+    "total": "724422643.30",
+    "slug": "aguata"
    },
    {
     "name": "ANAMBRA EAST",
@@ -1740,7 +1828,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7093262.29",
     "vat": "233928173.25",
-    "total": "490184542.39"
+    "total": "490184542.39",
+    "slug": "anambra-east"
    },
    {
     "name": "ANAMBRA WEST",
@@ -1753,7 +1842,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7296960.98",
     "vat": "240600520.73",
-    "total": "504158688.45"
+    "total": "504158688.45",
+    "slug": "anambra-west"
    },
    {
     "name": "ANIOCHA",
@@ -1766,7 +1856,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8819800.88",
     "vat": "296303371.29",
-    "total": "614718188.66"
+    "total": "614718188.66",
+    "slug": "aniocha"
    },
    {
     "name": "AWKA NORTH",
@@ -1779,7 +1870,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6698351.83",
     "vat": "214636870.01",
-    "total": "456443732.05"
+    "total": "456443732.05",
+    "slug": "awka-north"
    },
    {
     "name": "AWKA SOUTH",
@@ -1792,7 +1884,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7711296.61",
     "vat": "250848507.45",
-    "total": "529105472.97"
+    "total": "529105472.97",
+    "slug": "awka-south"
    },
    {
     "name": "AYAMELUM",
@@ -1805,7 +1898,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7146632.38",
     "vat": "236334197.59",
-    "total": "494534055.43"
+    "total": "494534055.43",
+    "slug": "ayamelum"
    },
    {
     "name": "DUNUKOFIA",
@@ -1818,7 +1912,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6389977.35",
     "vat": "206950287.82",
-    "total": "437814642.72"
+    "total": "437814642.72",
+    "slug": "dunukofia"
    },
    {
     "name": "EKWUSIGWO",
@@ -1831,7 +1926,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7097267.66",
     "vat": "236249401.70",
-    "total": "492750488.11"
+    "total": "492750488.11",
+    "slug": "ekwusigwo"
    },
    {
     "name": "IDEMILI NORTH",
@@ -1844,7 +1940,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11228133.29",
     "vat": "365362759.79",
-    "total": "769652970.33"
+    "total": "769652970.33",
+    "slug": "idemili-north"
    },
    {
     "name": "IDEMILI SOUTH",
@@ -1857,7 +1954,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7803566.20",
     "vat": "259675807.61",
-    "total": "541508359.68"
+    "total": "541508359.68",
+    "slug": "idemili-south"
    },
    {
     "name": "IHIALA",
@@ -1870,7 +1968,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9540643.16",
     "vat": "304430513.16",
-    "total": "647969578.04"
+    "total": "647969578.04",
+    "slug": "ihiala"
    },
    {
     "name": "NJIKOKA",
@@ -1883,7 +1982,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7009937.54",
     "vat": "231623051.29",
-    "total": "484912148.40"
+    "total": "484912148.40",
+    "slug": "njikoka"
    },
    {
     "name": "NNEWI NORTH",
@@ -1896,7 +1996,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6950394.78",
     "vat": "235935799.00",
-    "total": "487379766.91"
+    "total": "487379766.91",
+    "slug": "nnewi-north"
    },
    {
     "name": "NNEWI SOUTH",
@@ -1909,7 +2010,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8341995.67",
     "vat": "271980686.96",
-    "total": "572867584.03"
+    "total": "572867584.03",
+    "slug": "nnewi-south"
    },
    {
     "name": "OGBARU",
@@ -1922,7 +2024,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7971012.92",
     "vat": "266400738.02",
-    "total": "554292866.37"
+    "total": "554292866.37",
+    "slug": "ogbaru"
    },
    {
     "name": "ONISHA NORTH",
@@ -1935,7 +2038,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6677507.11",
     "vat": "220479733.61",
-    "total": "461840763.26"
+    "total": "461840763.26",
+    "slug": "onisha-north"
    },
    {
     "name": "ONISHA SOUTH",
@@ -1948,7 +2052,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6919113.54",
     "vat": "226031733.07",
-    "total": "475944320.22"
+    "total": "475944320.22",
+    "slug": "onisha-south"
    },
    {
     "name": "ORUMBA NORTH",
@@ -1961,7 +2066,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7472055.13",
     "vat": "242963910.26",
-    "total": "512642790.45"
+    "total": "512642790.45",
+    "slug": "orumba-north"
    },
    {
     "name": "ORUMBA SOUTH",
@@ -1974,7 +2080,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7561530.86",
     "vat": "249971651.56",
-    "total": "523046164.73"
+    "total": "523046164.73",
+    "slug": "orumba-south"
    },
    {
     "name": "OYI",
@@ -1987,7 +2094,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7260183.14",
     "vat": "240890911.14",
-    "total": "503199784.02"
+    "total": "503199784.02",
+    "slug": "oyi"
    }
   ],
   "BAUCHI": [
@@ -2002,7 +2110,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12241453.68",
     "vat": "307771591.62",
-    "total": "742338922.63"
+    "total": "742338922.63",
+    "slug": "alkaleri"
    },
    {
     "name": "BAUCHI",
@@ -2015,7 +2124,8 @@
     "ecology_transfer": "0",
     "ecology_net": "14782844.60",
     "vat": "385644542.41",
-    "total": "911062638.56"
+    "total": "911062638.56",
+    "slug": "bauchi"
    },
    {
     "name": "BOGORO",
@@ -2028,7 +2138,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6465224.85",
     "vat": "191611161.96",
-    "total": "422496760.31"
+    "total": "422496760.31",
+    "slug": "bogoro"
    },
    {
     "name": "DAMBAN",
@@ -2041,7 +2152,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7640839.44",
     "vat": "223211608.03",
-    "total": "495919351.89"
+    "total": "495919351.89",
+    "slug": "damban"
    },
    {
     "name": "DARAZO",
@@ -2054,7 +2166,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9692719.51",
     "vat": "270903378.14",
-    "total": "616261514.54"
+    "total": "616261514.54",
+    "slug": "darazo"
    },
    {
     "name": "DASS",
@@ -2067,7 +2180,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6418371.16",
     "vat": "194324630.64",
-    "total": "423726899.56"
+    "total": "423726899.56",
+    "slug": "dass"
    },
    {
     "name": "GAMAWA",
@@ -2080,7 +2194,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10239689.12",
     "vat": "287384573.81",
-    "total": "652283138.01"
+    "total": "652283138.01",
+    "slug": "gamawa"
    },
    {
     "name": "GANJUWA",
@@ -2093,7 +2208,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10336667.74",
     "vat": "270368548.16",
-    "total": "637810874.31"
+    "total": "637810874.31",
+    "slug": "ganjuwa"
    },
    {
     "name": "GIADE",
@@ -2106,7 +2222,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7270701.65",
     "vat": "226076193.42",
-    "total": "486208165.89"
+    "total": "486208165.89",
+    "slug": "giade"
    },
    {
     "name": "I/GADAU",
@@ -2119,7 +2236,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8327075.32",
     "vat": "260670550.46",
-    "total": "558668995.52"
+    "total": "558668995.52",
+    "slug": "i-gadau"
    },
    {
     "name": "JAMA'ARE",
@@ -2132,7 +2250,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6443227.59",
     "vat": "207560369.96",
-    "total": "438427298.38"
+    "total": "438427298.38",
+    "slug": "jama-are"
    },
    {
     "name": "KATAGUM",
@@ -2145,7 +2264,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9978009.34",
     "vat": "291923759.71",
-    "total": "648047614.18"
+    "total": "648047614.18",
+    "slug": "katagum"
    },
    {
     "name": "KIRFI",
@@ -2158,7 +2278,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8206436.49",
     "vat": "221646436.85",
-    "total": "513700729.68"
+    "total": "513700729.68",
+    "slug": "kirfi"
    },
    {
     "name": "MISAU",
@@ -2171,7 +2292,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9582537.43",
     "vat": "276535910.01",
-    "total": "618371251.06"
+    "total": "618371251.06",
+    "slug": "misau"
    },
    {
     "name": "NINGI",
@@ -2184,7 +2306,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12279809.77",
     "vat": "335137453.80",
-    "total": "772285492.78"
+    "total": "772285492.78",
+    "slug": "ningi"
    },
    {
     "name": "SHIRA",
@@ -2197,7 +2320,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9205929.52",
     "vat": "262573957.79",
-    "total": "590834300.49"
+    "total": "590834300.49",
+    "slug": "shira"
    },
    {
     "name": "TAFAWA BALEWA",
@@ -2210,7 +2334,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9054737.56",
     "vat": "255929559.80",
-    "total": "578692125.79"
+    "total": "578692125.79",
+    "slug": "tafawa-balewa"
    },
    {
     "name": "TORO",
@@ -2223,7 +2348,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12733765.43",
     "vat": "317710239.12",
-    "total": "769639262.34"
+    "total": "769639262.34",
+    "slug": "toro"
    },
    {
     "name": "WARJI",
@@ -2236,7 +2362,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7087078.88",
     "vat": "206061993.32",
-    "total": "458965284.46"
+    "total": "458965284.46",
+    "slug": "warji"
    },
    {
     "name": "ZAKI",
@@ -2249,7 +2376,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7930233.84",
     "vat": "242413851.90",
-    "total": "525944271.71"
+    "total": "525944271.71",
+    "slug": "zaki"
    }
   ],
   "BAYELSA": [
@@ -2264,7 +2392,8 @@
     "ecology_transfer": "4502684.69",
     "ecology_net": "4502684.69",
     "vat": "355712462.99",
-    "total": "672111429.74"
+    "total": "672111429.74",
+    "slug": "brass"
    },
    {
     "name": "EKERMOR",
@@ -2277,7 +2406,8 @@
     "ecology_transfer": "5169105.37",
     "ecology_net": "5169105.37",
     "vat": "396077204.46",
-    "total": "759434769.36"
+    "total": "759434769.36",
+    "slug": "ekermor"
    },
    {
     "name": "KOLOKUMA/OPOKUM",
@@ -2290,7 +2420,8 @@
     "ecology_transfer": "3440045.12",
     "ecology_net": "3440045.12",
     "vat": "304665807.20",
-    "total": "546802049.56"
+    "total": "546802049.56",
+    "slug": "kolokuma-opokuma"
    },
    {
     "name": "NEMBE",
@@ -2303,7 +2434,8 @@
     "ecology_transfer": "4241731.04",
     "ecology_net": "4241731.04",
     "vat": "330075679.14",
-    "total": "627632819.22"
+    "total": "627632819.22",
+    "slug": "nembe"
    },
    {
     "name": "OGBIA",
@@ -2316,7 +2448,8 @@
     "ecology_transfer": "4457689.51",
     "ecology_net": "4457689.51",
     "vat": "353285594.97",
-    "total": "666527809.71"
+    "total": "666527809.71",
+    "slug": "ogbia"
    },
    {
     "name": "SAGBAMA",
@@ -2329,7 +2462,8 @@
     "ecology_transfer": "4382600.78",
     "ecology_net": "4382600.78",
     "vat": "356705854.02",
-    "total": "665025019.39"
+    "total": "665025019.39",
+    "slug": "sagbama"
    },
    {
     "name": "SOUTHERN IJAW",
@@ -2342,7 +2476,8 @@
     "ecology_transfer": "6054862.75",
     "ecology_net": "6054862.75",
     "vat": "419363389.23",
-    "total": "843732610.54"
+    "total": "843732610.54",
+    "slug": "southern-ijaw"
    },
    {
     "name": "YENAGOA",
@@ -2355,7 +2490,8 @@
     "ecology_transfer": "5588864.65",
     "ecology_net": "5588864.65",
     "vat": "435437185.62",
-    "total": "829016192.00"
+    "total": "829016192.00",
+    "slug": "yenagoa"
    }
   ],
   "BENUE": [
@@ -2370,7 +2506,8 @@
     "ecology_transfer": "4453310.65",
     "ecology_net": "4453310.65",
     "vat": "237881413.71",
-    "total": "550274381.52"
+    "total": "550274381.52",
+    "slug": "ado"
    },
    {
     "name": "AGATU",
@@ -2383,7 +2520,8 @@
     "ecology_transfer": "3929372.82",
     "ecology_net": "3929372.82",
     "vat": "207866982.50",
-    "total": "483420692.21"
+    "total": "483420692.21",
+    "slug": "agatu"
    },
    {
     "name": "APA",
@@ -2396,7 +2534,8 @@
     "ecology_transfer": "3804801.12",
     "ecology_net": "3804801.12",
     "vat": "198980941.04",
-    "total": "465694922.20"
+    "total": "465694922.20",
+    "slug": "apa"
    },
    {
     "name": "BURUKU",
@@ -2409,7 +2548,8 @@
     "ecology_transfer": "4510542.00",
     "ecology_net": "4510542.00",
     "vat": "249648147.04",
-    "total": "566457183.28"
+    "total": "566457183.28",
+    "slug": "buruku"
    },
    {
     "name": "GBOKO",
@@ -2422,7 +2562,8 @@
     "ecology_transfer": "5853981.24",
     "ecology_net": "5853981.24",
     "vat": "323176610.88",
-    "total": "734287408.22"
+    "total": "734287408.22",
+    "slug": "gboko"
    },
    {
     "name": "GUMA",
@@ -2435,7 +2576,8 @@
     "ecology_transfer": "4782776.05",
     "ecology_net": "4782776.05",
     "vat": "243905712.10",
-    "total": "578870720.79"
+    "total": "578870720.79",
+    "slug": "guma"
    },
    {
     "name": "GWER EAST",
@@ -2448,7 +2590,8 @@
     "ecology_transfer": "4536909.55",
     "ecology_net": "4536909.55",
     "vat": "230664288.13",
-    "total": "548380812.25"
+    "total": "548380812.25",
+    "slug": "gwer-east"
    },
    {
     "name": "GWER WEST",
@@ -2461,7 +2604,8 @@
     "ecology_transfer": "3898804.57",
     "ecology_net": "3898804.57",
     "vat": "211003956.94",
-    "total": "484634087.15"
+    "total": "484634087.15",
+    "slug": "gwer-west"
    },
    {
     "name": "KATSINA ALA",
@@ -2474,7 +2618,8 @@
     "ecology_transfer": "4925195.75",
     "ecology_net": "4925195.75",
     "vat": "259594847.78",
-    "total": "604921481.31"
+    "total": "604921481.31",
+    "slug": "katsina-ala"
    },
    {
     "name": "KONSHISHA",
@@ -2487,7 +2632,8 @@
     "ecology_transfer": "4659793.52",
     "ecology_net": "4659793.52",
     "vat": "260046776.74",
-    "total": "587435397.27"
+    "total": "587435397.27",
+    "slug": "konshisha"
    },
    {
     "name": "KWANDE",
@@ -2500,7 +2646,8 @@
     "ecology_transfer": "5335152.59",
     "ecology_net": "5335152.59",
     "vat": "270954181.83",
-    "total": "644545827.09"
+    "total": "644545827.09",
+    "slug": "kwande"
    },
    {
     "name": "LOGO",
@@ -2513,7 +2660,8 @@
     "ecology_transfer": "4097082.94",
     "ecology_net": "4097082.94",
     "vat": "233229956.14",
-    "total": "521303368.03"
+    "total": "521303368.03",
+    "slug": "logo"
    },
    {
     "name": "MAKURDI",
@@ -2526,7 +2674,8 @@
     "ecology_transfer": "4921559.60",
     "ecology_net": "4921559.60",
     "vat": "294024823.95",
-    "total": "640695463.38"
+    "total": "640695463.38",
+    "slug": "makurdi"
    },
    {
     "name": "OBI",
@@ -2539,7 +2688,8 @@
     "ecology_transfer": "3635575.77",
     "ecology_net": "3635575.77",
     "vat": "199971016.03",
-    "total": "455279805.43"
+    "total": "455279805.43",
+    "slug": "obi"
    },
    {
     "name": "OGBADIBO",
@@ -2552,7 +2702,8 @@
     "ecology_transfer": "3819249.27",
     "ecology_net": "3819249.27",
     "vat": "214112508.17",
-    "total": "482502956.45"
+    "total": "482502956.45",
+    "slug": "ogbadibo"
    },
    {
     "name": "OHIMINI",
@@ -2565,7 +2716,8 @@
     "ecology_transfer": "3483621.11",
     "ecology_net": "3483621.11",
     "vat": "187003875.99",
-    "total": "431431548.97"
+    "total": "431431548.97",
+    "slug": "ohimini"
    },
    {
     "name": "OJU",
@@ -2578,7 +2730,8 @@
     "ecology_transfer": "4407844.90",
     "ecology_net": "4407844.90",
     "vat": "233785629.81",
-    "total": "542912930.20"
+    "total": "542912930.20",
+    "slug": "oju"
    },
    {
     "name": "OKPOKWU",
@@ -2591,7 +2744,8 @@
     "ecology_transfer": "4130598.58",
     "ecology_net": "4130598.58",
     "vat": "236822649.31",
-    "total": "527329871.37"
+    "total": "527329871.37",
+    "slug": "okpokwu"
    },
    {
     "name": "OTUKPO",
@@ -2604,7 +2758,8 @@
     "ecology_transfer": "4837691.27",
     "ecology_net": "4837691.27",
     "vat": "277097857.68",
-    "total": "617311682.21"
+    "total": "617311682.21",
+    "slug": "otukpo"
    },
    {
     "name": "TARKA",
@@ -2617,7 +2772,8 @@
     "ecology_transfer": "3352896.18",
     "ecology_net": "3352896.18",
     "vat": "190799321.36",
-    "total": "426556556.31"
+    "total": "426556556.31",
+    "slug": "tarka"
    },
    {
     "name": "UKUM",
@@ -2630,7 +2786,8 @@
     "ecology_transfer": "4584493.20",
     "ecology_net": "4584493.20",
     "vat": "255905515.71",
-    "total": "578007561.98"
+    "total": "578007561.98",
+    "slug": "ukum"
    },
    {
     "name": "USHONGO",
@@ -2643,7 +2800,8 @@
     "ecology_transfer": "4464004.15",
     "ecology_net": "4464004.15",
     "vat": "242362332.05",
-    "total": "555685832.23"
+    "total": "555685832.23",
+    "slug": "ushongo"
    },
    {
     "name": "VANDEIKYA",
@@ -2656,7 +2814,8 @@
     "ecology_transfer": "4728170.27",
     "ecology_net": "4728170.27",
     "vat": "262153883.71",
-    "total": "594266642.02"
+    "total": "594266642.02",
+    "slug": "vandeikya"
    }
   ],
   "BORNO": [
@@ -2671,7 +2830,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7941432.27",
     "vat": "202344485.23",
-    "total": "484352108.00"
+    "total": "484352108.00",
+    "slug": "abadan"
    },
    {
     "name": "ASKIRA UBA",
@@ -2684,7 +2844,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7679074.89",
     "vat": "220303687.58",
-    "total": "494133102.25"
+    "total": "494133102.25",
+    "slug": "askira-uba"
    },
    {
     "name": "BAMA",
@@ -2697,7 +2858,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10773409.41",
     "vat": "282784998.91",
-    "total": "665738755.73"
+    "total": "665738755.73",
+    "slug": "bama"
    },
    {
     "name": "BAYO",
@@ -2710,7 +2872,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6205809.58",
     "vat": "192300671.87",
-    "total": "414254736.65"
+    "total": "414254736.65",
+    "slug": "bayo"
    },
    {
     "name": "BIU",
@@ -2723,7 +2886,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8589344.63",
     "vat": "238296050.33",
-    "total": "544208986.09"
+    "total": "544208986.09",
+    "slug": "biu"
    },
    {
     "name": "CHIBOK",
@@ -2736,7 +2900,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6187724.58",
     "vat": "186202473.15",
-    "total": "407253991.63"
+    "total": "407253991.63",
+    "slug": "chibok"
    },
    {
     "name": "DAMBOA",
@@ -2749,7 +2914,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10372633.93",
     "vat": "264587989.08",
-    "total": "632941409.84"
+    "total": "632941409.84",
+    "slug": "damboa"
    },
    {
     "name": "DIKWA",
@@ -2762,7 +2928,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6864251.62",
     "vat": "205058427.63",
-    "total": "450208183.88"
+    "total": "450208183.88",
+    "slug": "dikwa"
    },
    {
     "name": "GUBIO",
@@ -2775,7 +2942,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8152339.67",
     "vat": "227261214.55",
-    "total": "517660700.44"
+    "total": "517660700.44",
+    "slug": "gubio"
    },
    {
     "name": "GUZAMALA",
@@ -2788,7 +2956,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6948744.99",
     "vat": "200197585.78",
-    "total": "448023796.69"
+    "total": "448023796.69",
+    "slug": "guzamala"
    },
    {
     "name": "GWOZA",
@@ -2801,7 +2970,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10011734.90",
     "vat": "285781752.20",
-    "total": "642723080.72"
+    "total": "642723080.72",
+    "slug": "gwoza"
    },
    {
     "name": "HAWUL",
@@ -2814,7 +2984,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7090470.54",
     "vat": "211882365.53",
-    "total": "465114115.57"
+    "total": "465114115.57",
+    "slug": "hawul"
    },
    {
     "name": "JERE",
@@ -2827,7 +2998,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8180751.50",
     "vat": "254938784.55",
-    "total": "547591953.93"
+    "total": "547591953.93",
+    "slug": "jere"
    },
    {
     "name": "KAGA",
@@ -2840,7 +3012,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7231358.08",
     "vat": "197529120.51",
-    "total": "454935145.26"
+    "total": "454935145.26",
+    "slug": "kaga"
    },
    {
     "name": "KALA BALGE",
@@ -2853,7 +3026,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6654870.96",
     "vat": "183687966.91",
-    "total": "420662052.46"
+    "total": "420662052.46",
+    "slug": "kala-balge"
    },
    {
     "name": "KONDUGA",
@@ -2866,7 +3040,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9751248.65",
     "vat": "229054718.81",
-    "total": "574432907.47"
+    "total": "574432907.47",
+    "slug": "konduga"
    },
    {
     "name": "KUKAWA",
@@ -2879,7 +3054,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10049652.99",
     "vat": "251461679.09",
-    "total": "608119885.92"
+    "total": "608119885.92",
+    "slug": "kukawa"
    },
    {
     "name": "KWAYA KUSAR",
@@ -2892,7 +3068,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5595651.70",
     "vat": "181652391.68",
-    "total": "382165941.97"
+    "total": "382165941.97",
+    "slug": "kwaya-kusar"
    },
    {
     "name": "MAFA",
@@ -2905,7 +3082,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7538431.25",
     "vat": "203925762.89",
-    "total": "472170044.07"
+    "total": "472170044.07",
+    "slug": "mafa"
    },
    {
     "name": "MAGUMERI",
@@ -2918,7 +3096,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8920916.48",
     "vat": "221317448.57",
-    "total": "537830241.95"
+    "total": "537830241.95",
+    "slug": "magumeri"
    },
    {
     "name": "MAIDUGURI METRO",
@@ -2931,7 +3110,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12990986.10",
     "vat": "401928443.98",
-    "total": "866521305.80"
+    "total": "866521305.80",
+    "slug": "maiduguri-metro"
    },
    {
     "name": "MARTE",
@@ -2944,7 +3124,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8112339.44",
     "vat": "216172374.67",
-    "total": "504686412.42"
+    "total": "504686412.42",
+    "slug": "marte"
    },
    {
     "name": "MOBBAR",
@@ -2957,7 +3138,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7554366.88",
     "vat": "210148550.00",
-    "total": "479227336.28"
+    "total": "479227336.28",
+    "slug": "mobbar"
    },
    {
     "name": "MONGUNO",
@@ -2970,7 +3152,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7373778.33",
     "vat": "206925832.22",
-    "total": "469655579.50"
+    "total": "469655579.50",
+    "slug": "monguno"
    },
    {
     "name": "NGALA",
@@ -2983,7 +3166,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8433160.20",
     "vat": "267192502.13",
-    "total": "569077607.02"
+    "total": "569077607.02",
+    "slug": "ngala"
    },
    {
     "name": "NGANZAI",
@@ -2996,7 +3180,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7330516.35",
     "vat": "202163997.88",
-    "total": "463188505.39"
+    "total": "463188505.39",
+    "slug": "nganzai"
    },
    {
     "name": "SHANI",
@@ -3009,7 +3194,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7109617.18",
     "vat": "203356825.06",
-    "total": "456852214.87"
+    "total": "456852214.87",
+    "slug": "shani"
    }
   ],
   "CROSS RIVER": [
@@ -3024,7 +3210,8 @@
     "ecology_transfer": "3768569.24",
     "ecology_net": "3768569.24",
     "vat": "221377529.31",
-    "total": "486999942.64"
+    "total": "486999942.64",
+    "slug": "abi"
    },
    {
     "name": "AKAMKPA",
@@ -3037,7 +3224,8 @@
     "ecology_transfer": "4737045.81",
     "ecology_net": "4737045.81",
     "vat": "224372861.44",
-    "total": "555667187.40"
+    "total": "555667187.40",
+    "slug": "akamkpa"
    },
    {
     "name": "AKPABUYO",
@@ -3050,7 +3238,8 @@
     "ecology_transfer": "4534747.76",
     "ecology_net": "4534747.76",
     "vat": "281347176.72",
-    "total": "601583866.33"
+    "total": "601583866.33",
+    "slug": "akpabuyo"
    },
    {
     "name": "BAKASSI",
@@ -3063,7 +3252,8 @@
     "ecology_transfer": "2925898.66",
     "ecology_net": "2925898.66",
     "vat": "168123337.90",
-    "total": "374265647.05"
+    "total": "374265647.05",
+    "slug": "bakassi"
    },
    {
     "name": "BEKWARA",
@@ -3076,7 +3266,8 @@
     "ecology_transfer": "3495195.42",
     "ecology_net": "3495195.42",
     "vat": "202911920.18",
-    "total": "449183256.55"
+    "total": "449183256.55",
+    "slug": "bekwara"
    },
    {
     "name": "BIASE",
@@ -3089,7 +3280,8 @@
     "ecology_transfer": "4020963.08",
     "ecology_net": "4020963.08",
     "vat": "232927298.83",
-    "total": "516161756.06"
+    "total": "516161756.06",
+    "slug": "biase"
    },
    {
     "name": "BOKI",
@@ -3102,7 +3294,8 @@
     "ecology_transfer": "4609822.15",
     "ecology_net": "4609822.15",
     "vat": "240960644.12",
-    "total": "564412228.86"
+    "total": "564412228.86",
+    "slug": "boki"
    },
    {
     "name": "CALABAR MUNICIPAL",
@@ -3115,7 +3308,8 @@
     "ecology_transfer": "3651688.78",
     "ecology_net": "3651688.78",
     "vat": "237763507.23",
-    "total": "496233749.79"
+    "total": "496233749.79",
+    "slug": "calabar-municipal"
    },
    {
     "name": "CALABAR SOUTH",
@@ -3128,7 +3322,8 @@
     "ecology_transfer": "3892250.13",
     "ecology_net": "3892250.13",
     "vat": "243560893.70",
-    "total": "518576857.02"
+    "total": "518576857.02",
+    "slug": "calabar-south"
    },
    {
     "name": "ETUNG",
@@ -3141,7 +3336,8 @@
     "ecology_transfer": "3047783.54",
     "ecology_net": "3047783.54",
     "vat": "190772369.14",
-    "total": "406208203.43"
+    "total": "406208203.43",
+    "slug": "etung"
    },
    {
     "name": "IKOM",
@@ -3154,7 +3350,8 @@
     "ecology_transfer": "4158657.66",
     "ecology_net": "4158657.66",
     "vat": "229706002.22",
-    "total": "522109026.00"
+    "total": "522109026.00",
+    "slug": "ikom"
    },
    {
     "name": "OBANLIKU",
@@ -3167,7 +3364,8 @@
     "ecology_transfer": "3588837.63",
     "ecology_net": "3588837.63",
     "vat": "205044608.03",
-    "total": "457750892.89"
+    "total": "457750892.89",
+    "slug": "obanliku"
    },
    {
     "name": "OBUBRA",
@@ -3180,7 +3378,8 @@
     "ecology_transfer": "3955441.34",
     "ecology_net": "3955441.34",
     "vat": "234472100.05",
-    "total": "513344261.80"
+    "total": "513344261.80",
+    "slug": "obubra"
    },
    {
     "name": "OBUDU",
@@ -3193,7 +3392,8 @@
     "ecology_transfer": "3744760.37",
     "ecology_net": "3744760.37",
     "vat": "228627341.57",
-    "total": "492973500.50"
+    "total": "492973500.50",
+    "slug": "obudu"
    },
    {
     "name": "ODUKPANI",
@@ -3206,7 +3406,8 @@
     "ecology_transfer": "4247663.70",
     "ecology_net": "4247663.70",
     "vat": "243946501.86",
-    "total": "543029924.82"
+    "total": "543029924.82",
+    "slug": "odukpani"
    },
    {
     "name": "OGAJA",
@@ -3219,7 +3420,8 @@
     "ecology_transfer": "3992075.19",
     "ecology_net": "3992075.19",
     "vat": "234214870.04",
-    "total": "515554042.73"
+    "total": "515554042.73",
+    "slug": "ogaja"
    },
    {
     "name": "YAKURR",
@@ -3232,7 +3434,8 @@
     "ecology_transfer": "4007812.86",
     "ecology_net": "4007812.86",
     "vat": "245844224.54",
-    "total": "528785381.63"
+    "total": "528785381.63",
+    "slug": "yakurr"
    },
    {
     "name": "YALA",
@@ -3245,7 +3448,8 @@
     "ecology_transfer": "4419770.06",
     "ecology_net": "4419770.06",
     "vat": "252662477.80",
-    "total": "563794287.62"
+    "total": "563794287.62",
+    "slug": "yala"
    }
   ],
   "DELTA": [
@@ -3260,7 +3464,8 @@
     "ecology_transfer": "3094993.43",
     "ecology_net": "3094993.43",
     "vat": "204831768.70",
-    "total": "425285792.43"
+    "total": "425285792.43",
+    "slug": "aniocha-north"
    },
    {
     "name": "ANIOCHA SOUTH",
@@ -3273,7 +3478,8 @@
     "ecology_transfer": "3373420.04",
     "ecology_net": "3373420.04",
     "vat": "221835003.91",
-    "total": "461914474.76"
+    "total": "461914474.76",
+    "slug": "aniocha-south"
    },
    {
     "name": "BOMADI",
@@ -3286,7 +3492,8 @@
     "ecology_transfer": "2883718.22",
     "ecology_net": "2883718.22",
     "vat": "196273067.83",
-    "total": "402035542.84"
+    "total": "402035542.84",
+    "slug": "bomadi"
    },
    {
     "name": "BURUTU",
@@ -3299,7 +3506,8 @@
     "ecology_transfer": "4144424.51",
     "ecology_net": "4144424.51",
     "vat": "254551060.79",
-    "total": "548312733.72"
+    "total": "548312733.72",
+    "slug": "burutu"
    },
    {
     "name": "ETHIOPE EAST",
@@ -3312,7 +3520,8 @@
     "ecology_transfer": "3770782.31",
     "ecology_net": "3770782.31",
     "vat": "250347268.71",
-    "total": "518631679.01"
+    "total": "518631679.01",
+    "slug": "ethiope-east"
    },
    {
     "name": "ETHIOPE WEST",
@@ -3325,7 +3534,8 @@
     "ecology_transfer": "3862565.89",
     "ecology_net": "3862565.89",
     "vat": "251673684.97",
-    "total": "526230040.92"
+    "total": "526230040.92",
+    "slug": "ethiope-west"
    },
    {
     "name": "IKA NORTH EAST",
@@ -3338,7 +3548,8 @@
     "ecology_transfer": "4095032.58",
     "ecology_net": "4095032.58",
     "vat": "242230074.96",
-    "total": "532080550.19"
+    "total": "532080550.19",
+    "slug": "ika-north-east"
    },
    {
     "name": "IKA SOUTH",
@@ -3351,7 +3562,8 @@
     "ecology_transfer": "3851438.05",
     "ecology_net": "3851438.05",
     "vat": "232252108.70",
-    "total": "505158549.81"
+    "total": "505158549.81",
+    "slug": "ika-south"
    },
    {
     "name": "ISOKO NORTH",
@@ -3364,7 +3576,8 @@
     "ecology_transfer": "3623919.38",
     "ecology_net": "3623919.38",
     "vat": "223517183.95",
-    "total": "480624797.01"
+    "total": "480624797.01",
+    "slug": "isoko-north"
    },
    {
     "name": "ISOKO SOUTH",
@@ -3377,7 +3590,8 @@
     "ecology_transfer": "4052350.71",
     "ecology_net": "4052350.71",
     "vat": "263099813.55",
-    "total": "551025959.07"
+    "total": "551025959.07",
+    "slug": "isoko-south"
    },
    {
     "name": "NDOKWA EAST",
@@ -3390,7 +3604,8 @@
     "ecology_transfer": "3405223.57",
     "ecology_net": "3405223.57",
     "vat": "204102239.76",
-    "total": "445514812.07"
+    "total": "445514812.07",
+    "slug": "ndokwa-east"
    },
    {
     "name": "NDOKWA WEST",
@@ -3403,7 +3618,8 @@
     "ecology_transfer": "3511973.13",
     "ecology_net": "3511973.13",
     "vat": "225966316.82",
-    "total": "475612006.49"
+    "total": "475612006.49",
+    "slug": "ndokwa-west"
    },
    {
     "name": "OKPE",
@@ -3416,7 +3632,8 @@
     "ecology_transfer": "3216891.59",
     "ecology_net": "3216891.59",
     "vat": "216825413.95",
-    "total": "446081772.88"
+    "total": "446081772.88",
+    "slug": "okpe"
    },
    {
     "name": "OSHIMILI NORTH",
@@ -3429,7 +3646,8 @@
     "ecology_transfer": "3150511.19",
     "ecology_net": "3150511.19",
     "vat": "209855570.26",
-    "total": "434298306.36"
+    "total": "434298306.36",
+    "slug": "oshimili-north"
    },
    {
     "name": "OSHIMILI SOUTH",
@@ -3442,7 +3660,8 @@
     "ecology_transfer": "3418668.03",
     "ecology_net": "3418668.03",
     "vat": "226098011.00",
-    "total": "469436137.72"
+    "total": "469436137.72",
+    "slug": "oshimili-south"
    },
    {
     "name": "PATANI",
@@ -3455,7 +3674,8 @@
     "ecology_transfer": "2823281.67",
     "ecology_net": "2823281.67",
     "vat": "187302230.47",
-    "total": "388560872.65"
+    "total": "388560872.65",
+    "slug": "patani"
    },
    {
     "name": "SAPELE",
@@ -3468,7 +3688,8 @@
     "ecology_transfer": "3556141.52",
     "ecology_net": "3556141.52",
     "vat": "236654863.22",
-    "total": "489782901.52"
+    "total": "489782901.52",
+    "slug": "sapele"
    },
    {
     "name": "UDU",
@@ -3481,7 +3702,8 @@
     "ecology_transfer": "3738914.51",
     "ecology_net": "3738914.51",
     "vat": "223141050.20",
-    "total": "488012630.17"
+    "total": "488012630.17",
+    "slug": "udu"
    },
    {
     "name": "UGHELLI NORTH",
@@ -3494,7 +3716,8 @@
     "ecology_transfer": "4882913.53",
     "ecology_net": "4882913.53",
     "vat": "307305477.51",
-    "total": "653474555.06"
+    "total": "653474555.06",
+    "slug": "ughelli-north"
    },
    {
     "name": "UGHELLI SOUTH",
@@ -3507,7 +3730,8 @@
     "ecology_transfer": "3870761.01",
     "ecology_net": "3870761.01",
     "vat": "256403306.35",
-    "total": "531732622.84"
+    "total": "531732622.84",
+    "slug": "ughelli-south"
    },
    {
     "name": "UKWUANI",
@@ -3520,7 +3744,8 @@
     "ecology_transfer": "3069857.22",
     "ecology_net": "3069857.22",
     "vat": "212259226.00",
-    "total": "431355382.52"
+    "total": "431355382.52",
+    "slug": "ukwuani"
    },
    {
     "name": "UVWIE",
@@ -3533,7 +3758,8 @@
     "ecology_transfer": "3607041.36",
     "ecology_net": "3607041.36",
     "vat": "245932197.47",
-    "total": "502932905.51"
+    "total": "502932905.51",
+    "slug": "uvwie"
    },
    {
     "name": "WARRI SOUTH",
@@ -3546,7 +3772,8 @@
     "ecology_transfer": "4482515.24",
     "ecology_net": "4482515.24",
     "vat": "298962793.00",
-    "total": "617652969.77"
+    "total": "617652969.77",
+    "slug": "warri-south"
    },
    {
     "name": "WARRI NORTH",
@@ -3559,7 +3786,8 @@
     "ecology_transfer": "3688847.37",
     "ecology_net": "3688847.37",
     "vat": "220269832.73",
-    "total": "481620936.65"
+    "total": "481620936.65",
+    "slug": "warri-north"
    },
    {
     "name": "WARRI SOUTH-WEST",
@@ -3572,7 +3800,8 @@
     "ecology_transfer": "3542557.03",
     "ecology_net": "3542557.03",
     "vat": "210502198.18",
-    "total": "461503231.59"
+    "total": "461503231.59",
+    "slug": "warri-south-west"
    }
   ],
   "EBONYI": [
@@ -3587,7 +3816,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8045621.51",
     "vat": "238598417.21",
-    "total": "523026964.00"
+    "total": "523026964.00",
+    "slug": "abakaliki"
    },
    {
     "name": "AFIKPO NORTH",
@@ -3600,7 +3830,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7554825.95",
     "vat": "240913961.02",
-    "total": "508745147.96"
+    "total": "508745147.96",
+    "slug": "afikpo-north"
    },
    {
     "name": "AFIKPO SOUTH",
@@ -3613,7 +3844,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7619862.53",
     "vat": "241132345.98",
-    "total": "511187147.55"
+    "total": "511187147.55",
+    "slug": "afikpo-south"
    },
    {
     "name": "EBONYI",
@@ -3626,7 +3858,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7347676.68",
     "vat": "226809419.04",
-    "total": "486938872.06"
+    "total": "486938872.06",
+    "slug": "ebonyi"
    },
    {
     "name": "EZZA NORTH",
@@ -3639,7 +3872,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7323833.06",
     "vat": "235706829.78",
-    "total": "495435663.86"
+    "total": "495435663.86",
+    "slug": "ezza-north"
    },
    {
     "name": "EZZA SOUTH",
@@ -3652,7 +3886,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7612333.31",
     "vat": "229826068.58",
-    "total": "499102463.57"
+    "total": "499102463.57",
+    "slug": "ezza-south"
    },
    {
     "name": "IKWO",
@@ -3665,7 +3900,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8894431.57",
     "vat": "268386410.22",
-    "total": "583080003.40"
+    "total": "583080003.40",
+    "slug": "ikwo"
    },
    {
     "name": "ISHIELU",
@@ -3678,7 +3914,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7878450.52",
     "vat": "238278656.15",
-    "total": "517002747.06"
+    "total": "517002747.06",
+    "slug": "ishielu"
    },
    {
     "name": "IVO",
@@ -3691,7 +3928,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7128110.18",
     "vat": "224005943.55",
-    "total": "476532948.87"
+    "total": "476532948.87",
+    "slug": "ivo"
    },
    {
     "name": "IZZI",
@@ -3704,7 +3942,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9900914.20",
     "vat": "277608792.94",
-    "total": "626984075.91"
+    "total": "626984075.91",
+    "slug": "izzi"
    },
    {
     "name": "OHAOZARA",
@@ -3717,7 +3956,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7680981.39",
     "vat": "237131306.09",
-    "total": "509081520.06"
+    "total": "509081520.06",
+    "slug": "ohaozara"
    },
    {
     "name": "OHAUKWU",
@@ -3730,7 +3970,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8475372.95",
     "vat": "259732965.33",
-    "total": "559764203.45"
+    "total": "559764203.45",
+    "slug": "ohaukwu"
    },
    {
     "name": "ONICHA",
@@ -3743,7 +3984,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9282636.33",
     "vat": "278914365.51",
-    "total": "607306767.05"
+    "total": "607306767.05",
+    "slug": "onicha"
    }
   ],
   "EDO": [
@@ -3758,7 +4000,8 @@
     "ecology_transfer": "4818674.66",
     "ecology_net": "4818674.66",
     "vat": "311112943.04",
-    "total": "652078923.76"
+    "total": "652078923.76",
+    "slug": "akoko-edo"
    },
    {
     "name": "EGOR",
@@ -3771,7 +4014,8 @@
     "ecology_transfer": "4576692.39",
     "ecology_net": "4576692.39",
     "vat": "347963155.16",
-    "total": "674256825.85"
+    "total": "674256825.85",
+    "slug": "egor"
    },
    {
     "name": "ESAN CENTRAL",
@@ -3784,7 +4028,8 @@
     "ecology_transfer": "3028481.18",
     "ecology_net": "3028481.18",
     "vat": "236833632.86",
-    "total": "453232807.09"
+    "total": "453232807.09",
+    "slug": "esan-central"
    },
    {
     "name": "ESAN NORTH EAST",
@@ -3797,7 +4042,8 @@
     "ecology_transfer": "3117910.60",
     "ecology_net": "3117910.60",
     "vat": "243482768.05",
-    "total": "466240404.94"
+    "total": "466240404.94",
+    "slug": "esan-north-east"
    },
    {
     "name": "ESAN SOUTH EAST",
@@ -3810,7 +4056,8 @@
     "ecology_transfer": "3733214.37",
     "ecology_net": "3733214.37",
     "vat": "266398977.42",
-    "total": "531850489.99"
+    "total": "531850489.99",
+    "slug": "esan-south-east"
    },
    {
     "name": "ESAN WEST",
@@ -3823,7 +4070,8 @@
     "ecology_transfer": "3173097.25",
     "ecology_net": "3173097.25",
     "vat": "246560053.75",
-    "total": "473194102.98"
+    "total": "473194102.98",
+    "slug": "esan-west"
    },
    {
     "name": "ETSAKO CENTRAL",
@@ -3836,7 +4084,8 @@
     "ecology_transfer": "3176015.81",
     "ecology_net": "3176015.81",
     "vat": "231748247.68",
-    "total": "457895744.54"
+    "total": "457895744.54",
+    "slug": "etsako-central"
    },
    {
     "name": "ETSAKO EAST",
@@ -3849,7 +4098,8 @@
     "ecology_transfer": "3684443.12",
     "ecology_net": "3684443.12",
     "vat": "256107408.46",
-    "total": "517783445.87"
+    "total": "517783445.87",
+    "slug": "etsako-east"
    },
    {
     "name": "ETSAKO WEST",
@@ -3862,7 +4112,8 @@
     "ecology_transfer": "4055181.89",
     "ecology_net": "4055181.89",
     "vat": "280557523.48",
-    "total": "568449377.31"
+    "total": "568449377.31",
+    "slug": "etsako-west"
    },
    {
     "name": "IGUEBEN",
@@ -3875,7 +4126,8 @@
     "ecology_transfer": "2950739.90",
     "ecology_net": "2950739.90",
     "vat": "219935563.51",
-    "total": "430293854.55"
+    "total": "430293854.55",
+    "slug": "igueben"
    },
    {
     "name": "IKPOBA OKHA",
@@ -3888,7 +4140,8 @@
     "ecology_transfer": "5063140.59",
     "ecology_net": "5063140.59",
     "vat": "362746538.02",
-    "total": "722639266.03"
+    "total": "722639266.03",
+    "slug": "ikpoba-okha"
    },
    {
     "name": "OREDO",
@@ -3901,7 +4154,8 @@
     "ecology_transfer": "5210777.18",
     "ecology_net": "5210777.18",
     "vat": "364435350.14",
-    "total": "734396147.05"
+    "total": "734396147.05",
+    "slug": "oredo"
    },
    {
     "name": "ORHIONWON",
@@ -3914,7 +4168,8 @@
     "ecology_transfer": "4084245.03",
     "ecology_net": "4084245.03",
     "vat": "273502883.90",
-    "total": "563035545.16"
+    "total": "563035545.16",
+    "slug": "orhionwon"
    },
    {
     "name": "OVIA NORTH EAST",
@@ -3927,7 +4182,8 @@
     "ecology_transfer": "3895043.24",
     "ecology_net": "3895043.24",
     "vat": "259827532.33",
-    "total": "535925981.63"
+    "total": "535925981.63",
+    "slug": "ovia-north-east"
    },
    {
     "name": "OVIA SOUTH WEST",
@@ -3940,7 +4196,8 @@
     "ecology_transfer": "4251119.22",
     "ecology_net": "4251119.22",
     "vat": "251067026.69",
-    "total": "550855370.77"
+    "total": "550855370.77",
+    "slug": "ovia-south-west"
    },
    {
     "name": "OWAN EAST",
@@ -3953,7 +4210,8 @@
     "ecology_transfer": "3729114.65",
     "ecology_net": "3729114.65",
     "vat": "260081446.29",
-    "total": "524963787.27"
+    "total": "524963787.27",
+    "slug": "owan-east"
    },
    {
     "name": "OWAN WEST",
@@ -3966,7 +4224,8 @@
     "ecology_transfer": "3058380.38",
     "ecology_net": "3058380.38",
     "vat": "233080822.30",
-    "total": "451329862.93"
+    "total": "451329862.93",
+    "slug": "owan-west"
    },
    {
     "name": "UHUNMWODE",
@@ -3979,7 +4238,8 @@
     "ecology_transfer": "3805845.84",
     "ecology_net": "3805845.84",
     "vat": "244177715.42",
-    "total": "513517730.66"
+    "total": "513517730.66",
+    "slug": "uhunmwode"
    }
   ],
   "EKITI": [
@@ -3994,7 +4254,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8943899.68",
     "vat": "303037338.77",
-    "total": "624128309.01"
+    "total": "624128309.01",
+    "slug": "ado-ekiti"
    },
    {
     "name": "AIYEKIRE",
@@ -4007,7 +4268,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6805703.29",
     "vat": "227039372.10",
-    "total": "471209180.27"
+    "total": "471209180.27",
+    "slug": "aiyekire"
    },
    {
     "name": "EFON",
@@ -4020,7 +4282,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6489142.39",
     "vat": "198023069.12",
-    "total": "429984250.14"
+    "total": "429984250.14",
+    "slug": "efon"
    },
    {
     "name": "EKITI EAST",
@@ -4033,7 +4296,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6700391.81",
     "vat": "222189425.81",
-    "total": "462519558.68"
+    "total": "462519558.68",
+    "slug": "ekiti-east"
    },
    {
     "name": "EKITI SOUTH WEST",
@@ -4046,7 +4310,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7097020.63",
     "vat": "235132406.12",
-    "total": "489677863.93"
+    "total": "489677863.93",
+    "slug": "ekiti-south-west"
    },
    {
     "name": "EKITI WEST",
@@ -4059,7 +4324,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7234761.49",
     "vat": "242055825.24",
-    "total": "501650124.35"
+    "total": "501650124.35",
+    "slug": "ekiti-west"
    },
    {
     "name": "EMURE",
@@ -4072,7 +4338,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5961488.39",
     "vat": "201312107.70",
-    "total": "415309063.04"
+    "total": "415309063.04",
+    "slug": "emure"
    },
    {
     "name": "IDO-OSI",
@@ -4085,7 +4352,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7344076.80",
     "vat": "232212869.20",
-    "total": "495105758.12"
+    "total": "495105758.12",
+    "slug": "ido-osi"
    },
    {
     "name": "IJERO",
@@ -4098,7 +4366,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7857870.26",
     "vat": "261721367.36",
-    "total": "543617265.59"
+    "total": "543617265.59",
+    "slug": "ijero"
    },
    {
     "name": "IKERE",
@@ -4111,7 +4380,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6861646.34",
     "vat": "226642394.66",
-    "total": "472714581.07"
+    "total": "472714581.07",
+    "slug": "ikere"
    },
    {
     "name": "IKOLE",
@@ -4124,7 +4394,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7353385.42",
     "vat": "236628887.89",
-    "total": "500045314.07"
+    "total": "500045314.07",
+    "slug": "ikole"
    },
    {
     "name": "ILEJEMEJI",
@@ -4137,7 +4408,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5160313.86",
     "vat": "177458406.27",
-    "total": "362846753.18"
+    "total": "362846753.18",
+    "slug": "ilejemeji"
    },
    {
     "name": "IREPODUN/IFELODUN",
@@ -4150,7 +4422,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6540349.60",
     "vat": "218017846.69",
-    "total": "452660544.54"
+    "total": "452660544.54",
+    "slug": "irepodun-ifelodun"
    },
    {
     "name": "ISE/ORUN",
@@ -4163,7 +4436,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6382316.05",
     "vat": "210724925.90",
-    "total": "439605002.07"
+    "total": "439605002.07",
+    "slug": "ise-orun"
    },
    {
     "name": "MOBA",
@@ -4176,7 +4450,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6845120.05",
     "vat": "226235469.10",
-    "total": "471721460.28"
+    "total": "471721460.28",
+    "slug": "moba"
    },
    {
     "name": "OYE",
@@ -4189,7 +4464,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6653990.59",
     "vat": "220415344.07",
-    "total": "459070437.49"
+    "total": "459070437.49",
+    "slug": "oye"
    }
   ],
   "ENUGU": [
@@ -4204,7 +4480,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8335269.08",
     "vat": "250245525.32",
-    "total": "549285095.53"
+    "total": "549285095.53",
+    "slug": "agwu"
    },
    {
     "name": "ANINRI",
@@ -4217,7 +4494,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7023063.23",
     "vat": "219732740.57",
-    "total": "472310762.77"
+    "total": "472310762.77",
+    "slug": "aninri"
    },
    {
     "name": "ENUGU EAST",
@@ -4230,7 +4508,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9506460.45",
     "vat": "288595535.24",
-    "total": "629617096.70"
+    "total": "629617096.70",
+    "slug": "enugu-east"
    },
    {
     "name": "ENUGU NORTH",
@@ -4243,7 +4522,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8936422.04",
     "vat": "272376780.51",
-    "total": "593078005.44"
+    "total": "593078005.44",
+    "slug": "enugu-north"
    },
    {
     "name": "ENUGU SOUTH",
@@ -4256,7 +4536,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8640490.97",
     "vat": "250524546.45",
-    "total": "560056287.30"
+    "total": "560056287.30",
+    "slug": "enugu-south"
    },
    {
     "name": "EZEAGU",
@@ -4269,7 +4550,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8307557.99",
     "vat": "236784295.23",
-    "total": "534250782.38"
+    "total": "534250782.38",
+    "slug": "ezeagu"
    },
    {
     "name": "IGBO ETITI",
@@ -4282,7 +4564,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8388024.30",
     "vat": "255510450.41",
-    "total": "556604428.82"
+    "total": "556604428.82",
+    "slug": "igbo-etiti"
    },
    {
     "name": "IGBO EZE NORTH",
@@ -4295,7 +4578,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9078503.62",
     "vat": "279283145.70",
-    "total": "605181456.14"
+    "total": "605181456.14",
+    "slug": "igbo-eze-north"
    },
    {
     "name": "IGBO EZE SOUTH",
@@ -4308,7 +4592,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8260769.62",
     "vat": "226177702.40",
-    "total": "521547953.22"
+    "total": "521547953.22",
+    "slug": "igbo-eze-south"
    },
    {
     "name": "ISI UZO",
@@ -4321,7 +4606,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7725203.35",
     "vat": "226692636.14",
-    "total": "503698892.41"
+    "total": "503698892.41",
+    "slug": "isi-uzo"
    },
    {
     "name": "NKANU EAST",
@@ -4334,7 +4620,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8087768.62",
     "vat": "226862701.65",
-    "total": "516324886.23"
+    "total": "516324886.23",
+    "slug": "nkanu-east"
    },
    {
     "name": "NKANU WEST",
@@ -4347,7 +4634,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7852656.36",
     "vat": "225877837.59",
-    "total": "507222351.10"
+    "total": "507222351.10",
+    "slug": "nkanu-west"
    },
    {
     "name": "NSUKKA",
@@ -4360,7 +4648,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10170217.25",
     "vat": "303064841.69",
-    "total": "667543610.73"
+    "total": "667543610.73",
+    "slug": "nsukka"
    },
    {
     "name": "OJI RIVER",
@@ -4373,7 +4662,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6978199.58",
     "vat": "216352274.01",
-    "total": "467233859.98"
+    "total": "467233859.98",
+    "slug": "oji-river"
    },
    {
     "name": "UDENU",
@@ -4386,7 +4676,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7723738.43",
     "vat": "240928398.58",
-    "total": "518541797.77"
+    "total": "518541797.77",
+    "slug": "udenu"
    },
    {
     "name": "UDI",
@@ -4399,7 +4690,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8770202.00",
     "vat": "267236917.52",
-    "total": "581993884.35"
+    "total": "581993884.35",
+    "slug": "udi"
    },
    {
     "name": "UZO UWANI",
@@ -4412,7 +4704,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7262939.35",
     "vat": "215354145.78",
-    "total": "475965701.74"
+    "total": "475965701.74",
+    "slug": "uzo-uwani"
    }
   ],
   "GOMBE": [
@@ -4427,7 +4720,8 @@
     "ecology_transfer": "5794073.82",
     "ecology_net": "5794073.82",
     "vat": "330742902.29",
-    "total": "737393913.62"
+    "total": "737393913.62",
+    "slug": "akko"
    },
    {
     "name": "BALANGA",
@@ -4440,7 +4734,8 @@
     "ecology_transfer": "4207844.68",
     "ecology_net": "4207844.68",
     "vat": "271383880.07",
-    "total": "567958723.59"
+    "total": "567958723.59",
+    "slug": "balanga"
    },
    {
     "name": "BILLIRI",
@@ -4453,7 +4748,8 @@
     "ecology_transfer": "4235103.23",
     "ecology_net": "4235103.23",
     "vat": "266454822.53",
-    "total": "564646525.97"
+    "total": "564646525.97",
+    "slug": "billiri"
    },
    {
     "name": "DUKKU",
@@ -4466,7 +4762,8 @@
     "ecology_transfer": "4614716.44",
     "ecology_net": "4614716.44",
     "vat": "268845214.11",
-    "total": "592834472.06"
+    "total": "592834472.06",
+    "slug": "dukku"
    },
    {
     "name": "FUNAKAYE",
@@ -4479,7 +4776,8 @@
     "ecology_transfer": "4488443.30",
     "ecology_net": "4488443.30",
     "vat": "282534303.56",
-    "total": "598611271.06"
+    "total": "598611271.06",
+    "slug": "funakaye"
    },
    {
     "name": "GOMBE",
@@ -4492,7 +4790,8 @@
     "ecology_transfer": "4887344.59",
     "ecology_net": "4887344.59",
     "vat": "297652132.81",
-    "total": "641419595.47"
+    "total": "641419595.47",
+    "slug": "gombe"
    },
    {
     "name": "KALTUNGO",
@@ -4505,7 +4804,8 @@
     "ecology_transfer": "3832129.79",
     "ecology_net": "3832129.79",
     "vat": "241660786.72",
-    "total": "511439577.87"
+    "total": "511439577.87",
+    "slug": "kaltungo"
    },
    {
     "name": "KWAMI",
@@ -4518,7 +4818,8 @@
     "ecology_transfer": "4110665.08",
     "ecology_net": "4110665.08",
     "vat": "263211734.79",
-    "total": "552833350.78"
+    "total": "552833350.78",
+    "slug": "kwami"
    },
    {
     "name": "NAFADA",
@@ -4531,7 +4832,8 @@
     "ecology_transfer": "3747621.54",
     "ecology_net": "3747621.54",
     "vat": "236156159.27",
-    "total": "499962343.11"
+    "total": "499962343.11",
+    "slug": "nafada"
    },
    {
     "name": "SHOMGOM",
@@ -4544,7 +4846,8 @@
     "ecology_transfer": "3554144.60",
     "ecology_net": "3554144.60",
     "vat": "242473216.67",
-    "total": "493479196.83"
+    "total": "493479196.83",
+    "slug": "shomgom"
    },
    {
     "name": "YAMALTU/DEBA",
@@ -4557,7 +4860,8 @@
     "ecology_transfer": "4850830.98",
     "ecology_net": "4850830.98",
     "vat": "291611254.22",
-    "total": "632628981.45"
+    "total": "632628981.45",
+    "slug": "yamaltu-deba"
    }
   ],
   "IMO": [
@@ -4572,7 +4876,8 @@
     "ecology_transfer": "3791876.02",
     "ecology_net": "3791876.02",
     "vat": "237177926.56",
-    "total": "505699559.68"
+    "total": "505699559.68",
+    "slug": "aboh-mbaise"
    },
    {
     "name": "AHIAZU MBAISE",
@@ -4585,7 +4890,8 @@
     "ecology_transfer": "3568346.47",
     "ecology_net": "3568346.47",
     "vat": "225453354.32",
-    "total": "478308021.43"
+    "total": "478308021.43",
+    "slug": "ahiazu-mbaise"
    },
    {
     "name": "EHIME MBANO",
@@ -4598,7 +4904,8 @@
     "ecology_transfer": "3278202.71",
     "ecology_net": "3278202.71",
     "vat": "206518288.59",
-    "total": "438865431.91"
+    "total": "438865431.91",
+    "slug": "ehime-mbano"
    },
    {
     "name": "EZINIHITTE MBAISE",
@@ -4611,7 +4918,8 @@
     "ecology_transfer": "3486621.47",
     "ecology_net": "3486621.47",
     "vat": "222938374.36",
-    "total": "470146835.78"
+    "total": "470146835.78",
+    "slug": "ezinihitte-mbaise"
    },
    {
     "name": "IDEATO NORTH",
@@ -4624,7 +4932,8 @@
     "ecology_transfer": "3738726.20",
     "ecology_net": "3738726.20",
     "vat": "219533748.07",
-    "total": "483644063.15"
+    "total": "483644063.15",
+    "slug": "ideato-north"
    },
    {
     "name": "IDEATO SOUTH",
@@ -4637,7 +4946,8 @@
     "ecology_transfer": "3751245.23",
     "ecology_net": "3751245.23",
     "vat": "220231537.76",
-    "total": "485221198.96"
+    "total": "485221198.96",
+    "slug": "ideato-south"
    },
    {
     "name": "IHITTE UBOMA",
@@ -4650,7 +4960,8 @@
     "ecology_transfer": "3357562.33",
     "ecology_net": "3357562.33",
     "vat": "201692502.02",
-    "total": "439186780.37"
+    "total": "439186780.37",
+    "slug": "ihitte-uboma"
    },
    {
     "name": "IKEDURU",
@@ -4663,7 +4974,8 @@
     "ecology_transfer": "3556353.89",
     "ecology_net": "3556353.89",
     "vat": "215227632.45",
-    "total": "466798555.01"
+    "total": "466798555.01",
+    "slug": "ikeduru"
    },
    {
     "name": "ISIALA MBANO",
@@ -4676,7 +4988,8 @@
     "ecology_transfer": "4001185.75",
     "ecology_net": "4001185.75",
     "vat": "238638879.32",
-    "total": "521391274.00"
+    "total": "521391274.00",
+    "slug": "isiala-mbano"
    },
    {
     "name": "ISU",
@@ -4689,7 +5002,8 @@
     "ecology_transfer": "3536488.21",
     "ecology_net": "3536488.21",
     "vat": "222405439.26",
-    "total": "472963604.77"
+    "total": "472963604.77",
+    "slug": "isu"
    },
    {
     "name": "MBAITOLI",
@@ -4702,7 +5016,8 @@
     "ecology_transfer": "4362109.79",
     "ecology_net": "4362109.79",
     "vat": "257028219.51",
-    "total": "565052400.62"
+    "total": "565052400.62",
+    "slug": "mbaitoli"
    },
    {
     "name": "NGOR/OKPALA",
@@ -4715,7 +5030,8 @@
     "ecology_transfer": "3704719.70",
     "ecology_net": "3704719.70",
     "vat": "220256644.93",
-    "total": "482099238.44"
+    "total": "482099238.44",
+    "slug": "ngor-okpala"
    },
    {
     "name": "NJABA",
@@ -4728,7 +5044,8 @@
     "ecology_transfer": "3346747.86",
     "ecology_net": "3346747.86",
     "vat": "213235165.75",
-    "total": "450530730.55"
+    "total": "450530730.55",
+    "slug": "njaba"
    },
    {
     "name": "NKWANGELE",
@@ -4741,7 +5058,8 @@
     "ecology_transfer": "3256930.79",
     "ecology_net": "3256930.79",
     "vat": "205353410.88",
-    "total": "436207357.52"
+    "total": "436207357.52",
+    "slug": "nkwangele"
    },
    {
     "name": "NKWERRE",
@@ -4754,7 +5072,8 @@
     "ecology_transfer": "2901409.06",
     "ecology_net": "2901409.06",
     "vat": "182463256.11",
-    "total": "388203114.74"
+    "total": "388203114.74",
+    "slug": "nkwerre"
    },
    {
     "name": "OBOWO",
@@ -4767,7 +5086,8 @@
     "ecology_transfer": "3145089.53",
     "ecology_net": "3145089.53",
     "vat": "200446618.19",
-    "total": "423506032.82"
+    "total": "423506032.82",
+    "slug": "obowo"
    },
    {
     "name": "OGUTA",
@@ -4780,7 +5100,8 @@
     "ecology_transfer": "3692222.29",
     "ecology_net": "3692222.29",
     "vat": "212239406.12",
-    "total": "472866087.78"
+    "total": "472866087.78",
+    "slug": "oguta"
    },
    {
     "name": "OHAJI/EGBEMA",
@@ -4793,7 +5114,8 @@
     "ecology_transfer": "3996396.16",
     "ecology_net": "3996396.16",
     "vat": "230965561.29",
-    "total": "513039489.86"
+    "total": "513039489.86",
+    "slug": "ohaji-egbema"
    },
    {
     "name": "OKIGWE",
@@ -4806,7 +5128,8 @@
     "ecology_transfer": "3501427.82",
     "ecology_net": "3501427.82",
     "vat": "207136967.02",
-    "total": "454617581.19"
+    "total": "454617581.19",
+    "slug": "okigwe"
    },
    {
     "name": "ONUIMO",
@@ -4819,7 +5142,8 @@
     "ecology_transfer": "3110651.86",
     "ecology_net": "3110651.86",
     "vat": "191508941.24",
-    "total": "411825312.50"
+    "total": "411825312.50",
+    "slug": "onuimo"
    },
    {
     "name": "ORLU",
@@ -4832,7 +5156,8 @@
     "ecology_transfer": "3421289.61",
     "ecology_net": "3421289.61",
     "vat": "212101553.57",
-    "total": "454388757.57"
+    "total": "454388757.57",
+    "slug": "orlu"
    },
    {
     "name": "ORSU",
@@ -4845,7 +5170,8 @@
     "ecology_transfer": "3328172.75",
     "ecology_net": "3328172.75",
     "vat": "201341475.44",
-    "total": "436830848.15"
+    "total": "436830848.15",
+    "slug": "orsu"
    },
    {
     "name": "ORU",
@@ -4858,7 +5184,8 @@
     "ecology_transfer": "3219201.91",
     "ecology_net": "3219201.91",
     "vat": "197465971.38",
-    "total": "425402671.18"
+    "total": "425402671.18",
+    "slug": "oru"
    },
    {
     "name": "ORU WEST",
@@ -4871,7 +5198,8 @@
     "ecology_transfer": "3330221.99",
     "ecology_net": "3330221.99",
     "vat": "200151964.29",
-    "total": "435725067.91"
+    "total": "435725067.91",
+    "slug": "oru-west"
    },
    {
     "name": "OWERRI MUNICIPAL",
@@ -4884,7 +5212,8 @@
     "ecology_transfer": "3360719.76",
     "ecology_net": "3360719.76",
     "vat": "204756997.29",
-    "total": "442606453.46"
+    "total": "442606453.46",
+    "slug": "owerri-municipal"
    },
    {
     "name": "OWERRI NORTH",
@@ -4897,7 +5226,8 @@
     "ecology_transfer": "3575234.55",
     "ecology_net": "3575234.55",
     "vat": "227581778.69",
-    "total": "481000834.56"
+    "total": "481000834.56",
+    "slug": "owerri-north"
    },
    {
     "name": "OWERRI WEST",
@@ -4910,7 +5240,8 @@
     "ecology_transfer": "3198349.95",
     "ecology_net": "3198349.95",
     "vat": "191517468.20",
-    "total": "417768470.23"
+    "total": "417768470.23",
+    "slug": "owerri-west"
    }
   ],
   "JIGAWA": [
@@ -4925,7 +5256,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6679934.10",
     "vat": "222091789.15",
-    "total": "461145787.04"
+    "total": "461145787.04",
+    "slug": "auyo"
    },
    {
     "name": "BABURA",
@@ -4938,7 +5270,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7900433.11",
     "vat": "258141888.03",
-    "total": "540764557.54"
+    "total": "540764557.54",
+    "slug": "babura"
    },
    {
     "name": "BIRNIN KUDU",
@@ -4951,7 +5284,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9804652.95",
     "vat": "308011349.39",
-    "total": "658315314.34"
+    "total": "658315314.34",
+    "slug": "birnin-kudu"
    },
    {
     "name": "BIRNIWA",
@@ -4964,7 +5298,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7416073.81",
     "vat": "226984370.24",
-    "total": "491538448.04"
+    "total": "491538448.04",
+    "slug": "birniwa"
    },
    {
     "name": "GAGARAWA",
@@ -4977,7 +5312,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6363638.26",
     "vat": "197644516.44",
-    "total": "424709995.02"
+    "total": "424709995.02",
+    "slug": "gagarawa"
    },
    {
     "name": "BUJI",
@@ -4990,7 +5326,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6242560.14",
     "vat": "205686862.42",
-    "total": "428966738.78"
+    "total": "428966738.78",
+    "slug": "buji"
    },
    {
     "name": "DUTSE",
@@ -5003,7 +5340,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8762840.62",
     "vat": "276163147.71",
-    "total": "589227403.00"
+    "total": "589227403.00",
+    "slug": "dutse"
    },
    {
     "name": "GARKI",
@@ -5016,7 +5354,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7354380.51",
     "vat": "231676094.02",
-    "total": "494328709.51"
+    "total": "494328709.51",
+    "slug": "garki"
    },
    {
     "name": "GUMEL",
@@ -5029,7 +5368,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6441949.26",
     "vat": "210324582.10",
-    "total": "440664331.68"
+    "total": "440664331.68",
+    "slug": "gumel"
    },
    {
     "name": "GURI",
@@ -5042,7 +5382,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6805568.75",
     "vat": "214046600.85",
-    "total": "457042510.37"
+    "total": "457042510.37",
+    "slug": "guri"
    },
    {
     "name": "GWARAM",
@@ -5055,7 +5396,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9466941.00",
     "vat": "288687833.18",
-    "total": "626504619.02"
+    "total": "626504619.02",
+    "slug": "gwaram"
    },
    {
     "name": "GWIWA",
@@ -5068,7 +5410,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6999511.07",
     "vat": "218546467.99",
-    "total": "468408877.71"
+    "total": "468408877.71",
+    "slug": "gwiwa"
    },
    {
     "name": "HADEJIA",
@@ -5081,7 +5424,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5908728.28",
     "vat": "209598369.20",
-    "total": "421597327.05"
+    "total": "421597327.05",
+    "slug": "hadejia"
    },
    {
     "name": "JAHUN",
@@ -5094,7 +5438,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8121358.47",
     "vat": "268086693.89",
-    "total": "558753740.56"
+    "total": "558753740.56",
+    "slug": "jahun"
    },
    {
     "name": "KAFIN HAUSA",
@@ -5107,7 +5452,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9134449.19",
     "vat": "287965883.77",
-    "total": "614333776.15"
+    "total": "614333776.15",
+    "slug": "kafin-hausa"
    },
    {
     "name": "KAUGAMA",
@@ -5120,7 +5466,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6694671.66",
     "vat": "220175591.38",
-    "total": "459647084.63"
+    "total": "459647084.63",
+    "slug": "kaugama"
    },
    {
     "name": "KAZAURE",
@@ -5133,7 +5480,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7084231.67",
     "vat": "236063215.78",
-    "total": "489643327.88"
+    "total": "489643327.88",
+    "slug": "kazaure"
    },
    {
     "name": "KIRI-KASAMMA",
@@ -5146,7 +5494,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7388729.79",
     "vat": "250288556.37",
-    "total": "514980061.22"
+    "total": "514980061.22",
+    "slug": "kiri-kasamma"
    },
    {
     "name": "KIYAWA",
@@ -5159,7 +5508,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7633640.99",
     "vat": "241472625.49",
-    "total": "514165609.44"
+    "total": "514165609.44",
+    "slug": "kiyawa"
    },
    {
     "name": "MAIGATARI",
@@ -5172,7 +5522,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7699646.69",
     "vat": "244694869.54",
-    "total": "519802859.20"
+    "total": "519802859.20",
+    "slug": "maigatari"
    },
    {
     "name": "MALAM MADORI",
@@ -5185,7 +5536,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7213025.08",
     "vat": "236024844.45",
-    "total": "494025091.59"
+    "total": "494025091.59",
+    "slug": "malam-madori"
    },
    {
     "name": "MIGA",
@@ -5198,7 +5550,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6616213.03",
     "vat": "220397292.38",
-    "total": "457185277.85"
+    "total": "457185277.85",
+    "slug": "miga"
    },
    {
     "name": "RINGIM",
@@ -5211,7 +5564,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8119539.02",
     "vat": "250525890.14",
-    "total": "540319472.52"
+    "total": "540319472.52",
+    "slug": "ringim"
    },
    {
     "name": "RONI",
@@ -5224,7 +5578,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6004467.77",
     "vat": "196424687.21",
-    "total": "411102311.26"
+    "total": "411102311.26",
+    "slug": "roni"
    },
    {
     "name": "SULE TAKARKAR",
@@ -5237,7 +5592,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7536324.06",
     "vat": "221546063.60",
-    "total": "489977580.64"
+    "total": "489977580.64",
+    "slug": "sule-takarkar"
    },
    {
     "name": "TAURA",
@@ -5250,7 +5606,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6854248.54",
     "vat": "221976201.45",
-    "total": "467009656.88"
+    "total": "467009656.88",
+    "slug": "taura"
    },
    {
     "name": "YANKWASHI",
@@ -5263,7 +5620,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6351315.64",
     "vat": "204923225.63",
-    "total": "431901774.47"
+    "total": "431901774.47",
+    "slug": "yankwashi"
    }
   ],
   "KADUNA": [
@@ -5278,7 +5636,8 @@
     "ecology_transfer": "5945746.99",
     "ecology_net": "5945746.99",
     "vat": "269451765.57",
-    "total": "685319959.43"
+    "total": "685319959.43",
+    "slug": "birnin-gwari"
    },
    {
     "name": "CHIKUN",
@@ -5291,7 +5650,8 @@
     "ecology_transfer": "6045792.14",
     "ecology_net": "6045792.14",
     "vat": "324349765.70",
-    "total": "749522991.74"
+    "total": "749522991.74",
+    "slug": "chikun"
    },
    {
     "name": "GIWA",
@@ -5304,7 +5664,8 @@
     "ecology_transfer": "5003375.80",
     "ecology_net": "5003375.80",
     "vat": "285588566.74",
-    "total": "638434876.68"
+    "total": "638434876.68",
+    "slug": "giwa"
    },
    {
     "name": "KAJURU",
@@ -5317,7 +5678,8 @@
     "ecology_transfer": "3852527.79",
     "ecology_net": "3852527.79",
     "vat": "202422741.38",
-    "total": "473554222.45"
+    "total": "473554222.45",
+    "slug": "kajuru"
    },
    {
     "name": "IGABI",
@@ -5330,7 +5692,8 @@
     "ecology_transfer": "6333381.77",
     "ecology_net": "6333381.77",
     "vat": "353710463.18",
-    "total": "799699861.91"
+    "total": "799699861.91",
+    "slug": "igabi"
    },
    {
     "name": "IKARA",
@@ -5343,7 +5706,8 @@
     "ecology_transfer": "4242794.48",
     "ecology_net": "4242794.48",
     "vat": "241768984.65",
-    "total": "541125607.65"
+    "total": "541125607.65",
+    "slug": "ikara"
    },
    {
     "name": "JABA",
@@ -5356,7 +5720,8 @@
     "ecology_transfer": "3699708.44",
     "ecology_net": "3699708.44",
     "vat": "223507548.88",
-    "total": "485271996.81"
+    "total": "485271996.81",
+    "slug": "jaba"
    },
    {
     "name": "JEMA'A",
@@ -5369,7 +5734,8 @@
     "ecology_transfer": "4929618.93",
     "ecology_net": "4929618.93",
     "vat": "281944711.80",
-    "total": "629631858.52"
+    "total": "629631858.52",
+    "slug": "jema-a"
    },
    {
     "name": "KACHIA",
@@ -5382,7 +5748,8 @@
     "ecology_transfer": "5437882.47",
     "ecology_net": "5437882.47",
     "vat": "265619843.76",
-    "total": "646945571.84"
+    "total": "646945571.84",
+    "slug": "kachia"
    },
    {
     "name": "KADUNA NORTH",
@@ -5395,7 +5762,8 @@
     "ecology_transfer": "5137172.42",
     "ecology_net": "5137172.42",
     "vat": "319349176.42",
-    "total": "682808196.35"
+    "total": "682808196.35",
+    "slug": "kaduna-north"
    },
    {
     "name": "KADUNA SOUTH",
@@ -5408,7 +5776,8 @@
     "ecology_transfer": "5484735.16",
     "ecology_net": "5484735.16",
     "vat": "340522569.59",
-    "total": "728477834.96"
+    "total": "728477834.96",
+    "slug": "kaduna-south"
    },
    {
     "name": "KAGARKO",
@@ -5421,7 +5790,8 @@
     "ecology_transfer": "4739765.88",
     "ecology_net": "4739765.88",
     "vat": "264041882.14",
-    "total": "598055513.80"
+    "total": "598055513.80",
+    "slug": "kagarko"
    },
    {
     "name": "KAURA",
@@ -5434,7 +5804,8 @@
     "ecology_transfer": "4106380.05",
     "ecology_net": "4106380.05",
     "vat": "255342486.40",
-    "total": "546095253.41"
+    "total": "546095253.41",
+    "slug": "kaura"
    },
    {
     "name": "KAURU",
@@ -5447,7 +5818,8 @@
     "ecology_transfer": "4228223.61",
     "ecology_net": "4228223.61",
     "vat": "230438547.53",
-    "total": "528285943.73"
+    "total": "528285943.73",
+    "slug": "kauru"
    },
    {
     "name": "KUBAU",
@@ -5460,7 +5832,8 @@
     "ecology_transfer": "4894582.75",
     "ecology_net": "4894582.75",
     "vat": "283512725.30",
-    "total": "628901504.81"
+    "total": "628901504.81",
+    "slug": "kubau"
    },
    {
     "name": "KUDAN",
@@ -5473,7 +5846,8 @@
     "ecology_transfer": "3796402.61",
     "ecology_net": "3796402.61",
     "vat": "215745645.20",
-    "total": "483694603.27"
+    "total": "483694603.27",
+    "slug": "kudan"
    },
    {
     "name": "LERE",
@@ -5486,7 +5860,8 @@
     "ecology_transfer": "5282402.06",
     "ecology_net": "5282402.06",
     "vat": "306779961.26",
-    "total": "679485712.95"
+    "total": "679485712.95",
+    "slug": "lere"
    },
    {
     "name": "MAKARFI",
@@ -5499,7 +5874,8 @@
     "ecology_transfer": "3553018.21",
     "ecology_net": "3553018.21",
     "vat": "219188169.10",
-    "total": "470827099.20"
+    "total": "470827099.20",
+    "slug": "makarfi"
    },
    {
     "name": "SABON GARI",
@@ -5512,7 +5888,8 @@
     "ecology_transfer": "4688202.99",
     "ecology_net": "4688202.99",
     "vat": "285798898.46",
-    "total": "617328228.40"
+    "total": "617328228.40",
+    "slug": "sabon-gari"
    },
    {
     "name": "SANGA",
@@ -5525,7 +5902,8 @@
     "ecology_transfer": "3930716.28",
     "ecology_net": "3930716.28",
     "vat": "220644384.66",
-    "total": "497908135.46"
+    "total": "497908135.46",
+    "slug": "sanga"
    },
    {
     "name": "SOBA",
@@ -5538,7 +5916,8 @@
     "ecology_transfer": "5010229.34",
     "ecology_net": "5010229.34",
     "vat": "288830233.32",
-    "total": "642290006.52"
+    "total": "642290006.52",
+    "slug": "soba"
    },
    {
     "name": "ZANGON KATAF",
@@ -5551,7 +5930,8 @@
     "ecology_transfer": "5605436.54",
     "ecology_net": "5605436.54",
     "vat": "299773167.40",
-    "total": "694013996.54"
+    "total": "694013996.54",
+    "slug": "zangon-kataf"
    },
    {
     "name": "ZARIA",
@@ -5564,7 +5944,8 @@
     "ecology_transfer": "5723635.01",
     "ecology_net": "5723635.01",
     "vat": "343273935.87",
-    "total": "747521821.76"
+    "total": "747521821.76",
+    "slug": "zaria"
    }
   ],
   "KANO": [
@@ -5579,7 +5960,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7345943.49",
     "vat": "242990427.63",
-    "total": "506549968.26"
+    "total": "506549968.26",
+    "slug": "ajingi"
    },
    {
     "name": "ALBASU",
@@ -5592,7 +5974,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7524176.69",
     "vat": "250577528.60",
-    "total": "520606797.81"
+    "total": "520606797.81",
+    "slug": "albasu"
    },
    {
     "name": "BAGWAI",
@@ -5605,7 +5988,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6860566.76",
     "vat": "237642127.81",
-    "total": "484290071.03"
+    "total": "484290071.03",
+    "slug": "bagwai"
    },
    {
     "name": "BEBEJI",
@@ -5618,7 +6002,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7442766.46",
     "vat": "249964534.80",
-    "total": "517170410.34"
+    "total": "517170410.34",
+    "slug": "bebeji"
    },
    {
     "name": "BICHI",
@@ -5631,7 +6016,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9020877.96",
     "vat": "291765595.58",
-    "total": "615083763.82"
+    "total": "615083763.82",
+    "slug": "bichi"
    },
    {
     "name": "BUNKURE",
@@ -5644,7 +6030,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7186977.85",
     "vat": "241452732.22",
-    "total": "499483438.30"
+    "total": "499483438.30",
+    "slug": "bunkure"
    },
    {
     "name": "DALA",
@@ -5657,7 +6044,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11600563.97",
     "vat": "358881310.56",
-    "total": "773868249.13"
+    "total": "773868249.13",
+    "slug": "dala"
    },
    {
     "name": "DANBATTA",
@@ -5670,7 +6058,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7903647.37",
     "vat": "259016852.01",
-    "total": "542464361.11"
+    "total": "542464361.11",
+    "slug": "danbatta"
    },
    {
     "name": "DAWAKIN KUDU",
@@ -5683,7 +6072,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8496114.12",
     "vat": "267269529.71",
-    "total": "571439524.11"
+    "total": "571439524.11",
+    "slug": "dawakin-kudu"
    },
    {
     "name": "DAWAKIN TOFA",
@@ -5696,7 +6086,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8555618.50",
     "vat": "277921599.66",
-    "total": "584626513.57"
+    "total": "584626513.57",
+    "slug": "dawakin-tofa"
    },
    {
     "name": "DOGUWA",
@@ -5709,7 +6100,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7929875.91",
     "vat": "232115709.23",
-    "total": "515221378.05"
+    "total": "515221378.05",
+    "slug": "doguwa"
    },
    {
     "name": "FAGGE",
@@ -5722,7 +6114,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7768771.85",
     "vat": "254687050.38",
-    "total": "533303873.57"
+    "total": "533303873.57",
+    "slug": "fagge"
    },
    {
     "name": "GABASAWA",
@@ -5735,7 +6128,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8117268.21",
     "vat": "260479225.93",
-    "total": "551328586.11"
+    "total": "551328586.11",
+    "slug": "gabasawa"
    },
    {
     "name": "GARKO",
@@ -5748,7 +6142,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7240639.67",
     "vat": "237477746.94",
-    "total": "497167268.53"
+    "total": "497167268.53",
+    "slug": "garko"
    },
    {
     "name": "GARUN MALLAM",
@@ -5761,7 +6156,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7202856.26",
     "vat": "215683780.45",
-    "total": "473069578.57"
+    "total": "473069578.57",
+    "slug": "garun-mallam"
    },
    {
     "name": "GAYA",
@@ -5774,7 +6170,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7784637.18",
     "vat": "255723549.94",
-    "total": "534932950.59"
+    "total": "534932950.59",
+    "slug": "gaya"
    },
    {
     "name": "GEZAWA",
@@ -5787,7 +6184,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8889516.01",
     "vat": "294119984.43",
-    "total": "613036789.63"
+    "total": "613036789.63",
+    "slug": "gezawa"
    },
    {
     "name": "GWALE",
@@ -5800,7 +6198,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10687613.26",
     "vat": "332012854.47",
-    "total": "714414307.73"
+    "total": "714414307.73",
+    "slug": "gwale"
    },
    {
     "name": "GWARZO",
@@ -5813,7 +6212,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7347998.13",
     "vat": "247656570.52",
-    "total": "511502146.50"
+    "total": "511502146.50",
+    "slug": "gwarzo"
    },
    {
     "name": "KABO",
@@ -5826,7 +6226,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7080285.59",
     "vat": "233369646.31",
-    "total": "487363956.86"
+    "total": "487363956.86",
+    "slug": "kabo"
    },
    {
     "name": "KANO MUNICIPAL",
@@ -5839,7 +6240,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10316049.26",
     "vat": "333654768.30",
-    "total": "703375018.23"
+    "total": "703375018.23",
+    "slug": "kano-municipal"
    },
    {
     "name": "KARAYE",
@@ -5852,7 +6254,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6865731.58",
     "vat": "227485569.07",
-    "total": "473841785.88"
+    "total": "473841785.88",
+    "slug": "karaye"
    },
    {
     "name": "KIBIYA",
@@ -5865,7 +6268,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6928929.59",
     "vat": "225272822.53",
-    "total": "473696648.03"
+    "total": "473696648.03",
+    "slug": "kibiya"
    },
    {
     "name": "KIRU",
@@ -5878,7 +6282,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8939152.87",
     "vat": "285930311.51",
-    "total": "606173098.62"
+    "total": "606173098.62",
+    "slug": "kiru"
    },
    {
     "name": "KUMBOTSO",
@@ -5891,7 +6296,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9133832.10",
     "vat": "300709430.89",
-    "total": "628318736.86"
+    "total": "628318736.86",
+    "slug": "kumbotso"
    },
    {
     "name": "KUNCHI",
@@ -5904,7 +6310,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7004003.53",
     "vat": "213089689.24",
-    "total": "463528409.71"
+    "total": "463528409.71",
+    "slug": "kunchi"
    },
    {
     "name": "KURA",
@@ -5917,7 +6324,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6859256.68",
     "vat": "228998631.04",
-    "total": "475202419.28"
+    "total": "475202419.28",
+    "slug": "kura"
    },
    {
     "name": "MADOBI",
@@ -5930,7 +6338,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6865465.83",
     "vat": "225219292.16",
-    "total": "471461723.18"
+    "total": "471461723.18",
+    "slug": "madobi"
    },
    {
     "name": "MAKODA",
@@ -5943,7 +6352,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8136716.34",
     "vat": "265853106.63",
-    "total": "557618363.79"
+    "total": "557618363.79",
+    "slug": "makoda"
    },
    {
     "name": "MINJIBIR",
@@ -5956,7 +6366,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8200369.70",
     "vat": "261776745.26",
-    "total": "555539178.82"
+    "total": "555539178.82",
+    "slug": "minjibir"
    },
    {
     "name": "NASSARAWA",
@@ -5969,7 +6380,8 @@
     "ecology_transfer": "0",
     "ecology_net": "14178221.88",
     "vat": "443152324.89",
-    "total": "950530671.69"
+    "total": "950530671.69",
+    "slug": "nassarawa"
    },
    {
     "name": "RANO",
@@ -5982,7 +6394,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7101558.28",
     "vat": "229395608.47",
-    "total": "483936751.73"
+    "total": "483936751.73",
+    "slug": "rano"
    },
    {
     "name": "RIMIN GADO",
@@ -5995,7 +6408,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7028206.63",
     "vat": "210139360.52",
-    "total": "461272801.31"
+    "total": "461272801.31",
+    "slug": "rimin-gado"
    },
    {
     "name": "ROGO",
@@ -6008,7 +6422,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8412941.34",
     "vat": "268384193.08",
-    "total": "569750066.15"
+    "total": "569750066.15",
+    "slug": "rogo"
    },
    {
     "name": "SHANONO",
@@ -6021,7 +6436,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6941487.49",
     "vat": "227106593.00",
-    "total": "476046260.74"
+    "total": "476046260.74",
+    "slug": "shanono"
    },
    {
     "name": "SUMAILA",
@@ -6034,7 +6450,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8785721.36",
     "vat": "280662544.10",
-    "total": "595394239.01"
+    "total": "595394239.01",
+    "slug": "sumaila"
    },
    {
     "name": "TAKAI",
@@ -6047,7 +6464,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7715271.81",
     "vat": "256541664.54",
-    "total": "533407303.24"
+    "total": "533407303.24",
+    "slug": "takai"
    },
    {
     "name": "TARAUNI",
@@ -6060,7 +6478,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8022753.42",
     "vat": "265364227.50",
-    "total": "553194179.98"
+    "total": "553194179.98",
+    "slug": "tarauni"
    },
    {
     "name": "TOFA",
@@ -6073,7 +6492,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6315940.88",
     "vat": "206796791.56",
-    "total": "433321407.82"
+    "total": "433321407.82",
+    "slug": "tofa"
    },
    {
     "name": "TSANYAWA",
@@ -6086,7 +6506,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6963549.12",
     "vat": "235194416.10",
-    "total": "485265046.36"
+    "total": "485265046.36",
+    "slug": "tsanyawa"
    },
    {
     "name": "TUDUN WADA",
@@ -6099,7 +6520,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8586303.37",
     "vat": "270279073.44",
-    "total": "577684552.57"
+    "total": "577684552.57",
+    "slug": "tudun-wada"
    },
    {
     "name": "UNGOGO",
@@ -6112,7 +6534,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10038862.80",
     "vat": "335612179.72",
-    "total": "695906091.92"
+    "total": "695906091.92",
+    "slug": "ungogo"
    },
    {
     "name": "WARAWA",
@@ -6125,7 +6548,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6551381.66",
     "vat": "221507221.53",
-    "total": "456794664.27"
+    "total": "456794664.27",
+    "slug": "warawa"
    },
    {
     "name": "WUDIL",
@@ -6138,7 +6562,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7703512.85",
     "vat": "248225982.07",
-    "total": "524303860.06"
+    "total": "524303860.06",
+    "slug": "wudil"
    }
   ],
   "KATSINA": [
@@ -6153,7 +6578,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7827896.35",
     "vat": "216319992.04",
-    "total": "495357513.72"
+    "total": "495357513.72",
+    "slug": "bakori"
    },
    {
     "name": "BATAGARAWA",
@@ -6166,7 +6592,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8066188.26",
     "vat": "232996834.10",
-    "total": "520985884.61"
+    "total": "520985884.61",
+    "slug": "batagarawa"
    },
    {
     "name": "BATSARI",
@@ -6179,7 +6606,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8775250.80",
     "vat": "244557025.47",
-    "total": "557424431.25"
+    "total": "557424431.25",
+    "slug": "batsari"
    },
    {
     "name": "BAURE",
@@ -6192,7 +6620,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8227670.35",
     "vat": "239084137.27",
-    "total": "532898530.97"
+    "total": "532898530.97",
+    "slug": "baure"
    },
    {
     "name": "BINDAWA",
@@ -6205,7 +6634,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7694667.03",
     "vat": "217734046.51",
-    "total": "492262665.55"
+    "total": "492262665.55",
+    "slug": "bindawa"
    },
    {
     "name": "CHARANCHI",
@@ -6218,7 +6648,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7197473.98",
     "vat": "210749991.22",
-    "total": "467885776.77"
+    "total": "467885776.77",
+    "slug": "charanchi"
    },
    {
     "name": "DAN-MUSA",
@@ -6231,7 +6662,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7221027.95",
     "vat": "199417659.21",
-    "total": "456838779.06"
+    "total": "456838779.06",
+    "slug": "dan-musa"
    },
    {
     "name": "DANDUME",
@@ -6244,7 +6676,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7731553.60",
     "vat": "214599440.67",
-    "total": "490249735.81"
+    "total": "490249735.81",
+    "slug": "dandume"
    },
    {
     "name": "DANJA",
@@ -6257,7 +6690,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7251829.68",
     "vat": "205107984.94",
-    "total": "463849422.68"
+    "total": "463849422.68",
+    "slug": "danja"
    },
    {
     "name": "DAURA",
@@ -6270,7 +6704,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8743484.27",
     "vat": "249646200.40",
-    "total": "561657984.66"
+    "total": "561657984.66",
+    "slug": "daura"
    },
    {
     "name": "DUTSI",
@@ -6283,7 +6718,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7216147.14",
     "vat": "202417254.82",
-    "total": "459809328.15"
+    "total": "459809328.15",
+    "slug": "dutsi"
    },
    {
     "name": "DUTSINMA",
@@ -6296,7 +6732,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8014772.11",
     "vat": "225936509.88",
-    "total": "511834211.09"
+    "total": "511834211.09",
+    "slug": "dutsinma"
    },
    {
     "name": "FASKARI",
@@ -6309,7 +6746,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8734284.62",
     "vat": "238425666.34",
-    "total": "549603407.15"
+    "total": "549603407.15",
+    "slug": "faskari"
    },
    {
     "name": "FUNTUA",
@@ -6322,7 +6760,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8713862.06",
     "vat": "252417462.93",
-    "total": "563540201.02"
+    "total": "563540201.02",
+    "slug": "funtua"
    },
    {
     "name": "INGAWA",
@@ -6335,7 +6774,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7609427.03",
     "vat": "225975354.92",
-    "total": "497958002.55"
+    "total": "497958002.55",
+    "slug": "ingawa"
    },
    {
     "name": "JIBIA",
@@ -6348,7 +6788,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8572592.56",
     "vat": "225972986.32",
-    "total": "531024207.62"
+    "total": "531024207.62",
+    "slug": "jibia"
    },
    {
     "name": "KAFUR",
@@ -6361,7 +6802,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8849368.80",
     "vat": "241670175.24",
-    "total": "556948977.92"
+    "total": "556948977.92",
+    "slug": "kafur"
    },
    {
     "name": "KAITA",
@@ -6374,7 +6816,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8471278.93",
     "vat": "232914406.81",
-    "total": "534807763.59"
+    "total": "534807763.59",
+    "slug": "kaita"
    },
    {
     "name": "KANKARA",
@@ -6387,7 +6830,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9289723.58",
     "vat": "261971449.72",
-    "total": "593306657.38"
+    "total": "593306657.38",
+    "slug": "kankara"
    },
    {
     "name": "KANKIA",
@@ -6400,7 +6844,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7397615.83",
     "vat": "217297276.59",
-    "total": "481606967.05"
+    "total": "481606967.05",
+    "slug": "kankia"
    },
    {
     "name": "KATSINA",
@@ -6413,7 +6858,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10188472.10",
     "vat": "296420374.69",
-    "total": "660203541.70"
+    "total": "660203541.70",
+    "slug": "katsina"
    },
    {
     "name": "KURFI",
@@ -6426,7 +6872,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7169046.89",
     "vat": "201260430.36",
-    "total": "456981970.53"
+    "total": "456981970.53",
+    "slug": "kurfi"
    },
    {
     "name": "KUSADA",
@@ -6439,7 +6886,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6772848.89",
     "vat": "192584720.63",
-    "total": "434302799.28"
+    "total": "434302799.28",
+    "slug": "kusada"
    },
    {
     "name": "MAIADUA",
@@ -6452,7 +6900,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8239069.15",
     "vat": "240862008.77",
-    "total": "535149867.46"
+    "total": "535149867.46",
+    "slug": "maiadua"
    },
    {
     "name": "MALUMFASHI",
@@ -6465,7 +6914,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8198863.18",
     "vat": "232212827.35",
-    "total": "524720842.79"
+    "total": "524720842.79",
+    "slug": "malumfashi"
    },
    {
     "name": "MANI",
@@ -6478,7 +6928,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7777210.93",
     "vat": "229392297.94",
-    "total": "507293327.91"
+    "total": "507293327.91",
+    "slug": "mani"
    },
    {
     "name": "MASHI",
@@ -6491,7 +6942,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7940550.04",
     "vat": "227577002.55",
-    "total": "511002174.26"
+    "total": "511002174.26",
+    "slug": "mashi"
    },
    {
     "name": "MATAZU",
@@ -6504,7 +6956,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6688441.08",
     "vat": "200191717.84",
-    "total": "439363102.93"
+    "total": "439363102.93",
+    "slug": "matazu"
    },
    {
     "name": "MUSAWA",
@@ -6517,7 +6970,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8003142.91",
     "vat": "226904320.02",
-    "total": "512447447.85"
+    "total": "512447447.85",
+    "slug": "musawa"
    },
    {
     "name": "RIMI",
@@ -6530,7 +6984,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7219316.61",
     "vat": "218391569.99",
-    "total": "476630190.64"
+    "total": "476630190.64",
+    "slug": "rimi"
    },
    {
     "name": "SABUWA",
@@ -6543,7 +6998,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7479844.86",
     "vat": "210009566.71",
-    "total": "476805891.42"
+    "total": "476805891.42",
+    "slug": "sabuwa"
    },
    {
     "name": "SAFANA",
@@ -6556,7 +7012,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8025719.99",
     "vat": "232619752.91",
-    "total": "519201978.16"
+    "total": "519201978.16",
+    "slug": "safana"
    },
    {
     "name": "SANDAMU",
@@ -6569,7 +7026,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7778434.51",
     "vat": "210595558.47",
-    "total": "487670523.61"
+    "total": "487670523.61",
+    "slug": "sandamu"
    },
    {
     "name": "ZANGO",
@@ -6582,7 +7040,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7623504.03",
     "vat": "218864816.37",
-    "total": "491002393.89"
+    "total": "491002393.89",
+    "slug": "zango"
    }
   ],
   "KEBBI": [
@@ -6597,7 +7056,8 @@
     "ecology_transfer": "3051932.02",
     "ecology_net": "3051932.02",
     "vat": "176682364.29",
-    "total": "391614315.25"
+    "total": "391614315.25",
+    "slug": "alieru"
    },
    {
     "name": "AREWA",
@@ -6610,7 +7070,8 @@
     "ecology_transfer": "4986736.06",
     "ecology_net": "4986736.06",
     "vat": "232608337.01",
-    "total": "581044812.10"
+    "total": "581044812.10",
+    "slug": "arewa"
    },
    {
     "name": "ARGUNGU",
@@ -6623,7 +7084,8 @@
     "ecology_transfer": "4200286.66",
     "ecology_net": "4200286.66",
     "vat": "238034326.93",
-    "total": "533504977.05"
+    "total": "533504977.05",
+    "slug": "argungu"
    },
    {
     "name": "AUGIE",
@@ -6636,7 +7098,8 @@
     "ecology_transfer": "3468044.00",
     "ecology_net": "3468044.00",
     "vat": "200990837.01",
-    "total": "445202317.17"
+    "total": "445202317.17",
+    "slug": "augie"
    },
    {
     "name": "BAGUDO",
@@ -6649,7 +7112,8 @@
     "ecology_transfer": "4618758.56",
     "ecology_net": "4618758.56",
     "vat": "258088319.52",
-    "total": "582801705.33"
+    "total": "582801705.33",
+    "slug": "bagudo"
    },
    {
     "name": "BIRNIN -KEBBI",
@@ -6662,7 +7126,8 @@
     "ecology_transfer": "5650771.70",
     "ecology_net": "5650771.70",
     "vat": "272585575.44",
-    "total": "667801365.30"
+    "total": "667801365.30",
+    "slug": "birnin-kebbi"
    },
    {
     "name": "BUNZA",
@@ -6675,7 +7140,8 @@
     "ecology_transfer": "3849714.38",
     "ecology_net": "3849714.38",
     "vat": "202968144.67",
-    "total": "473097304.13"
+    "total": "473097304.13",
+    "slug": "bunza"
    },
    {
     "name": "DANDI KAMBA",
@@ -6688,7 +7154,8 @@
     "ecology_transfer": "4089762.42",
     "ecology_net": "4089762.42",
     "vat": "213774647.37",
-    "total": "500646125.44"
+    "total": "500646125.44",
+    "slug": "dandi-kamba"
    },
    {
     "name": "DANKO /WASAGU",
@@ -6701,7 +7168,8 @@
     "ecology_transfer": "5080768.73",
     "ecology_net": "5080768.73",
     "vat": "271061617.91",
-    "total": "627636827.05"
+    "total": "627636827.05",
+    "slug": "danko-wasagu"
    },
    {
     "name": "FAKAI",
@@ -6714,7 +7182,8 @@
     "ecology_transfer": "3537776.67",
     "ecology_net": "3537776.67",
     "vat": "202850188.37",
-    "total": "451866115.15"
+    "total": "451866115.15",
+    "slug": "fakai"
    },
    {
     "name": "GWANDU",
@@ -6727,7 +7196,8 @@
     "ecology_transfer": "3736815.47",
     "ecology_net": "3736815.47",
     "vat": "216970363.10",
-    "total": "480106682.62"
+    "total": "480106682.62",
+    "slug": "gwandu"
    },
    {
     "name": "JEGA",
@@ -6740,7 +7210,8 @@
     "ecology_transfer": "4122519.71",
     "ecology_net": "4122519.71",
     "vat": "237024355.69",
-    "total": "527186132.78"
+    "total": "527186132.78",
+    "slug": "jega"
    },
    {
     "name": "KALGO",
@@ -6753,7 +7224,8 @@
     "ecology_transfer": "3430836.89",
     "ecology_net": "3430836.89",
     "vat": "185886745.65",
-    "total": "426883004.96"
+    "total": "426883004.96",
+    "slug": "kalgo"
    },
    {
     "name": "KOKO/BESSE",
@@ -6766,7 +7238,8 @@
     "ecology_transfer": "3937109.55",
     "ecology_net": "3937109.55",
     "vat": "218669123.35",
-    "total": "495437127.77"
+    "total": "495437127.77",
+    "slug": "koko-besse"
    },
    {
     "name": "MAIYAMA",
@@ -6779,7 +7252,8 @@
     "ecology_transfer": "4554862.95",
     "ecology_net": "4554862.95",
     "vat": "228655616.58",
-    "total": "547686132.67"
+    "total": "547686132.67",
+    "slug": "maiyama"
    },
    {
     "name": "NGASKI",
@@ -6792,7 +7266,8 @@
     "ecology_transfer": "3649327.91",
     "ecology_net": "3649327.91",
     "vat": "204533789.57",
-    "total": "461175769.23"
+    "total": "461175769.23",
+    "slug": "ngaski"
    },
    {
     "name": "SAKABA",
@@ -6805,7 +7280,8 @@
     "ecology_transfer": "3596298.85",
     "ecology_net": "3596298.85",
     "vat": "188034592.54",
-    "total": "440326303.63"
+    "total": "440326303.63",
+    "slug": "sakaba"
    },
    {
     "name": "SHANGA",
@@ -6818,7 +7294,8 @@
     "ecology_transfer": "3732056.61",
     "ecology_net": "3732056.61",
     "vat": "205661243.39",
-    "total": "467953266.55"
+    "total": "467953266.55",
+    "slug": "shanga"
    },
    {
     "name": "SURU",
@@ -6831,7 +7308,8 @@
     "ecology_transfer": "4515289.23",
     "ecology_net": "4515289.23",
     "vat": "216596597.95",
-    "total": "532392380.19"
+    "total": "532392380.19",
+    "slug": "suru"
    },
    {
     "name": "YAURI",
@@ -6844,7 +7322,8 @@
     "ecology_transfer": "3469687.61",
     "ecology_net": "3469687.61",
     "vat": "192695998.23",
-    "total": "436635622.38"
+    "total": "436635622.38",
+    "slug": "yauri"
    },
    {
     "name": "ZURU",
@@ -6857,7 +7336,8 @@
     "ecology_transfer": "4144360.97",
     "ecology_net": "4144360.97",
     "vat": "223852568.58",
-    "total": "514883968.49"
+    "total": "514883968.49",
+    "slug": "zuru"
    }
   ],
   "KOGI": [
@@ -6872,7 +7352,8 @@
     "ecology_transfer": "4426772.45",
     "ecology_net": "4426772.45",
     "vat": "247307552.45",
-    "total": "558506068.51"
+    "total": "558506068.51",
+    "slug": "adavi"
    },
    {
     "name": "AJAOKUTA",
@@ -6885,7 +7366,8 @@
     "ecology_transfer": "3914265.82",
     "ecology_net": "3914265.82",
     "vat": "209470107.67",
-    "total": "484241591.99"
+    "total": "484241591.99",
+    "slug": "ajaokuta"
    },
    {
     "name": "ANKPA",
@@ -6898,7 +7380,8 @@
     "ecology_transfer": "4939993.16",
     "ecology_net": "4939993.16",
     "vat": "278174679.83",
-    "total": "625526641.58"
+    "total": "625526641.58",
+    "slug": "ankpa"
    },
    {
     "name": "BASSA",
@@ -6911,7 +7394,8 @@
     "ecology_transfer": "3911435.99",
     "ecology_net": "3911435.99",
     "vat": "217841689.11",
-    "total": "492808306.10"
+    "total": "492808306.10",
+    "slug": "bassa"
    },
    {
     "name": "DEKINA",
@@ -6924,7 +7408,8 @@
     "ecology_transfer": "5348147.92",
     "ecology_net": "5348147.92",
     "vat": "274839216.67",
-    "total": "649655611.71"
+    "total": "649655611.71",
+    "slug": "dekina"
    },
    {
     "name": "IBAJI",
@@ -6937,7 +7422,8 @@
     "ecology_transfer": "4158224.15",
     "ecology_net": "4158224.15",
     "vat": "212221473.96",
-    "total": "503627869.32"
+    "total": "503627869.32",
+    "slug": "ibaji"
    },
    {
     "name": "IDAH",
@@ -6950,7 +7436,8 @@
     "ecology_transfer": "3489127.70",
     "ecology_net": "3489127.70",
     "vat": "189334161.50",
-    "total": "434408044.18"
+    "total": "434408044.18",
+    "slug": "idah"
    },
    {
     "name": "IGALAMELA",
@@ -6963,7 +7450,8 @@
     "ecology_transfer": "4088565.58",
     "ecology_net": "4088565.58",
     "vat": "221644240.27",
-    "total": "508772236.51"
+    "total": "508772236.51",
+    "slug": "igalamela"
    },
    {
     "name": "IJUMU",
@@ -6976,7 +7464,8 @@
     "ecology_transfer": "4009672.14",
     "ecology_net": "4009672.14",
     "vat": "208336969.21",
-    "total": "489511950.42"
+    "total": "489511950.42",
+    "slug": "ijumu"
    },
    {
     "name": "KABBA/BUNU",
@@ -6989,7 +7478,8 @@
     "ecology_transfer": "4239133.16",
     "ecology_net": "4239133.16",
     "vat": "220424884.76",
-    "total": "517684974.45"
+    "total": "517684974.45",
+    "slug": "kabba-bunu"
    },
    {
     "name": "KOGI",
@@ -7002,7 +7492,8 @@
     "ecology_transfer": "3731660.69",
     "ecology_net": "3731660.69",
     "vat": "206428350.97",
-    "total": "468703079.71"
+    "total": "468703079.71",
+    "slug": "kogi"
    },
    {
     "name": "KOTON KARFE",
@@ -7015,7 +7506,8 @@
     "ecology_transfer": "4764238.37",
     "ecology_net": "4764238.37",
     "vat": "244023251.07",
-    "total": "577905284.24"
+    "total": "577905284.24",
+    "slug": "koton-karfe"
    },
    {
     "name": "MOPA-MURO",
@@ -7028,7 +7520,8 @@
     "ecology_transfer": "3144681.66",
     "ecology_net": "3144681.66",
     "vat": "172385404.11",
-    "total": "393369040.74"
+    "total": "393369040.74",
+    "slug": "mopa-muro"
    },
    {
     "name": "OFU",
@@ -7041,7 +7534,8 @@
     "ecology_transfer": "4571894.96",
     "ecology_net": "4571894.96",
     "vat": "242558508.55",
-    "total": "563357659.24"
+    "total": "563357659.24",
+    "slug": "ofu"
    },
    {
     "name": "OGORI/MAGONGO",
@@ -7054,7 +7548,8 @@
     "ecology_transfer": "3052930.27",
     "ecology_net": "3052930.27",
     "vat": "170293929.91",
-    "total": "384972466.94"
+    "total": "384972466.94",
+    "slug": "ogori-magongo"
    },
    {
     "name": "OKEHI",
@@ -7067,7 +7562,8 @@
     "ecology_transfer": "4426053.12",
     "ecology_net": "4426053.12",
     "vat": "246267736.86",
-    "total": "557369556.92"
+    "total": "557369556.92",
+    "slug": "okehi"
    },
    {
     "name": "OKENE",
@@ -7080,7 +7576,8 @@
     "ecology_transfer": "5535496.51",
     "ecology_net": "5535496.51",
     "vat": "303237788.65",
-    "total": "692042946.62"
+    "total": "692042946.62",
+    "slug": "okene"
    },
    {
     "name": "OLAMABORO",
@@ -7093,7 +7590,8 @@
     "ecology_transfer": "4181384.03",
     "ecology_net": "4181384.03",
     "vat": "227391412.41",
-    "total": "521065540.46"
+    "total": "521065540.46",
+    "slug": "olamaboro"
    },
    {
     "name": "OMALA",
@@ -7106,7 +7604,8 @@
     "ecology_transfer": "3959126.50",
     "ecology_net": "3959126.50",
     "vat": "202876397.73",
-    "total": "480378943.15"
+    "total": "480378943.15",
+    "slug": "omala"
    },
    {
     "name": "YAGBA EAST",
@@ -7119,7 +7618,8 @@
     "ecology_transfer": "4245140.80",
     "ecology_net": "4245140.80",
     "vat": "222119381.53",
-    "total": "519864244.14"
+    "total": "519864244.14",
+    "slug": "yagba-east"
    },
    {
     "name": "YAGBA WEST",
@@ -7132,7 +7632,8 @@
     "ecology_transfer": "4153723.66",
     "ecology_net": "4153723.66",
     "vat": "217916063.16",
-    "total": "509280914.21"
+    "total": "509280914.21",
+    "slug": "yagba-west"
    }
   ],
   "KWARA": [
@@ -7147,7 +7648,8 @@
     "ecology_transfer": "3587373.85",
     "ecology_net": "3587373.85",
     "vat": "231914873.07",
-    "total": "485013792.86"
+    "total": "485013792.86",
+    "slug": "asa"
    },
    {
     "name": "BARUTEN",
@@ -7160,7 +7662,8 @@
     "ecology_transfer": "5899228.33",
     "ecology_net": "5899228.33",
     "vat": "271245009.86",
-    "total": "682595767.92"
+    "total": "682595767.92",
+    "slug": "baruten"
    },
    {
     "name": "EDU",
@@ -7173,7 +7676,8 @@
     "ecology_transfer": "4521388.21",
     "ecology_net": "4521388.21",
     "vat": "267459986.34",
-    "total": "585402096.03"
+    "total": "585402096.03",
+    "slug": "edu"
    },
    {
     "name": "EKITI",
@@ -7186,7 +7690,8 @@
     "ecology_transfer": "2753424.84",
     "ecology_net": "2753424.84",
     "vat": "198003620.40",
-    "total": "393105894.60"
+    "total": "393105894.60",
+    "slug": "ekiti"
    },
    {
     "name": "IFELODUN",
@@ -7199,7 +7704,8 @@
     "ecology_transfer": "4777479.43",
     "ecology_net": "4777479.43",
     "vat": "269626308.31",
-    "total": "604997302.86"
+    "total": "604997302.86",
+    "slug": "ifelodun"
    },
    {
     "name": "ILORIN EAST",
@@ -7212,7 +7718,8 @@
     "ecology_transfer": "4106182.81",
     "ecology_net": "4106182.81",
     "vat": "268805825.12",
-    "total": "558714523.24"
+    "total": "558714523.24",
+    "slug": "ilorin-east"
    },
    {
     "name": "ILORIN SOUTH",
@@ -7225,7 +7732,8 @@
     "ecology_transfer": "4150436.04",
     "ecology_net": "4150436.04",
     "vat": "270881192.83",
-    "total": "563880204.57"
+    "total": "563880204.57",
+    "slug": "ilorin-south"
    },
    {
     "name": "ILORIN WEST",
@@ -7238,7 +7746,8 @@
     "ecology_transfer": "4894274.69",
     "ecology_net": "4894274.69",
     "vat": "344769683.94",
-    "total": "691514109.56"
+    "total": "691514109.56",
+    "slug": "ilorin-west"
    },
    {
     "name": "IREPODUN",
@@ -7251,7 +7760,8 @@
     "ecology_transfer": "3538239.72",
     "ecology_net": "3538239.72",
     "vat": "242419616.08",
-    "total": "492678925.64"
+    "total": "492678925.64",
+    "slug": "irepodun"
    },
    {
     "name": "KAI AMA",
@@ -7264,7 +7774,8 @@
     "ecology_transfer": "4705247.01",
     "ecology_net": "4705247.01",
     "vat": "230839054.75",
-    "total": "559531041.87"
+    "total": "559531041.87",
+    "slug": "kai-ama"
    },
    {
     "name": "MORO",
@@ -7277,7 +7788,8 @@
     "ecology_transfer": "3729987.43",
     "ecology_net": "3729987.43",
     "vat": "223557029.51",
-    "total": "485920151.27"
+    "total": "485920151.27",
+    "slug": "moro"
    },
    {
     "name": "OFFA",
@@ -7290,7 +7802,8 @@
     "ecology_transfer": "3313097.28",
     "ecology_net": "3313097.28",
     "vat": "214500448.83",
-    "total": "448235751.07"
+    "total": "448235751.07",
+    "slug": "offa"
    },
    {
     "name": "OKE-ERO",
@@ -7303,7 +7816,8 @@
     "ecology_transfer": "2772124.26",
     "ecology_net": "2772124.26",
     "vat": "199315351.33",
-    "total": "395743531.91"
+    "total": "395743531.91",
+    "slug": "oke-ero"
    },
    {
     "name": "OSIN",
@@ -7316,7 +7830,8 @@
     "ecology_transfer": "2760369.12",
     "ecology_net": "2760369.12",
     "vat": "200319164.20",
-    "total": "395998271.87"
+    "total": "395998271.87",
+    "slug": "osin"
    },
    {
     "name": "OYUN",
@@ -7329,7 +7844,8 @@
     "ecology_transfer": "3151882.33",
     "ecology_net": "3151882.33",
     "vat": "216669613.12",
-    "total": "439596214.19"
+    "total": "439596214.19",
+    "slug": "oyun"
    },
    {
     "name": "PATEGI",
@@ -7342,7 +7858,8 @@
     "ecology_transfer": "3814868.30",
     "ecology_net": "3814868.30",
     "vat": "225226892.83",
-    "total": "493410738.20"
+    "total": "493410738.20",
+    "slug": "pategi"
    }
   ],
   "LAGOS": [
@@ -7357,7 +7874,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10706903.77",
     "vat": "1487825891.08",
-    "total": "1931750781.97"
+    "total": "1931750781.97",
+    "slug": "agege"
    },
    {
     "name": "AJEROMI/IFELODUN",
@@ -7370,7 +7888,8 @@
     "ecology_transfer": "0",
     "ecology_net": "13762309.68",
     "vat": "1594017828.88",
-    "total": "2147749165.46"
+    "total": "2147749165.46",
+    "slug": "ajeromi-ifelodun"
    },
    {
     "name": "ALIMOSHO",
@@ -7383,7 +7902,8 @@
     "ecology_transfer": "0",
     "ecology_net": "22194348.77",
     "vat": "1875222338.06",
-    "total": "2731440323.47"
+    "total": "2731440323.47",
+    "slug": "alimosho"
    },
    {
     "name": "AMOWO-ODOFIN",
@@ -7396,7 +7916,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8674517.08",
     "vat": "1420665172.70",
-    "total": "1791709824.89"
+    "total": "1791709824.89",
+    "slug": "amowo-odofin"
    },
    {
     "name": "APAPA",
@@ -7409,7 +7930,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7293066.11",
     "vat": "1372912292.70",
-    "total": "1694321795.49"
+    "total": "1694321795.49",
+    "slug": "apapa"
    },
    {
     "name": "BADAGRY",
@@ -7422,7 +7944,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8153378.84",
     "vat": "1384154144.17",
-    "total": "1735620224.16"
+    "total": "1735620224.16",
+    "slug": "badagry"
    },
    {
     "name": "EPE",
@@ -7435,7 +7958,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7486047.43",
     "vat": "1355880634.29",
-    "total": "1683129269.94"
+    "total": "1683129269.94",
+    "slug": "epe"
    },
    {
     "name": "ETI-OSA",
@@ -7448,7 +7972,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9031119.82",
     "vat": "1406273082.63",
-    "total": "1788896437.42"
+    "total": "1788896437.42",
+    "slug": "eti-osa"
    },
    {
     "name": "IBEJU-LEKKI",
@@ -7461,7 +7986,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6030409.00",
     "vat": "1325596656.34",
-    "total": "1601469792.13"
+    "total": "1601469792.13",
+    "slug": "ibeju-lekki"
    },
    {
     "name": "IFAKO/IJAYE",
@@ -7474,7 +8000,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10282454.50",
     "vat": "1472637951.26",
-    "total": "1901288671.66"
+    "total": "1901288671.66",
+    "slug": "ifako-ijaye"
    },
    {
     "name": "IKEJA",
@@ -7487,7 +8014,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8888673.25",
     "vat": "1418310783.85",
-    "total": "1796599400.17"
+    "total": "1796599400.17",
+    "slug": "ikeja"
    },
    {
     "name": "IKORODU",
@@ -7500,7 +8028,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12221484.84",
     "vat": "1523677027.53",
-    "total": "2021258219.19"
+    "total": "2021258219.19",
+    "slug": "ikorodu"
    },
    {
     "name": "KOSOFE",
@@ -7513,7 +8042,8 @@
     "ecology_transfer": "0",
     "ecology_net": "13222856.91",
     "vat": "1585153578.55",
-    "total": "2119954333.08"
+    "total": "2119954333.08",
+    "slug": "kosofe"
    },
    {
     "name": "LAGOS ISLAND",
@@ -7526,7 +8056,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7118068.33",
     "vat": "1369158060.98",
-    "total": "1684385928.04"
+    "total": "1684385928.04",
+    "slug": "lagos-island"
    },
    {
     "name": "LAGOS MAINLAND",
@@ -7539,7 +8070,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8589092.61",
     "vat": "1420453893.54",
-    "total": "1788555881.65"
+    "total": "1788555881.65",
+    "slug": "lagos-mainland"
    },
    {
     "name": "MUSHIN",
@@ -7552,7 +8084,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12858516.94",
     "vat": "1569812627.14",
-    "total": "2091395897.21"
+    "total": "2091395897.21",
+    "slug": "mushin"
    },
    {
     "name": "OJO",
@@ -7565,7 +8098,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12476863.35",
     "vat": "1553261794.62",
-    "total": "2060977271.07"
+    "total": "2060977271.07",
+    "slug": "ojo"
    },
    {
     "name": "OSHODI/ISOLO",
@@ -7578,7 +8112,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12739920.90",
     "vat": "1564364846.10",
-    "total": "2081624728.26"
+    "total": "2081624728.26",
+    "slug": "oshodi-isolo"
    },
    {
     "name": "SOMOLU",
@@ -7591,7 +8126,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9853137.57",
     "vat": "1460697836.38",
-    "total": "1874057254.84"
+    "total": "1874057254.84",
+    "slug": "somolu"
    },
    {
     "name": "SURULERE",
@@ -7604,7 +8140,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11270735.64",
     "vat": "1508686628.99",
-    "total": "1972933141.94"
+    "total": "1972933141.94",
+    "slug": "surulere"
    }
   ],
   "NASARAWA": [
@@ -7619,7 +8156,8 @@
     "ecology_transfer": "3687228.44",
     "ecology_net": "3687228.44",
     "vat": "218118731.42",
-    "total": "477689732.70"
+    "total": "477689732.70",
+    "slug": "akwanga"
    },
    {
     "name": "AWE",
@@ -7632,7 +8170,8 @@
     "ecology_transfer": "4156172.22",
     "ecology_net": "4156172.22",
     "vat": "217713227.02",
-    "total": "508997363.58"
+    "total": "508997363.58",
+    "slug": "awe"
    },
    {
     "name": "DOMA",
@@ -7645,7 +8184,8 @@
     "ecology_transfer": "4255551.41",
     "ecology_net": "4255551.41",
     "vat": "230519302.23",
-    "total": "529119509.99"
+    "total": "529119509.99",
+    "slug": "doma"
    },
    {
     "name": "KARU",
@@ -7658,7 +8198,8 @@
     "ecology_transfer": "5020970.74",
     "ecology_net": "5020970.74",
     "vat": "261723244.59",
-    "total": "613557893.37"
+    "total": "613557893.37",
+    "slug": "karu"
    },
    {
     "name": "KEANA",
@@ -7671,7 +8212,8 @@
     "ecology_transfer": "3585189.18",
     "ecology_net": "3585189.18",
     "vat": "201928399.89",
-    "total": "453847039.72"
+    "total": "453847039.72",
+    "slug": "keana"
    },
    {
     "name": "KEFFI",
@@ -7684,7 +8226,8 @@
     "ecology_transfer": "3371276.40",
     "ecology_net": "3371276.40",
     "vat": "208281460.02",
-    "total": "446018733.02"
+    "total": "446018733.02",
+    "slug": "keffi"
    },
    {
     "name": "KOKONA",
@@ -7697,7 +8240,8 @@
     "ecology_transfer": "3851986.08",
     "ecology_net": "3851986.08",
     "vat": "216374967.77",
-    "total": "487014038.76"
+    "total": "487014038.76",
+    "slug": "kokona"
    },
    {
     "name": "LAFIA",
@@ -7710,7 +8254,8 @@
     "ecology_transfer": "6027429.34",
     "ecology_net": "6027429.34",
     "vat": "321049580.12",
-    "total": "743727747.69"
+    "total": "743727747.69",
+    "slug": "lafia"
    },
    {
     "name": "NASARAWA",
@@ -7723,7 +8268,8 @@
     "ecology_transfer": "5585887.29",
     "ecology_net": "5585887.29",
     "vat": "254313314.93",
-    "total": "644031776.47"
+    "total": "644031776.47",
+    "slug": "nasarawa"
    },
    {
     "name": "NASARAWA EGGON",
@@ -7736,7 +8282,8 @@
     "ecology_transfer": "4273118.73",
     "ecology_net": "4273118.73",
     "vat": "235030064.93",
-    "total": "535027311.36"
+    "total": "535027311.36",
+    "slug": "nasarawa-eggon"
    },
    {
     "name": "OBI",
@@ -7749,7 +8296,8 @@
     "ecology_transfer": "4090200.39",
     "ecology_net": "4090200.39",
     "vat": "234909266.31",
-    "total": "522523459.71"
+    "total": "522523459.71",
+    "slug": "obi"
    },
    {
     "name": "TOTO",
@@ -7762,7 +8310,8 @@
     "ecology_transfer": "4345544.34",
     "ecology_net": "4345544.34",
     "vat": "220793828.77",
-    "total": "525034414.07"
+    "total": "525034414.07",
+    "slug": "toto"
    },
    {
     "name": "WAMBA",
@@ -7775,7 +8324,8 @@
     "ecology_transfer": "3488451.84",
     "ecology_net": "3488451.84",
     "vat": "198916013.83",
-    "total": "444149641.70"
+    "total": "444149641.70",
+    "slug": "wamba"
    }
   ],
   "NIGER": [
@@ -7790,7 +8340,8 @@
     "ecology_transfer": "3835812.05",
     "ecology_net": "3835812.05",
     "vat": "213240770.83",
-    "total": "482969070.61"
+    "total": "482969070.61",
+    "slug": "agaie"
    },
    {
     "name": "AGWARA",
@@ -7803,7 +8354,8 @@
     "ecology_transfer": "3293306.19",
     "ecology_net": "3293306.19",
     "vat": "177477746.32",
-    "total": "408844867.66"
+    "total": "408844867.66",
+    "slug": "agwara"
    },
    {
     "name": "BIDA",
@@ -7816,7 +8368,8 @@
     "ecology_transfer": "3771519.29",
     "ecology_net": "3771519.29",
     "vat": "239425175.11",
-    "total": "506012250.97"
+    "total": "506012250.97",
+    "slug": "bida"
    },
    {
     "name": "BORGU",
@@ -7829,7 +8382,8 @@
     "ecology_transfer": "6139479.38",
     "ecology_net": "6139479.38",
     "vat": "231743330.12",
-    "total": "658207607.61"
+    "total": "658207607.61",
+    "slug": "borgu"
    },
    {
     "name": "BOSSO",
@@ -7842,7 +8396,8 @@
     "ecology_transfer": "3685257.51",
     "ecology_net": "3685257.51",
     "vat": "220086973.58",
-    "total": "479943921.61"
+    "total": "479943921.61",
+    "slug": "bosso"
    },
    {
     "name": "EDATI",
@@ -7855,7 +8410,8 @@
     "ecology_transfer": "3881357.21",
     "ecology_net": "3881357.21",
     "vat": "226227333.39",
-    "total": "499637270.20"
+    "total": "499637270.20",
+    "slug": "edati"
    },
    {
     "name": "GBAKO",
@@ -7868,7 +8424,8 @@
     "ecology_transfer": "3676373.73",
     "ecology_net": "3676373.73",
     "vat": "210663259.82",
-    "total": "469483864.85"
+    "total": "469483864.85",
+    "slug": "gbako"
    },
    {
     "name": "GURARA",
@@ -7881,7 +8438,8 @@
     "ecology_transfer": "3285072.86",
     "ecology_net": "3285072.86",
     "vat": "193376266.28",
-    "total": "424920494.11"
+    "total": "424920494.11",
+    "slug": "gurara"
    },
    {
     "name": "KATCHA",
@@ -7894,7 +8452,8 @@
     "ecology_transfer": "3544782.72",
     "ecology_net": "3544782.72",
     "vat": "208157280.54",
-    "total": "457957828.98"
+    "total": "457957828.98",
+    "slug": "katcha"
    },
    {
     "name": "KONTAGORA",
@@ -7907,7 +8466,8 @@
     "ecology_transfer": "3903801.54",
     "ecology_net": "3903801.54",
     "vat": "222258980.19",
-    "total": "497004382.17"
+    "total": "497004382.17",
+    "slug": "kontagora"
    },
    {
     "name": "LAPAI",
@@ -7920,7 +8480,8 @@
     "ecology_transfer": "3813212.67",
     "ecology_net": "3813212.67",
     "vat": "202449427.17",
-    "total": "470150134.27"
+    "total": "470150134.27",
+    "slug": "lapai"
    },
    {
     "name": "LAVUN",
@@ -7933,7 +8494,8 @@
     "ecology_transfer": "4437133.68",
     "ecology_net": "4437133.68",
     "vat": "249721955.00",
-    "total": "561824465.99"
+    "total": "561824465.99",
+    "slug": "lavun"
    },
    {
     "name": "MAGAMA",
@@ -7946,7 +8508,8 @@
     "ecology_transfer": "4545271.35",
     "ecology_net": "4545271.35",
     "vat": "236332730.36",
-    "total": "555134213.13"
+    "total": "555134213.13",
+    "slug": "magama"
    },
    {
     "name": "MARIGA",
@@ -7959,7 +8522,8 @@
     "ecology_transfer": "5032821.70",
     "ecology_net": "5032821.70",
     "vat": "244754052.41",
-    "total": "596935356.97"
+    "total": "596935356.97",
+    "slug": "mariga"
    },
    {
     "name": "MASHEGU",
@@ -7972,7 +8536,8 @@
     "ecology_transfer": "5938416.68",
     "ecology_net": "5938416.68",
     "vat": "252140296.06",
-    "total": "665941307.75"
+    "total": "665941307.75",
+    "slug": "mashegu"
    },
    {
     "name": "MINNA",
@@ -7985,7 +8550,8 @@
     "ecology_transfer": "3760990.54",
     "ecology_net": "3760990.54",
     "vat": "245701018.87",
-    "total": "511865481.32"
+    "total": "511865481.32",
+    "slug": "minna"
    },
    {
     "name": "MOKWA",
@@ -7998,7 +8564,8 @@
     "ecology_transfer": "5104795.79",
     "ecology_net": "5104795.79",
     "vat": "266311632.56",
-    "total": "624358760.52"
+    "total": "624358760.52",
+    "slug": "mokwa"
    },
    {
     "name": "MUYA",
@@ -8011,7 +8578,8 @@
     "ecology_transfer": "3448179.88",
     "ecology_net": "3448179.88",
     "vat": "199381615.86",
-    "total": "442240092.17"
+    "total": "442240092.17",
+    "slug": "muya"
    },
    {
     "name": "PAIKORO",
@@ -8024,7 +8592,8 @@
     "ecology_transfer": "3968457.89",
     "ecology_net": "3968457.89",
     "vat": "225168568.99",
-    "total": "504423422.18"
+    "total": "504423422.18",
+    "slug": "paikoro"
    },
    {
     "name": "RAFI",
@@ -8037,7 +8606,8 @@
     "ecology_transfer": "4577171.74",
     "ecology_net": "4577171.74",
     "vat": "236463477.10",
-    "total": "557429590.73"
+    "total": "557429590.73",
+    "slug": "rafi"
    },
    {
     "name": "RIJAU",
@@ -8050,7 +8620,8 @@
     "ecology_transfer": "4305885.07",
     "ecology_net": "4305885.07",
     "vat": "233679897.85",
-    "total": "536160395.02"
+    "total": "536160395.02",
+    "slug": "rijau"
    },
    {
     "name": "SHIRORO",
@@ -8063,7 +8634,8 @@
     "ecology_transfer": "5090215.89",
     "ecology_net": "5090215.89",
     "vat": "261795658.94",
-    "total": "618647655.81"
+    "total": "618647655.81",
+    "slug": "shiroro"
    },
    {
     "name": "SULEJA",
@@ -8076,7 +8648,8 @@
     "ecology_transfer": "3722602.70",
     "ecology_net": "3722602.70",
     "vat": "252877404.52",
-    "total": "516775711.00"
+    "total": "516775711.00",
+    "slug": "suleja"
    },
    {
     "name": "TAFA",
@@ -8089,7 +8662,8 @@
     "ecology_transfer": "3029607.72",
     "ecology_net": "3029607.72",
     "vat": "189856526.00",
-    "total": "403951729.94"
+    "total": "403951729.94",
+    "slug": "tafa"
    },
    {
     "name": "WUSHISHI",
@@ -8102,7 +8676,8 @@
     "ecology_transfer": "3377075.53",
     "ecology_net": "3377075.53",
     "vat": "189022304.93",
-    "total": "426590971.73"
+    "total": "426590971.73",
+    "slug": "wushishi"
    }
   ],
   "OGUN": [
@@ -8117,7 +8692,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7582985.03",
     "vat": "248123452.36",
-    "total": "521717949.94"
+    "total": "521717949.94",
+    "slug": "abeokuta-north"
    },
    {
     "name": "ABEOKUTA SOUTH",
@@ -8130,7 +8706,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7828271.76",
     "vat": "271311577.06",
-    "total": "554398464.21"
+    "total": "554398464.21",
+    "slug": "abeokuta-south"
    },
    {
     "name": "ADO-ODO/OTA",
@@ -8143,7 +8720,8 @@
     "ecology_transfer": "0",
     "ecology_net": "12032312.85",
     "vat": "402194279.70",
-    "total": "835664360.65"
+    "total": "835664360.65",
+    "slug": "ado-odo-ota"
    },
    {
     "name": "EGBADO NORTH",
@@ -8156,7 +8734,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7911346.71",
     "vat": "238884489.43",
-    "total": "523326062.44"
+    "total": "523326062.44",
+    "slug": "egbado-north"
    },
    {
     "name": "EGBADO SOUTH",
@@ -8169,7 +8748,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7089980.12",
     "vat": "232737497.54",
-    "total": "488694936.32"
+    "total": "488694936.32",
+    "slug": "egbado-south"
    },
    {
     "name": "EWEKORO",
@@ -8182,7 +8762,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5393169.15",
     "vat": "178878365.57",
-    "total": "374091294.87"
+    "total": "374091294.87",
+    "slug": "ewekoro"
    },
    {
     "name": "REMO NORTH",
@@ -8195,7 +8776,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5253899.79",
     "vat": "181130904.60",
-    "total": "371666279.78"
+    "total": "371666279.78",
+    "slug": "remo-north"
    },
    {
     "name": "IFO",
@@ -8208,7 +8790,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11797409.32",
     "vat": "401375691.38",
-    "total": "826742947.09"
+    "total": "826742947.09",
+    "slug": "ifo"
    },
    {
     "name": "IJEBU EAST",
@@ -8221,7 +8804,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7020925.53",
     "vat": "204951919.35",
-    "total": "457255284.92"
+    "total": "457255284.92",
+    "slug": "ijebu-east"
    },
    {
     "name": "IJEBU NORTH",
@@ -8234,7 +8818,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8771959.93",
     "vat": "287445535.91",
-    "total": "603677485.28"
+    "total": "603677485.28",
+    "slug": "ijebu-north"
    },
    {
     "name": "IJEBU ODE",
@@ -8247,7 +8832,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6767570.93",
     "vat": "225717913.24",
-    "total": "470281789.93"
+    "total": "470281789.93",
+    "slug": "ijebu-ode"
    },
    {
     "name": "IKENNE",
@@ -8260,7 +8846,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6114204.30",
     "vat": "208997015.21",
-    "total": "430356429.96"
+    "total": "430356429.96",
+    "slug": "ikenne"
    },
    {
     "name": "IJEBU NORTH EAST",
@@ -8273,7 +8860,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5513532.52",
     "vat": "184789444.86",
-    "total": "384407836.45"
+    "total": "384407836.45",
+    "slug": "ijebu-north-east"
    },
    {
     "name": "IMEKO-AFON",
@@ -8286,7 +8874,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6338505.82",
     "vat": "191697704.94",
-    "total": "419959218.35"
+    "total": "419959218.35",
+    "slug": "imeko-afon"
    },
    {
     "name": "IPOKIA",
@@ -8299,7 +8888,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6639065.96",
     "vat": "224009678.59",
-    "total": "464082661.38"
+    "total": "464082661.38",
+    "slug": "ipokia"
    },
    {
     "name": "OBAFEMI/OWODE",
@@ -8312,7 +8902,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8049887.45",
     "vat": "261161176.69",
-    "total": "551388101.38"
+    "total": "551388101.38",
+    "slug": "obafemi-owode"
    },
    {
     "name": "ODEDAH",
@@ -8325,7 +8916,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6757719.75",
     "vat": "204598050.45",
-    "total": "447848341.79"
+    "total": "447848341.79",
+    "slug": "odedah"
    },
    {
     "name": "ODOGBOLU",
@@ -8338,7 +8930,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6280597.52",
     "vat": "212970579.32",
-    "total": "440226335.85"
+    "total": "440226335.85",
+    "slug": "odogbolu"
    },
    {
     "name": "OGUN WATERSIDE",
@@ -8351,7 +8944,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5965576.56",
     "vat": "187300635.06",
-    "total": "402555177.65"
+    "total": "402555177.65",
+    "slug": "ogun-waterside"
    },
    {
     "name": "SHAGAMU",
@@ -8364,7 +8958,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8091293.32",
     "vat": "272796215.83",
-    "total": "564982073.82"
+    "total": "564982073.82",
+    "slug": "shagamu"
    }
   ],
   "ONDO": [
@@ -8379,7 +8974,8 @@
     "ecology_transfer": "3899678.14",
     "ecology_net": "3899678.14",
     "vat": "243125825.38",
-    "total": "518683615.37"
+    "total": "518683615.37",
+    "slug": "akoko-north-east"
    },
    {
     "name": "AKOKO NORTH WEST",
@@ -8392,7 +8988,8 @@
     "ecology_transfer": "4125234.05",
     "ecology_net": "4125234.05",
     "vat": "261308623.61",
-    "total": "552968751.95"
+    "total": "552968751.95",
+    "slug": "akoko-north-west"
    },
    {
     "name": "AKOKO SOUTH WEST",
@@ -8405,7 +9002,8 @@
     "ecology_transfer": "4199827.82",
     "ecology_net": "4199827.82",
     "vat": "268743186.71",
-    "total": "565794170.97"
+    "total": "565794170.97",
+    "slug": "akoko-south-west"
    },
    {
     "name": "AKOKO SOUTH EAST",
@@ -8418,7 +9016,8 @@
     "ecology_transfer": "3115084.35",
     "ecology_net": "3115084.35",
     "vat": "199077910.21",
-    "total": "419510624.87"
+    "total": "419510624.87",
+    "slug": "akoko-south-east"
    },
    {
     "name": "AKURE NORTH",
@@ -8431,7 +9030,8 @@
     "ecology_transfer": "3264231.41",
     "ecology_net": "3264231.41",
     "vat": "222366463.57",
-    "total": "453966978.67"
+    "total": "453966978.67",
+    "slug": "akure-north"
    },
    {
     "name": "AKURE SOUTH",
@@ -8444,7 +9044,8 @@
     "ecology_transfer": "5016356.05",
     "ecology_net": "5016356.05",
     "vat": "327354204.90",
-    "total": "682363717.81"
+    "total": "682363717.81",
+    "slug": "akure-south"
    },
    {
     "name": "IDANRE",
@@ -8457,7 +9058,8 @@
     "ecology_transfer": "3532927.12",
     "ecology_net": "3532927.12",
     "vat": "221152318.98",
-    "total": "470878505.15"
+    "total": "470878505.15",
+    "slug": "idanre"
    },
    {
     "name": "IFEDORE",
@@ -8470,7 +9072,8 @@
     "ecology_transfer": "3559440.25",
     "ecology_net": "3559440.25",
     "vat": "243560700.42",
-    "total": "496115810.11"
+    "total": "496115810.11",
+    "slug": "ifedore"
    },
    {
     "name": "OKITIPUPA",
@@ -8483,7 +9086,8 @@
     "ecology_transfer": "4279316.33",
     "ecology_net": "4279316.33",
     "vat": "270675490.96",
-    "total": "573194435.85"
+    "total": "573194435.85",
+    "slug": "okitipupa"
    },
    {
     "name": "ILAJE",
@@ -8496,7 +9100,8 @@
     "ecology_transfer": "4643583.36",
     "ecology_net": "4643583.36",
     "vat": "297701222.12",
-    "total": "626117010.08"
+    "total": "626117010.08",
+    "slug": "ilaje"
    },
    {
     "name": "ESE-EDO",
@@ -8509,7 +9114,8 @@
     "ecology_transfer": "3553034.45",
     "ecology_net": "3553034.45",
     "vat": "233447250.21",
-    "total": "485101839.50"
+    "total": "485101839.50",
+    "slug": "ese-edo"
    },
    {
     "name": "ILE-OLUJI-OKEIGBO",
@@ -8522,7 +9128,8 @@
     "ecology_transfer": "3677623.55",
     "ecology_net": "3677623.55",
     "vat": "241923050.07",
-    "total": "502399599.54"
+    "total": "502399599.54",
+    "slug": "ile-oluji-okeigbo"
    },
    {
     "name": "IRELE",
@@ -8535,7 +9142,8 @@
     "ecology_transfer": "3417675.85",
     "ecology_net": "3417675.85",
     "vat": "228799108.68",
-    "total": "471079771.18"
+    "total": "471079771.18",
+    "slug": "irele"
    },
    {
     "name": "ODIGBO",
@@ -8548,7 +9156,8 @@
     "ecology_transfer": "4274270.02",
     "ecology_net": "4274270.02",
     "vat": "269152954.59",
-    "total": "571260118.57"
+    "total": "571260118.57",
+    "slug": "odigbo"
    },
    {
     "name": "ONDO EAST",
@@ -8561,7 +9170,8 @@
     "ecology_transfer": "2836698.32",
     "ecology_net": "2836698.32",
     "vat": "195445424.55",
-    "total": "396872928.05"
+    "total": "396872928.05",
+    "slug": "ondo-east"
    },
    {
     "name": "ONDO WEST",
@@ -8574,7 +9184,8 @@
     "ecology_transfer": "4688290.20",
     "ecology_net": "4688290.20",
     "vat": "294412183.53",
-    "total": "625701239.61"
+    "total": "625701239.61",
+    "slug": "ondo-west"
    },
    {
     "name": "OSE",
@@ -8587,7 +9198,8 @@
     "ecology_transfer": "3777490.01",
     "ecology_net": "3777490.01",
     "vat": "228673572.86",
-    "total": "495295862.59"
+    "total": "495295862.59",
+    "slug": "ose"
    },
    {
     "name": "OWO",
@@ -8600,7 +9212,8 @@
     "ecology_transfer": "4431996.60",
     "ecology_net": "4431996.60",
     "vat": "263721753.75",
-    "total": "576250924.72"
+    "total": "576250924.72",
+    "slug": "owo"
    }
   ],
   "OSUN": [
@@ -8615,7 +9228,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5539581.12",
     "vat": "181371681.03",
-    "total": "380485779.02"
+    "total": "380485779.02",
+    "slug": "atakumosa-east"
    },
    {
     "name": "ATAKUMOSA WEST",
@@ -8628,7 +9242,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5555120.41",
     "vat": "177793199.47",
-    "total": "377275551.03"
+    "total": "377275551.03",
+    "slug": "atakumosa-west"
    },
    {
     "name": "AIYEDADE",
@@ -8641,7 +9256,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6920746.92",
     "vat": "216519343.14",
-    "total": "464676662.88"
+    "total": "464676662.88",
+    "slug": "aiyedade"
    },
    {
     "name": "AIYEDIRE",
@@ -8654,7 +9270,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6117787.31",
     "vat": "181205405.28",
-    "total": "400163569.96"
+    "total": "400163569.96",
+    "slug": "aiyedire"
    },
    {
     "name": "BOLUWADURO",
@@ -8667,7 +9284,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5789346.34",
     "vat": "178803170.70",
-    "total": "386373921.60"
+    "total": "386373921.60",
+    "slug": "boluwaduro"
    },
    {
     "name": "BORIPE",
@@ -8680,7 +9298,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6593781.12",
     "vat": "211292315.67",
-    "total": "447982414.02"
+    "total": "447982414.02",
+    "slug": "boripe"
    },
    {
     "name": "EDE NORTH",
@@ -8693,7 +9312,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5526568.26",
     "vat": "184988060.20",
-    "total": "383822395.56"
+    "total": "383822395.56",
+    "slug": "ede-north"
    },
    {
     "name": "EDE SOUTH",
@@ -8706,7 +9326,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5739624.86",
     "vat": "181294938.38",
-    "total": "387273660.58"
+    "total": "387273660.58",
+    "slug": "ede-south"
    },
    {
     "name": "EGBEDORE",
@@ -8719,7 +9340,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5645205.84",
     "vat": "180536986.23",
-    "total": "383238984.93"
+    "total": "383238984.93",
+    "slug": "egbedore"
    },
    {
     "name": "EJIGBO",
@@ -8732,7 +9354,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6408424.17",
     "vat": "208110337.82",
-    "total": "438289563.38"
+    "total": "438289563.38",
+    "slug": "ejigbo"
    },
    {
     "name": "IFE CENTRAL",
@@ -8745,7 +9368,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6785435.71",
     "vat": "224507211.31",
-    "total": "468387743.44"
+    "total": "468387743.44",
+    "slug": "ife-central"
    },
    {
     "name": "IFE EAST",
@@ -8758,7 +9382,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7842400.00",
     "vat": "234376221.95",
-    "total": "515001633.80"
+    "total": "515001633.80",
+    "slug": "ife-east"
    },
    {
     "name": "IFE NORTH",
@@ -8771,7 +9396,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7310248.00",
     "vat": "218083566.88",
-    "total": "479685996.19"
+    "total": "479685996.19",
+    "slug": "ife-north"
    },
    {
     "name": "IFE SOUTH",
@@ -8784,7 +9410,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6372272.17",
     "vat": "209387960.90",
-    "total": "438384971.27"
+    "total": "438384971.27",
+    "slug": "ife-south"
    },
    {
     "name": "IFEDAYO",
@@ -8797,7 +9424,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5007466.92",
     "vat": "162830750.41",
-    "total": "342819333.21"
+    "total": "342819333.21",
+    "slug": "ifedayo"
    },
    {
     "name": "IFELODUN",
@@ -8810,7 +9438,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6452595.04",
     "vat": "191107102.61",
-    "total": "422017614.82"
+    "total": "422017614.82",
+    "slug": "ifelodun"
    },
    {
     "name": "ILA",
@@ -8823,7 +9452,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5688844.76",
     "vat": "174669489.19",
-    "total": "378598783.44"
+    "total": "378598783.44",
+    "slug": "ila"
    },
    {
     "name": "ILESHA EAST",
@@ -8836,7 +9466,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5930682.25",
     "vat": "195767560.86",
-    "total": "408974297.43"
+    "total": "408974297.43",
+    "slug": "ilesha-east"
    },
    {
     "name": "ILESHA WEST",
@@ -8849,7 +9480,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6284710.71",
     "vat": "194331715.27",
-    "total": "419627118.53"
+    "total": "419627118.53",
+    "slug": "ilesha-west"
    },
    {
     "name": "IREPODUN",
@@ -8862,7 +9494,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6219649.98",
     "vat": "201883760.95",
-    "total": "425294182.40"
+    "total": "425294182.40",
+    "slug": "irepodun"
    },
    {
     "name": "IREWOLE",
@@ -8875,7 +9508,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6729426.87",
     "vat": "213301362.57",
-    "total": "454741413.82"
+    "total": "454741413.82",
+    "slug": "irewole"
    },
    {
     "name": "ISOKAN",
@@ -8888,7 +9522,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6108070.99",
     "vat": "194152649.07",
-    "total": "413375152.34"
+    "total": "413375152.34",
+    "slug": "isokan"
    },
    {
     "name": "IWO",
@@ -8901,7 +9536,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7510730.43",
     "vat": "235934761.05",
-    "total": "505244827.97"
+    "total": "505244827.97",
+    "slug": "iwo"
    },
    {
     "name": "OBOKUN",
@@ -8914,7 +9550,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6228374.65",
     "vat": "200469232.76",
-    "total": "424113875.26"
+    "total": "424113875.26",
+    "slug": "obokun"
    },
    {
     "name": "ODO-OTIN",
@@ -8927,7 +9564,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8205806.10",
     "vat": "208806232.63",
-    "total": "500727709.08"
+    "total": "500727709.08",
+    "slug": "odo-otin"
    },
    {
     "name": "OLA-OLUWA",
@@ -8940,7 +9578,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5616682.94",
     "vat": "181559274.19",
-    "total": "383329198.12"
+    "total": "383329198.12",
+    "slug": "ola-oluwa"
    },
    {
     "name": "OLORUNDA",
@@ -8953,7 +9592,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6793645.83",
     "vat": "207693464.14",
-    "total": "451079381.23"
+    "total": "451079381.23",
+    "slug": "olorunda"
    },
    {
     "name": "ORIADE",
@@ -8966,7 +9606,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6815428.67",
     "vat": "215678489.98",
-    "total": "460181050.56"
+    "total": "460181050.56",
+    "slug": "oriade"
    },
    {
     "name": "OROLU",
@@ -8979,7 +9620,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6005930.17",
     "vat": "194105277.06",
-    "total": "409818757.59"
+    "total": "409818757.59",
+    "slug": "orolu"
    },
    {
     "name": "OSOGBO",
@@ -8992,7 +9634,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6682046.99",
     "vat": "219504727.15",
-    "total": "459604554.13"
+    "total": "459604554.13",
+    "slug": "osogbo"
    }
   ],
   "OYO": [
@@ -9007,7 +9650,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6576404.52",
     "vat": "296180291.39",
-    "total": "533002187.70"
+    "total": "533002187.70",
+    "slug": "afijio"
    },
    {
     "name": "AKINYELE",
@@ -9020,7 +9664,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7637167.52",
     "vat": "332744850.29",
-    "total": "607674907.59"
+    "total": "607674907.59",
+    "slug": "akinyele"
    },
    {
     "name": "ATIBA",
@@ -9033,7 +9678,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7607453.36",
     "vat": "313011092.49",
-    "total": "586009615.41"
+    "total": "586009615.41",
+    "slug": "atiba"
    },
    {
     "name": "ATISBO",
@@ -9046,7 +9692,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8150491.21",
     "vat": "285104241.96",
-    "total": "575458265.14"
+    "total": "575458265.14",
+    "slug": "atisbo"
    },
    {
     "name": "EGBEDA",
@@ -9059,7 +9706,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8269490.96",
     "vat": "366006632.73",
-    "total": "664182563.37"
+    "total": "664182563.37",
+    "slug": "egbeda"
    },
    {
     "name": "IBADAN NORTH",
@@ -9072,7 +9720,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8499353.44",
     "vat": "377954800.85",
-    "total": "684574469.21"
+    "total": "684574469.21",
+    "slug": "ibadan-north"
    },
    {
     "name": "IBADAN NORTH EAST",
@@ -9085,7 +9734,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9214491.94",
     "vat": "389136489.86",
-    "total": "720825641.71"
+    "total": "720825641.71",
+    "slug": "ibadan-north-east"
    },
    {
     "name": "IBADAN NORTH WEST",
@@ -9098,7 +9748,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6781527.91",
     "vat": "305020382.00",
-    "total": "549293102.65"
+    "total": "549293102.65",
+    "slug": "ibadan-north-west"
    },
    {
     "name": "IBADAN SOUTH EAST",
@@ -9111,7 +9762,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8048242.45",
     "vat": "358651180.88",
-    "total": "648891221.88"
+    "total": "648891221.88",
+    "slug": "ibadan-south-east"
    },
    {
     "name": "IBADAN SOUTH WEST",
@@ -9124,7 +9776,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8426140.01",
     "vat": "366486037.46",
-    "total": "670062392.23"
+    "total": "670062392.23",
+    "slug": "ibadan-south-west"
    },
    {
     "name": "IBARAPA CENTRAL",
@@ -9137,7 +9790,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6094086.01",
     "vat": "281403066.89",
-    "total": "500982916.41"
+    "total": "500982916.41",
+    "slug": "ibarapa-central"
    },
    {
     "name": "IBARAPA NORTH",
@@ -9150,7 +9804,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6355402.82",
     "vat": "280509157.08",
-    "total": "507706282.85"
+    "total": "507706282.85",
+    "slug": "ibarapa-north"
    },
    {
     "name": "IDO",
@@ -9163,7 +9818,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6230221.62",
     "vat": "281536655.96",
-    "total": "509420728.17"
+    "total": "509420728.17",
+    "slug": "ido"
    },
    {
     "name": "SAKI WEST",
@@ -9176,7 +9832,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9253523.63",
     "vat": "299921258.95",
-    "total": "544277943.64"
+    "total": "544277943.64",
+    "slug": "saki-west"
    },
    {
     "name": "IFELOJU",
@@ -9189,7 +9846,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6310038.63",
     "vat": "288625877.11",
-    "total": "548779690.83"
+    "total": "548779690.83",
+    "slug": "ifeloju"
    },
    {
     "name": "IREPO",
@@ -9202,7 +9860,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6621489.88",
     "vat": "290675663.94",
-    "total": "528791275.19"
+    "total": "528791275.19",
+    "slug": "irepo"
    },
    {
     "name": "ISEYIN",
@@ -9215,7 +9874,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8651088.21",
     "vat": "354330853.66",
-    "total": "665069076.87"
+    "total": "665069076.87",
+    "slug": "iseyin"
    },
    {
     "name": "ITESIWAJU",
@@ -9228,7 +9888,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7480381.30",
     "vat": "293564882.77",
-    "total": "561302529.95"
+    "total": "561302529.95",
+    "slug": "itesiwaju"
    },
    {
     "name": "IWAJOWA",
@@ -9241,7 +9902,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6867099.41",
     "vat": "281403540.61",
-    "total": "527523538.61"
+    "total": "527523538.61",
+    "slug": "iwajowa"
    },
    {
     "name": "OLORUNSOGO",
@@ -9254,7 +9916,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6200599.20",
     "vat": "327836162.72",
-    "total": "550608725.89"
+    "total": "550608725.89",
+    "slug": "olorunsogo"
    },
    {
     "name": "KAJOLA",
@@ -9267,7 +9930,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7657703.49",
     "vat": "302710049.12",
-    "total": "578118480.81"
+    "total": "578118480.81",
+    "slug": "kajola"
    },
    {
     "name": "LAGELU",
@@ -9280,7 +9944,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7093059.88",
     "vat": "326757502.07",
-    "total": "581619457.53"
+    "total": "581619457.53",
+    "slug": "lagelu"
    },
    {
     "name": "OGBOMOSHO NORTH",
@@ -9293,7 +9958,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7343098.85",
     "vat": "280377936.62",
-    "total": "544935127.29"
+    "total": "544935127.29",
+    "slug": "ogbomosho-north"
    },
    {
     "name": "OGBOMOSHO SOUTH",
@@ -9306,7 +9972,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6286228.13",
     "vat": "263498816.07",
-    "total": "489628202.23"
+    "total": "489628202.23",
+    "slug": "ogbomosho-south"
    },
    {
     "name": "OGO-OLUWA",
@@ -9319,7 +9986,8 @@
     "ecology_transfer": "0",
     "ecology_net": "5752517.85",
     "vat": "271350726.57",
-    "total": "478376545.13"
+    "total": "478376545.13",
+    "slug": "ogo-oluwa"
    },
    {
     "name": "OLUYOLE",
@@ -9332,7 +10000,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7625290.06",
     "vat": "328654751.03",
-    "total": "602988125.98"
+    "total": "602988125.98",
+    "slug": "oluyole"
    },
    {
     "name": "ONA-ARA",
@@ -9345,7 +10014,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8307966.65",
     "vat": "358183619.15",
-    "total": "657319264.69"
+    "total": "657319264.69",
+    "slug": "ona-ara"
    },
    {
     "name": "ORELOPE",
@@ -9358,7 +10028,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6363112.60",
     "vat": "282095645.66",
-    "total": "510944059.62"
+    "total": "510944059.62",
+    "slug": "orelope"
    },
    {
     "name": "ORI IRE",
@@ -9371,7 +10042,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7652380.33",
     "vat": "303975355.48",
-    "total": "578099080.99"
+    "total": "578099080.99",
+    "slug": "ori-ire"
    },
    {
     "name": "OYO EAST",
@@ -9384,7 +10056,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6461162.32",
     "vat": "291288184.02",
-    "total": "523927503.21"
+    "total": "523927503.21",
+    "slug": "oyo-east"
    },
    {
     "name": "OYO WEST",
@@ -9397,7 +10070,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6489368.18",
     "vat": "297157575.94",
-    "total": "531036357.71"
+    "total": "531036357.71",
+    "slug": "oyo-west"
    },
    {
     "name": "SAKI EAST",
@@ -9410,7 +10084,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6457856.25",
     "vat": "284834695.23",
-    "total": "517062469.66"
+    "total": "517062469.66",
+    "slug": "saki-east"
    },
    {
     "name": "IFEDAPO",
@@ -9423,7 +10098,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7443904.15",
     "vat": "364314978.28",
-    "total": "683483266.34"
+    "total": "683483266.34",
+    "slug": "ifedapo"
    }
   ],
   "PLATEAU": [
@@ -9438,7 +10114,8 @@
     "ecology_transfer": "4390365.31",
     "ecology_net": "4390365.31",
     "vat": "242393291.25",
-    "total": "551038945.78"
+    "total": "551038945.78",
+    "slug": "barkin-ladi"
    },
    {
     "name": "BASSA",
@@ -9451,7 +10128,8 @@
     "ecology_transfer": "4428797.65",
     "ecology_net": "4428797.65",
     "vat": "247884654.54",
-    "total": "559384500.43"
+    "total": "559384500.43",
+    "slug": "bassa"
    },
    {
     "name": "BOKKOS",
@@ -9464,7 +10142,8 @@
     "ecology_transfer": "4409498.68",
     "ecology_net": "4409498.68",
     "vat": "243903037.18",
-    "total": "553913106.53"
+    "total": "553913106.53",
+    "slug": "bokkos"
    },
    {
     "name": "JOS EAST",
@@ -9477,7 +10156,8 @@
     "ecology_transfer": "3347658.40",
     "ecology_net": "3347658.40",
     "vat": "199917179.34",
-    "total": "436044693.21"
+    "total": "436044693.21",
+    "slug": "jos-east"
    },
    {
     "name": "JOS NORTH",
@@ -9490,7 +10170,8 @@
     "ecology_transfer": "5824468.74",
     "ecology_net": "5824468.74",
     "vat": "362733826.99",
-    "total": "773978069.72"
+    "total": "773978069.72",
+    "slug": "jos-north"
    },
    {
     "name": "JOS SOUTH",
@@ -9503,7 +10184,8 @@
     "ecology_transfer": "5036683.57",
     "ecology_net": "5036683.57",
     "vat": "304663323.42",
-    "total": "659918946.79"
+    "total": "659918946.79",
+    "slug": "jos-south"
    },
    {
     "name": "KANAM",
@@ -9516,7 +10198,8 @@
     "ecology_transfer": "4421419.93",
     "ecology_net": "4421419.93",
     "vat": "237955007.73",
-    "total": "548497055.65"
+    "total": "548497055.65",
+    "slug": "kanam"
    },
    {
     "name": "KANKE",
@@ -9529,7 +10212,8 @@
     "ecology_transfer": "3904827.03",
     "ecology_net": "3904827.03",
     "vat": "216886780.42",
-    "total": "491499731.86"
+    "total": "491499731.86",
+    "slug": "kanke"
    },
    {
     "name": "LANGTANG NORTH",
@@ -9542,7 +10226,8 @@
     "ecology_transfer": "4005086.29",
     "ecology_net": "4005086.29",
     "vat": "225991206.84",
-    "total": "507808830.49"
+    "total": "507808830.49",
+    "slug": "langtang-north"
    },
    {
     "name": "LANGTANG SOUTH",
@@ -9555,7 +10240,8 @@
     "ecology_transfer": "3799404.78",
     "ecology_net": "3799404.78",
     "vat": "209724606.38",
-    "total": "476873220.30"
+    "total": "476873220.30",
+    "slug": "langtang-south"
    },
    {
     "name": "MANGU",
@@ -9568,7 +10254,8 @@
     "ecology_transfer": "5249370.45",
     "ecology_net": "5249370.45",
     "vat": "299080532.16",
-    "total": "668470142.53"
+    "total": "668470142.53",
+    "slug": "mangu"
    },
    {
     "name": "MIKANG",
@@ -9581,7 +10268,8 @@
     "ecology_transfer": "3534150.92",
     "ecology_net": "3534150.92",
     "vat": "205511339.89",
-    "total": "454516531.40"
+    "total": "454516531.40",
+    "slug": "mikang"
    },
    {
     "name": "PANKSHIN",
@@ -9594,7 +10282,8 @@
     "ecology_transfer": "4718159.86",
     "ecology_net": "4718159.86",
     "vat": "250170827.70",
-    "total": "581356430.74"
+    "total": "581356430.74",
+    "slug": "pankshin"
    },
    {
     "name": "QUAN-PAN",
@@ -9607,7 +10296,8 @@
     "ecology_transfer": "4711335.84",
     "ecology_net": "4711335.84",
     "vat": "252655015.85",
-    "total": "583493585.49"
+    "total": "583493585.49",
+    "slug": "quan-pan"
    },
    {
     "name": "RIYOM",
@@ -9620,7 +10310,8 @@
     "ecology_transfer": "3723256.91",
     "ecology_net": "3723256.91",
     "vat": "221686986.10",
-    "total": "484235376.67"
+    "total": "484235376.67",
+    "slug": "riyom"
    },
    {
     "name": "SHENDAM",
@@ -9633,7 +10324,8 @@
     "ecology_transfer": "4744105.55",
     "ecology_net": "4744105.55",
     "vat": "257907624.22",
-    "total": "591206187.80"
+    "total": "591206187.80",
+    "slug": "shendam"
    },
    {
     "name": "WASE",
@@ -9646,7 +10338,8 @@
     "ecology_transfer": "5040633.27",
     "ecology_net": "5040633.27",
     "vat": "235972962.87",
-    "total": "588323577.86"
+    "total": "588323577.86",
+    "slug": "wase"
    }
   ],
   "RIVERS": [
@@ -9661,7 +10354,8 @@
     "ecology_transfer": "3353818.48",
     "ecology_net": "3353818.48",
     "vat": "502839443.21",
-    "total": "742630936.54"
+    "total": "742630936.54",
+    "slug": "ahoada"
    },
    {
     "name": "AHOADA WEST",
@@ -9674,7 +10368,8 @@
     "ecology_transfer": "4190335.72",
     "ecology_net": "4190335.72",
     "vat": "542005672.85",
-    "total": "840210281.93"
+    "total": "840210281.93",
+    "slug": "ahoada-west"
    },
    {
     "name": "AKUKUTORU",
@@ -9687,7 +10382,8 @@
     "ecology_transfer": "3860178.15",
     "ecology_net": "3860178.15",
     "vat": "497751215.72",
-    "total": "771571395.01"
+    "total": "771571395.01",
+    "slug": "akukutoru"
    },
    {
     "name": "ANDONI",
@@ -9700,7 +10396,8 @@
     "ecology_transfer": "4120662.84",
     "ecology_net": "4120662.84",
     "vat": "523807241.86",
-    "total": "816456875.68"
+    "total": "816456875.68",
+    "slug": "andoni"
    },
    {
     "name": "ASARITORU",
@@ -9713,7 +10410,8 @@
     "ecology_transfer": "3825006.03",
     "ecology_net": "3825006.03",
     "vat": "528113831.20",
-    "total": "800956241.94"
+    "total": "800956241.94",
+    "slug": "asaritoru"
    },
    {
     "name": "BONNY",
@@ -9726,7 +10424,8 @@
     "ecology_transfer": "3824366.87",
     "ecology_net": "3824366.87",
     "vat": "525867450.53",
-    "total": "798562869.19"
+    "total": "798562869.19",
+    "slug": "bonny"
    },
    {
     "name": "DEGEMA",
@@ -9739,7 +10438,8 @@
     "ecology_transfer": "4144738.60",
     "ecology_net": "4144738.60",
     "vat": "542170527.44",
-    "total": "837297344.46"
+    "total": "837297344.46",
+    "slug": "degema"
    },
    {
     "name": "ELEME",
@@ -9752,7 +10452,8 @@
     "ecology_transfer": "4015467.68",
     "ecology_net": "4015467.68",
     "vat": "514273625.04",
-    "total": "799364769.71"
+    "total": "799364769.71",
+    "slug": "eleme"
    },
    {
     "name": "EMOHUA",
@@ -9765,7 +10466,8 @@
     "ecology_transfer": "3830060.36",
     "ecology_net": "3830060.36",
     "vat": "519492599.27",
-    "total": "792278872.83"
+    "total": "792278872.83",
+    "slug": "emohua"
    },
    {
     "name": "ETCHE",
@@ -9778,7 +10480,8 @@
     "ecology_transfer": "4491362.21",
     "ecology_net": "4491362.21",
     "vat": "542019410.74",
-    "total": "860594113.57"
+    "total": "860594113.57",
+    "slug": "etche"
    },
    {
     "name": "GONAKA",
@@ -9791,7 +10494,8 @@
     "ecology_transfer": "4000008.49",
     "ecology_net": "4000008.49",
     "vat": "532248460.15",
-    "total": "817123650.83"
+    "total": "817123650.83",
+    "slug": "gonaka"
    },
    {
     "name": "IKWERRE",
@@ -9804,7 +10508,8 @@
     "ecology_transfer": "3828351.27",
     "ecology_net": "3828351.27",
     "vat": "513725057.17",
-    "total": "786129324.26"
+    "total": "786129324.26",
+    "slug": "ikwerre"
    },
    {
     "name": "KHANA",
@@ -9817,7 +10522,8 @@
     "ecology_transfer": "4544918.38",
     "ecology_net": "4544918.38",
     "vat": "563224543.14",
-    "total": "886402512.51"
+    "total": "886402512.51",
+    "slug": "khana"
    },
    {
     "name": "OBIO/AKPOR",
@@ -9830,7 +10536,8 @@
     "ecology_transfer": "5565745.48",
     "ecology_net": "5565745.48",
     "vat": "644027926.41",
-    "total": "1040013540.58"
+    "total": "1040013540.58",
+    "slug": "obio-akpor"
    },
    {
     "name": "OBUA/ODUAL",
@@ -9843,7 +10550,8 @@
     "ecology_transfer": "4493467.24",
     "ecology_net": "4493467.24",
     "vat": "557905140.25",
-    "total": "877355920.91"
+    "total": "877355920.91",
+    "slug": "obua-odual"
    },
    {
     "name": "OGBA/EGBEMA/NDONI",
@@ -9856,7 +10564,8 @@
     "ecology_transfer": "4534302.43",
     "ecology_net": "4534302.43",
     "vat": "558389282.18",
-    "total": "880625603.05"
+    "total": "880625603.05",
+    "slug": "ogba-egbema-ndoni"
    },
    {
     "name": "OGU/BOLO",
@@ -9869,7 +10578,8 @@
     "ecology_transfer": "3115268.31",
     "ecology_net": "3115268.31",
     "vat": "459226876.81",
-    "total": "680862351.57"
+    "total": "680862351.57",
+    "slug": "ogu-bolo"
    },
    {
     "name": "OKRIKA",
@@ -9882,7 +10592,8 @@
     "ecology_transfer": "3833350.96",
     "ecology_net": "3833350.96",
     "vat": "529026216.09",
-    "total": "802475436.63"
+    "total": "802475436.63",
+    "slug": "okrika"
    },
    {
     "name": "OMUMMA",
@@ -9895,7 +10606,8 @@
     "ecology_transfer": "3038308.60",
     "ecology_net": "3038308.60",
     "vat": "471393429.89",
-    "total": "688383175.48"
+    "total": "688383175.48",
+    "slug": "omumma"
    },
    {
     "name": "OPOBO/NKORO",
@@ -9908,7 +10620,8 @@
     "ecology_transfer": "3286445.43",
     "ecology_net": "3286445.43",
     "vat": "495621843.92",
-    "total": "730521103.31"
+    "total": "730521103.31",
+    "slug": "opobo-nkoro"
    },
    {
     "name": "OYIGBO",
@@ -9921,7 +10634,8 @@
     "ecology_transfer": "3394299.96",
     "ecology_net": "3394299.96",
     "vat": "481967336.03",
-    "total": "723534156.68"
+    "total": "723534156.68",
+    "slug": "oyigbo"
    },
    {
     "name": "PORT HARCOURT",
@@ -9934,7 +10648,8 @@
     "ecology_transfer": "6303655.74",
     "ecology_net": "6303655.74",
     "vat": "680185086.04",
-    "total": "1127772444.55"
+    "total": "1127772444.55",
+    "slug": "port-harcourt"
    },
    {
     "name": "TAI",
@@ -9947,7 +10662,8 @@
     "ecology_transfer": "3731046.71",
     "ecology_net": "3731046.71",
     "vat": "479650844.79",
-    "total": "743897215.20"
+    "total": "743897215.20",
+    "slug": "tai"
    }
   ],
   "SOKOTO": [
@@ -9962,7 +10678,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6991332.60",
     "vat": "202592271.92",
-    "total": "452037871.10"
+    "total": "452037871.10",
+    "slug": "binji"
    },
    {
     "name": "BODINGA",
@@ -9975,7 +10692,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7958479.14",
     "vat": "235932218.17",
-    "total": "520122893.41"
+    "total": "520122893.41",
+    "slug": "bodinga"
    },
    {
     "name": "DANGE-SHUNI",
@@ -9988,7 +10706,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8576584.20",
     "vat": "244999220.70",
-    "total": "550830237.28"
+    "total": "550830237.28",
+    "slug": "dange-shuni"
    },
    {
     "name": "GADA",
@@ -10001,7 +10720,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9312131.92",
     "vat": "270447937.68",
-    "total": "602708036.57"
+    "total": "602708036.57",
+    "slug": "gada"
    },
    {
     "name": "GORONYO",
@@ -10014,7 +10734,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8759968.27",
     "vat": "239196149.59",
-    "total": "551055353.78"
+    "total": "551055353.78",
+    "slug": "goronyo"
    },
    {
     "name": "GUDU",
@@ -10027,7 +10748,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7937522.80",
     "vat": "198099984.31",
-    "total": "479823983.14"
+    "total": "479823983.14",
+    "slug": "gudu"
    },
    {
     "name": "GWADABAWA",
@@ -10040,7 +10762,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9065783.67",
     "vat": "262437804.67",
-    "total": "585870021.47"
+    "total": "585870021.47",
+    "slug": "gwadabawa"
    },
    {
     "name": "ILLELA",
@@ -10053,7 +10776,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7735930.40",
     "vat": "224128534.68",
-    "total": "500133249.97"
+    "total": "500133249.97",
+    "slug": "illela"
    },
    {
     "name": "ISA",
@@ -10066,7 +10790,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8756497.00",
     "vat": "222050798.36",
-    "total": "532999012.53"
+    "total": "532999012.53",
+    "slug": "isa"
    },
    {
     "name": "KEBBE",
@@ -10079,7 +10804,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7905897.70",
     "vat": "211891871.02",
-    "total": "493167014.40"
+    "total": "493167014.40",
+    "slug": "kebbe"
    },
    {
     "name": "KWARE",
@@ -10092,7 +10818,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7331195.21",
     "vat": "216269518.38",
-    "total": "478015378.97"
+    "total": "478015378.97",
+    "slug": "kware"
    },
    {
     "name": "RABAH",
@@ -10105,7 +10832,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8728679.88",
     "vat": "223501329.28",
-    "total": "533561477.68"
+    "total": "533561477.68",
+    "slug": "rabah"
    },
    {
     "name": "SABON BIRNI",
@@ -10118,7 +10846,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9158146.59",
     "vat": "251182689.04",
-    "total": "577266246.82"
+    "total": "577266246.82",
+    "slug": "sabon-birni"
    },
    {
     "name": "SHAGARI",
@@ -10131,7 +10860,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8251975.24",
     "vat": "226934852.49",
-    "total": "520786709.25"
+    "total": "520786709.25",
+    "slug": "shagari"
    },
    {
     "name": "SILAME",
@@ -10144,7 +10874,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7389138.32",
     "vat": "202284827.59",
-    "total": "465374224.51"
+    "total": "465374224.51",
+    "slug": "silame"
    },
    {
     "name": "SOKOTO NORTH",
@@ -10157,7 +10888,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8211090.50",
     "vat": "263142700.17",
-    "total": "557263005.05"
+    "total": "557263005.05",
+    "slug": "sokoto-north"
    },
    {
     "name": "SOKOTO SOUTH",
@@ -10170,7 +10902,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8144757.21",
     "vat": "245173549.70",
-    "total": "536186557.17"
+    "total": "536186557.17",
+    "slug": "sokoto-south"
    },
    {
     "name": "TAMBUWAL",
@@ -10183,7 +10916,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9119819.14",
     "vat": "259393205.65",
-    "total": "584540033.99"
+    "total": "584540033.99",
+    "slug": "tambuwal"
    },
    {
     "name": "TANGAZA",
@@ -10196,7 +10930,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8408105.71",
     "vat": "206773325.44",
-    "total": "505054558.29"
+    "total": "505054558.29",
+    "slug": "tangaza"
    },
    {
     "name": "TURETA",
@@ -10209,7 +10944,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7651498.88",
     "vat": "185227114.57",
-    "total": "456536461.63"
+    "total": "456536461.63",
+    "slug": "tureta"
    },
    {
     "name": "WAMAKKO",
@@ -10222,7 +10958,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7887518.09",
     "vat": "237928000.91",
-    "total": "519774516.56"
+    "total": "519774516.56",
+    "slug": "wamakko"
    },
    {
     "name": "WURNO",
@@ -10235,7 +10972,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7589018.01",
     "vat": "229726958.71",
-    "total": "500946229.33"
+    "total": "500946229.33",
+    "slug": "wurno"
    },
    {
     "name": "YABO",
@@ -10248,7 +10986,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7114702.71",
     "vat": "207321893.31",
-    "total": "461221623.78"
+    "total": "461221623.78",
+    "slug": "yabo"
    }
   ],
   "TARABA": [
@@ -10263,7 +11002,8 @@
     "ecology_transfer": "3530929.07",
     "ecology_net": "3530929.07",
     "vat": "190179300.58",
-    "total": "438101167.67"
+    "total": "438101167.67",
+    "slug": "ardo-kola"
    },
    {
     "name": "BALI",
@@ -10276,7 +11016,8 @@
     "ecology_transfer": "6042232.77",
     "ecology_net": "6042232.77",
     "vat": "247979783.70",
-    "total": "668502554.05"
+    "total": "668502554.05",
+    "slug": "bali"
    },
    {
     "name": "DONGA",
@@ -10289,7 +11030,8 @@
     "ecology_transfer": "4149902.47",
     "ecology_net": "4149902.47",
     "vat": "212534151.65",
-    "total": "503372281.25"
+    "total": "503372281.25",
+    "slug": "donga"
    },
    {
     "name": "GASHAKA",
@@ -10302,7 +11044,8 @@
     "ecology_transfer": "4955008.36",
     "ecology_net": "4955008.36",
     "vat": "190586699.86",
-    "total": "534890080.35"
+    "total": "534890080.35",
+    "slug": "gashaka"
    },
    {
     "name": "GASSOL",
@@ -10315,7 +11058,8 @@
     "ecology_transfer": "5353120.82",
     "ecology_net": "5353120.82",
     "vat": "264945595.02",
-    "total": "639621975.26"
+    "total": "639621975.26",
+    "slug": "gassol"
    },
    {
     "name": "IBI",
@@ -10328,7 +11072,8 @@
     "ecology_transfer": "3708376.97",
     "ecology_net": "3708376.97",
     "vat": "188821145.08",
-    "total": "448687597.65"
+    "total": "448687597.65",
+    "slug": "ibi"
    },
    {
     "name": "JALINGO",
@@ -10341,7 +11086,8 @@
     "ecology_transfer": "3566821.19",
     "ecology_net": "3566821.19",
     "vat": "215250462.65",
-    "total": "466758871.44"
+    "total": "466758871.44",
+    "slug": "jalingo"
    },
    {
     "name": "KARIM LAMIDU",
@@ -10354,7 +11100,8 @@
     "ecology_transfer": "5536194.29",
     "ecology_net": "5536194.29",
     "vat": "241778313.99",
-    "total": "627772749.75"
+    "total": "627772749.75",
+    "slug": "karim-lamidu"
    },
    {
     "name": "KURMI",
@@ -10367,7 +11114,8 @@
     "ecology_transfer": "3940880.53",
     "ecology_net": "3940880.53",
     "vat": "192363150.20",
-    "total": "468125921.14"
+    "total": "468125921.14",
+    "slug": "kurmi"
    },
    {
     "name": "LAU",
@@ -10380,7 +11128,8 @@
     "ecology_transfer": "3638605.99",
     "ecology_net": "3638605.99",
     "vat": "194759700.14",
-    "total": "450179238.43"
+    "total": "450179238.43",
+    "slug": "lau"
    },
    {
     "name": "SARDAUNA",
@@ -10393,7 +11142,8 @@
     "ecology_transfer": "5429957.30",
     "ecology_net": "5429957.30",
     "vat": "255323392.54",
-    "total": "634754666.79"
+    "total": "634754666.79",
+    "slug": "sardauna"
    },
    {
     "name": "TAKUM",
@@ -10406,7 +11156,8 @@
     "ecology_transfer": "4297986.75",
     "ecology_net": "4297986.75",
     "vat": "213120617.12",
-    "total": "514006201.05"
+    "total": "514006201.05",
+    "slug": "takum"
    },
    {
     "name": "USSA",
@@ -10419,7 +11170,8 @@
     "ecology_transfer": "3694062.27",
     "ecology_net": "3694062.27",
     "vat": "202187631.15",
-    "total": "461702749.32"
+    "total": "461702749.32",
+    "slug": "ussa"
    },
    {
     "name": "WUKARI",
@@ -10432,7 +11184,8 @@
     "ecology_transfer": "5291219.56",
     "ecology_net": "5291219.56",
     "vat": "263428269.57",
-    "total": "633845924.62"
+    "total": "633845924.62",
+    "slug": "wukari"
    },
    {
     "name": "YORRO",
@@ -10445,7 +11198,8 @@
     "ecology_transfer": "3507619.79",
     "ecology_net": "3507619.79",
     "vat": "191358389.89",
-    "total": "437757449.03"
+    "total": "437757449.03",
+    "slug": "yorro"
    },
    {
     "name": "ZING",
@@ -10458,7 +11212,8 @@
     "ecology_transfer": "3805064.82",
     "ecology_net": "3805064.82",
     "vat": "209337488.48",
-    "total": "476693975.44"
+    "total": "476693975.44",
+    "slug": "zing"
    }
   ],
   "YOBE": [
@@ -10473,7 +11228,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7864616.45",
     "vat": "216747041.25",
-    "total": "496858744.07"
+    "total": "496858744.07",
+    "slug": "bade"
    },
    {
     "name": "BURSARI",
@@ -10486,7 +11242,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8702976.72",
     "vat": "202223730.72",
-    "total": "510448418.02"
+    "total": "510448418.02",
+    "slug": "bursari"
    },
    {
     "name": "DAMATURU",
@@ -10499,7 +11256,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7286914.54",
     "vat": "192223499.61",
-    "total": "451368219.33"
+    "total": "451368219.33",
+    "slug": "damaturu"
    },
    {
     "name": "FIKA",
@@ -10512,7 +11270,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8158687.61",
     "vat": "215379411.35",
-    "total": "505524397.20"
+    "total": "505524397.20",
+    "slug": "fika"
    },
    {
     "name": "FUNE",
@@ -10525,7 +11284,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11443183.51",
     "vat": "293005553.98",
-    "total": "699503177.82"
+    "total": "699503177.82",
+    "slug": "fune"
    },
    {
     "name": "GEIDAM",
@@ -10538,7 +11298,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9483443.61",
     "vat": "225043301.20",
-    "total": "561117876.18"
+    "total": "561117876.18",
+    "slug": "geidam"
    },
    {
     "name": "GUJBA",
@@ -10551,7 +11312,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8731123.71",
     "vat": "212154798.70",
-    "total": "521804504.50"
+    "total": "521804504.50",
+    "slug": "gujba"
    },
    {
     "name": "GULAMI",
@@ -10564,7 +11326,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7585555.64",
     "vat": "199564266.13",
-    "total": "469301342.92"
+    "total": "469301342.92",
+    "slug": "gulami"
    },
    {
     "name": "JAKUSKO",
@@ -10577,7 +11340,8 @@
     "ecology_transfer": "0",
     "ecology_net": "10004134.13",
     "vat": "259050719.05",
-    "total": "614572872.12"
+    "total": "614572872.12",
+    "slug": "jakusko"
    },
    {
     "name": "KARASUWA",
@@ -10590,7 +11354,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7055461.53",
     "vat": "201213759.49",
-    "total": "452827115.76"
+    "total": "452827115.76",
+    "slug": "karasuwa"
    },
    {
     "name": "MACHINA",
@@ -10603,7 +11368,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6758010.37",
     "vat": "179713499.46",
-    "total": "420121436.99"
+    "total": "420121436.99",
+    "slug": "machina"
    },
    {
     "name": "NANGERE",
@@ -10616,7 +11382,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7245620.60",
     "vat": "192133019.07",
-    "total": "449855801.68"
+    "total": "449855801.68",
+    "slug": "nangere"
    },
    {
     "name": "NGURU",
@@ -10629,7 +11396,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7880469.36",
     "vat": "221886904.24",
-    "total": "502780260.68"
+    "total": "502780260.68",
+    "slug": "nguru"
    },
    {
     "name": "POTISKUM",
@@ -10642,7 +11410,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8671560.06",
     "vat": "248057096.91",
-    "total": "557319830.85"
+    "total": "557319830.85",
+    "slug": "potiskum"
    },
    {
     "name": "TARMUA",
@@ -10655,7 +11424,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8042785.23",
     "vat": "187102585.43",
-    "total": "471962370.57"
+    "total": "471962370.57",
+    "slug": "tarmua"
    },
    {
     "name": "YUNUSARI",
@@ -10668,7 +11438,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8381960.69",
     "vat": "210133435.07",
-    "total": "507701859.35"
+    "total": "507701859.35",
+    "slug": "yunusari"
    },
    {
     "name": "YUSUFARI",
@@ -10681,7 +11452,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8362042.22",
     "vat": "203153169.54",
-    "total": "499715362.37"
+    "total": "499715362.37",
+    "slug": "yusufari"
    }
   ],
   "ZAMFARA": [
@@ -10696,7 +11468,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7870943.01",
     "vat": "217393092.93",
-    "total": "497838102.84"
+    "total": "497838102.84",
+    "slug": "anka"
    },
    {
     "name": "BAKURA",
@@ -10709,7 +11482,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7621040.04",
     "vat": "238532851.96",
-    "total": "511374140.49"
+    "total": "511374140.49",
+    "slug": "bakura"
    },
    {
     "name": "BUKKUYUM",
@@ -10722,7 +11496,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8994075.56",
     "vat": "250247002.36",
-    "total": "570770162.02"
+    "total": "570770162.02",
+    "slug": "bukkuyum"
    },
    {
     "name": "BUNGUDU",
@@ -10735,7 +11510,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9926835.53",
     "vat": "272172663.03",
-    "total": "625733156.74"
+    "total": "625733156.74",
+    "slug": "bungudu"
    },
    {
     "name": "GUMMI",
@@ -10748,7 +11524,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8640252.41",
     "vat": "246886432.04",
-    "total": "555106465.06"
+    "total": "555106465.06",
+    "slug": "gummi"
    },
    {
     "name": "GUSAU",
@@ -10761,7 +11538,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11997488.30",
     "vat": "331503735.76",
-    "total": "758896680.03"
+    "total": "758896680.03",
+    "slug": "gusau"
    },
    {
     "name": "KAURA NAMODA",
@@ -10774,7 +11552,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9111571.86",
     "vat": "283281399.15",
-    "total": "609364199.32"
+    "total": "609364199.32",
+    "slug": "kaura-namoda"
    },
    {
     "name": "KIYAWA",
@@ -10787,7 +11566,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8266676.58",
     "vat": "234607607.29",
-    "total": "529434473.77"
+    "total": "529434473.77",
+    "slug": "kiyawa"
    },
    {
     "name": "MARADUN",
@@ -10800,7 +11580,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8936511.15",
     "vat": "249877026.97",
-    "total": "568406722.45"
+    "total": "568406722.45",
+    "slug": "maradun"
    },
    {
     "name": "MARU",
@@ -10813,7 +11594,8 @@
     "ecology_transfer": "0",
     "ecology_net": "11795465.92",
     "vat": "288271092.86",
-    "total": "706731357.44"
+    "total": "706731357.44",
+    "slug": "maru"
    },
    {
     "name": "SHINKAFI",
@@ -10826,7 +11608,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7364852.63",
     "vat": "214251855.01",
-    "total": "477176025.90"
+    "total": "477176025.90",
+    "slug": "shinkafi"
    },
    {
     "name": "TALATA MAFARA",
@@ -10839,7 +11622,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8506526.51",
     "vat": "251926340.08",
-    "total": "555787871.34"
+    "total": "555787871.34",
+    "slug": "talata-mafara"
    },
    {
     "name": "TSAFE",
@@ -10852,7 +11636,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9012385.20",
     "vat": "276005532.28",
-    "total": "598346908.17"
+    "total": "598346908.17",
+    "slug": "tsafe"
    },
    {
     "name": "ZURMI",
@@ -10865,7 +11650,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9953341.20",
     "vat": "289188688.67",
-    "total": "644445047.79"
+    "total": "644445047.79",
+    "slug": "zurmi"
    }
   ],
   "FCT ABUJA": [
@@ -10880,7 +11666,8 @@
     "ecology_transfer": "0",
     "ecology_net": "6574886.18",
     "vat": "515048394.19",
-    "total": "759961578.19"
+    "total": "759961578.19",
+    "slug": "abaji"
    },
    {
     "name": "ABUJA MUNICIPAL",
@@ -10893,7 +11680,8 @@
     "ecology_transfer": "0",
     "ecology_net": "16784128.20",
     "vat": "856185126.90",
-    "total": "1467370061.56"
+    "total": "1467370061.56",
+    "slug": "abuja-municipal"
    },
    {
     "name": "BWARI",
@@ -10906,7 +11694,8 @@
     "ecology_transfer": "0",
     "ecology_net": "9454040.43",
     "vat": "594999081.30",
-    "total": "942455525.60"
+    "total": "942455525.60",
+    "slug": "bwari"
    },
    {
     "name": "GWAGWALADA",
@@ -10919,7 +11708,8 @@
     "ecology_transfer": "0",
     "ecology_net": "8102237.98",
     "vat": "562101115.90",
-    "total": "861626376.21"
+    "total": "861626376.21",
+    "slug": "gwagwalada"
    },
    {
     "name": "KUJE",
@@ -10932,7 +11722,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7698503.77",
     "vat": "533487001.27",
-    "total": "817829257.73"
+    "total": "817829257.73",
+    "slug": "kuje"
    },
    {
     "name": "KWALI",
@@ -10945,7 +11736,8 @@
     "ecology_transfer": "0",
     "ecology_net": "7918973.15",
     "vat": "528025008.63",
-    "total": "819684466.92"
+    "total": "819684466.92",
+    "slug": "kwali"
    }
   ]
  }

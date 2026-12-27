@@ -13,6 +13,7 @@ This script never writes to the database.
 December 2024 revenue.
 """
 import argparse
+import difflib
 import json
 import re
 import sys
@@ -24,6 +25,7 @@ import pdfplumber
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "scripts" / "downloads"
 OUT_DIR = ROOT / "data" / "faac"
+COUNCILS = ROOT / "data" / "councils.json"
 INDEX_URL = "https://oagf.gov.ng/publications/faac-report/"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july",
           "august", "september", "october", "november", "december"]
@@ -84,6 +86,7 @@ HEADINGS = [  # (field, words the heading must contain, words it must not)
     ("ecology_transfer", ["TRANSFER", "ECOLOGY"], []),
     ("ecology_net", ["NETSHAREOFECOLOGY"], []),
     ("ecology", ["TOTALSHAREOFECOLOGY"], []),
+    ("ecology", ["TOTALECOLOGY"], []),
     ("vat_net", ["NETVAT"], []),
     ("vat_deduction", ["VATDEDUCTION"], []),
     ("vat", ["GROSSVAT"], []),
@@ -176,6 +179,45 @@ def read_fct(pdf):
                    total_net=total, total_gross=total - got.pop("deduction"))
         return got
     return None
+
+
+# ---------------------------------------------------------------- national totals
+
+TIERS = [("federal", "FGN"), ("states", "STATE"), ("councils", "LGC"), ("derivation", "13DERIVATIONFUND")]
+FEDERAL_ROWS = [("crf", "FGNCRF"), ("ecology", "SHAREOFDERIVATION"), ("stabilization", "STABILIZATION"),
+                ("natural_resources", "DEVELOPMENTOFNATURAL"), ("fct", "FCTABUJA")]
+
+
+def read_national(pdf):
+    """Table I (who got what, before deductions) and Table II (the federal share)."""
+    out, problems = {}, []
+    for table in pdf.pages[0].extract_tables():
+        head = next((r for r in table if any(squash(c) == "BENEFICIARIES" for c in r)), None)
+        if not head:
+            continue
+        name = next(i for i, c in enumerate(head) if squash(c) == "BENEFICIARIES")
+        last = next((i for i, c in enumerate(head) if squash(c).endswith("TOTAL")), None)
+        if last is None:
+            continue
+        rows = [(squash(r[name]), number(r[last])) for r in table
+                if number(r[last]) is not None and re.search("[A-Z]", squash(r[name]))]
+        federal = "deduction" in map_columns(head)
+        wanted = FEDERAL_ROWS if federal else TIERS
+        found = {}
+        for key, start in wanted:
+            found[key] = next((v for k, v in rows if k.startswith(start)), None)
+        printed = next((v for k, v in rows if k == "TOTAL"), None)
+        got = sum(v for k, v in rows if k != "TOTAL")
+        label = "Table II" if federal else "Table I"
+        if None in found.values():
+            problems.append(f"{label}: missing {[k for k, v in found.items() if v is None]}")
+        if not close(got, printed):
+            problems.append(f"{label}: rows add to {got}, report says {printed}")
+        out["federal_net" if federal else "shared"] = {**found, "total": printed}
+    for part in ("shared", "federal_net"):
+        if part not in out:
+            problems.append(f"{part} table not found")
+    return out, problems
 
 
 # ---------------------------------------------------------------- LGAs
@@ -272,6 +314,24 @@ LGA_COUNTS = dict(zip(STATES, [17, 21, 31, 21, 20, 8, 23, 27, 18, 25, 13, 18, 16
 LGA_COUNTS[FCT] = 6
 
 
+def give_slugs(state, rows, known, problems):
+    """Match each council to its permanent page address, allowing small spelling changes."""
+    left = {squash(c["name"]): c["slug"] for c in known[state]}
+    waiting = []
+    for row in rows:
+        slug = left.pop(squash(row["name"]), None)
+        if slug:
+            row["slug"] = slug
+        else:
+            waiting.append(row)
+    for row in waiting:
+        close_names = difflib.get_close_matches(squash(row["name"]), list(left), n=1, cutoff=0.75)
+        if close_names:
+            row["slug"] = left.pop(close_names[0])
+        else:
+            problems.append(f"{state}: {row['name']} does not match a known council")
+
+
 def read_report(path):
     name = path.stem.lower()
     month = next(i for i, m in enumerate(MONTHS, 1) if m in name)
@@ -283,8 +343,11 @@ def read_report(path):
         said = re.search(r"Shared\s+in\s+([A-Za-z]+)\W+(20\d\d)?", cover, re.I)
         if not said or said.group(1).lower() != MONTHS[month - 1]:
             problems.append(f"cover page month does not match the file name: {said.group(0) if said else 'not found'}")
+        elif said.group(2) and int(said.group(2)) != year:
+            problems.append(f"cover page year does not match the file name: {said.group(0)}")
         states, total = read_states(pdf)
         fct = read_fct(pdf)
+        national, national_problems = read_national(pdf)
         fields = lga_fields(pdf)
         lgas, lga_problems = read_lgas(pdf, len(fields))
 
@@ -336,13 +399,22 @@ def read_report(path):
                 lga_problems.append(f"{state}, {name}: parts add to {parts}, total is {values['total']}")
         out_lgas[state] = [{"name": n, **dict(zip(fields, f))} for n, f in rows]
 
+    known = json.loads(COUNCILS.read_text())
+    for state, rows in out_lgas.items():
+        give_slugs(state, rows, known, lga_problems)
+
     if fct:
         states[FCT] = fct
-    return key, {"month": key, "source": path.name, "states": states, "lgas": out_lgas}, {
+    return key, {"month": key, "source": path.name, "url": REPORT_URL.get(path.name), "national": national, "states": states, "lgas": out_lgas}, {
+        "national_ok": not (problems or national_problems),
         "states_ok": not (problems or state_problems),
         "lgas_ok": not (problems or lga_problems),
         "state_count": len(states), "lga_count": sum(map(len, out_lgas.values())),
-        "notes": notes, "problems": problems + state_problems + lga_problems}
+        "notes": notes, "problems": problems + national_problems + state_problems + lga_problems}
+
+
+URLS = ROOT / "data" / "report-urls.json"
+REPORT_URL = json.loads(URLS.read_text()) if URLS.exists() else {}
 
 
 def download(year):
@@ -364,7 +436,9 @@ def download(year):
                     data.raise_for_status()
                     target.write_bytes(data.content)
                     print("downloaded", file)
+                REPORT_URL[file] = a["href"]
                 found += 1
+    URLS.write_text(json.dumps(dict(sorted(REPORT_URL.items())), indent=1) + "\n")
     if not found:
         sys.exit(f"No reports found for {year}")
 
@@ -376,12 +450,19 @@ def main():
     if options.download:
         download(options.download)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    checks = {}
-    for path in PDF_DIR.glob("Disbursement-*.pdf"):
-        key, data, check = read_report(path)
+    saved = OUT_DIR / "checks.json"
+    checks = json.loads(saved.read_text()) if saved.exists() else {}
+    for path in sorted(PDF_DIR.glob("Disbursement-*.pdf")):
+        if options.download and str(options.download) not in path.name:
+            continue
+        try:
+            key, data, check = read_report(path)
+        except Exception as error:  # a new layout must never stop the other months
+            print(path.name, "FAIL could not be read:", error)
+            continue
         (OUT_DIR / f"{key}.json").write_text(json.dumps(data, indent=1, default=str) + "\n")
         checks[key] = check
-        print(key, "states", "PASS" if check["states_ok"] else "FAIL", check["state_count"],
+        print(key, "national", "PASS" if check["national_ok"] else "FAIL", "| states", "PASS" if check["states_ok"] else "FAIL", check["state_count"],
               "| LGAs", "PASS" if check["lgas_ok"] else "FAIL", check["lga_count"], flush=True)
         for p in check["problems"][:6]:
             print("    ", p)
