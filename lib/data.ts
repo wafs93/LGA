@@ -100,6 +100,12 @@ const caps = (s: string) => s.toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCa
 
 const lgaKeys = keys.filter(k => k.startsWith(latest.lgas.slice(0, 4)) && checks[k].lgas_ok)
 
+/** Names people use, where the report has an old or misspelt one. Links do not change. */
+const COMMON: Record<string, string> = {
+  'ogun/egbado-north': 'Yewa North (Egbado North)', 'ogun/egbado-south': 'Yewa South (Egbado South)',
+  'ogun/shagamu': 'Sagamu', 'ogun/odedah': 'Odeda', 'lagos/amowo-odofin': 'Amuwo-Odofin',
+}
+
 export const states: State[] = Object.keys(councils).sort().map(key => {
   const name = key === 'FCT ABUJA' ? 'FCT Abuja' : caps(key)
   const slug = slugify(name)
@@ -108,7 +114,7 @@ export const states: State[] = Object.keys(councils).sort().map(key => {
     net: build('states_ok', latest.states, r => num(r.states[key]?.total_net)),
     gross: build('states_ok', latest.states, r => num(r.states[key]?.total_gross)),
     lgas: councils[key].map(c => ({
-      ...c, unsure: lgaKeys.some(k => reports[k].lgas[key]?.some(l => l.slug === c.slug && l.unsure)), money: build('lgas_ok', latest.lgas, r => num(r.lgas[key]?.find(l => l.slug === c.slug)?.total)),
+      ...c, name: COMMON[`${slug}/${c.slug}`] ?? c.name, unsure: lgaKeys.some(k => reports[k].lgas[key]?.some(l => l.slug === c.slug && l.unsure)), money: build('lgas_ok', latest.lgas, r => num(r.lgas[key]?.find(l => l.slug === c.slug)?.total)),
     })).sort((a, b) => a.name.localeCompare(b.name)),
   }
 })
