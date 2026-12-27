@@ -23,7 +23,7 @@ export default function GlobalSearch({ onGo }: { onGo?: () => void }) {
       .catch(() => setFailed(true)).finally(() => { loading.current = false })
   }
   const k = slugify(q)
-  const found = k && places ? places.filter(p => slugify(`${p[0]} ${p[1]}`).includes(k))
+  const found = k && places ? places.filter(p => (slugify(`${p[0]} ${p[1]}`).includes(k) || slugify(p[0]).replace(/-/g, '').includes(k.replace(/-/g, ''))))
     .sort((a, b) => Number(slugify(b[0]).startsWith(k)) - Number(slugify(a[0]).startsWith(k))).slice(0, 7) : []
   const open = Boolean(k && (places || failed))
   const go = (href: string) => { setQ(''); onGo?.(); router.push(href) }

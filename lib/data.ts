@@ -108,6 +108,7 @@ const COMMON: Record<string, string> = {
   'oyo/ogbomosho-north': 'Ogbomoso North', 'oyo/ogbomosho-south': 'Ogbomoso South',
   'rivers/ahoada': 'Ahoada East', 'rivers/akukutoru': 'Akuku-Toru', 'rivers/asaritoru': 'Asari-Toru', 'rivers/gonaka': 'Gokana',
   'rivers/obua-odual': 'Abua/Odual', 'rivers/omumma': 'Omuma', 'fct-abuja/abuja-municipal': 'Abuja Municipal (AMAC)',
+  'edo/orhionwon': 'Orhionmwon', 'edo/uhunmwode': 'Uhunmwonde', 'katsina/maiadua': 'Mai’Adua', 'katsina/dutsinma': 'Dutsin-Ma',
 }
 
 export const states: State[] = Object.keys(councils).sort().map(key => {

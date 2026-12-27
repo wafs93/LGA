@@ -14,7 +14,7 @@ export default function Directory({ items, zones, what, month, year, totalName, 
   const [zone, setZone] = useState('')
   const [table, setTable] = useState(!views)
   const k = slugify(q)
-  const shown = items.filter(i => slugify(`${i.name} ${i.also ?? ''}`).includes(k) && (!zone || i.zone === zone))
+  const shown = items.filter(i => (slugify(`${i.name} ${i.also ?? ''}`).includes(k) || slugify(i.name).replace(/-/g, '').includes(k.replace(/-/g, ''))) && (!zone || i.zone === zone))
     .sort((a, b) => (sort === 'name' ? a.name.localeCompare(b.name) : b[sort] - a[sort]))
   return (
     <div className="directory">
