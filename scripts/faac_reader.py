@@ -76,6 +76,11 @@ HEADINGS = [  # (field, words the heading must contain, words it must not)
     ("fx_derivation", ["13%", "EXCHANGEGAIN"], []),
     ("aug_derivation", ["13%", "AUGMENTATION"], []),
     ("solid_derivation", ["13%", "SOLIDMINERAL"], []),
+    # April 2026 words its two extra shares differently, and spells "Soild".
+    ("solid_derivation", ["13%", "SOILDMINERAL"], []),
+    ("aug", ["BILLIONFROMNONOIL"], ["TOTAL", "13%"]),
+    ("solid", ["STATESHAREOFALLOCATION"], []),
+    ("solid_total", ["TOTALSHAREOFALLOCATIONTOSTATE"], []),
     ("fx_total", ["TOTALEXCHANGEGAIN"], []),
     ("aug_total", ["TOTALAUGMENTATION"], []),
     ("solid_total", ["TOTALSOLIDMINERAL"], []),
@@ -260,7 +265,7 @@ def split_blocks(row):
             figures = []
             while j < len(row):
                 value = number(row[j])
-                if value is None and row[j] == "" and figures and j + 1 < len(row) \
+                if value is None and row[j] in ("", None) and figures and j + 1 < len(row) \
                         and number(row[j + 1]) is not None and "." in row[j + 1]:
                     value = Decimal(0)  # a cell left blank instead of "-"
                 if value is None:
@@ -280,13 +285,26 @@ def split_blocks(row):
     return blocks
 
 
+def unstack(content):
+    """August 2026 prints Osun's allocations as one tall cell. Give each row its own line."""
+    for i, row in enumerate(content):
+        for c, cell in enumerate(row):
+            lines = str(cell or "").split("\n")
+            below = content[i + 1:i + len(lines)]
+            if len(lines) > 5 and all(number(x) is not None for x in lines) \
+                    and len(below) == len(lines) - 1 and all(r[c] is None for r in below):
+                for r, line in zip(content[i:], lines):
+                    r[c] = line
+    return content
+
+
 def read_lgas(pdf, start, width):
     left, right = [], []
     for page in pdf.pages[start:]:
         for table in page.find_tables():
             # Left names start near x=26-74, right names from x=326.
             middle = page.width * 0.3
-            content = table.extract()
+            content = unstack(table.extract())
             named = {STATE_KEYS[squash(c)] for r in content for c in r[:4] if squash(c) in STATE_KEYS}
             if len(named) > 25:
                 continue  # the state-by-state summary at the end, not councils
@@ -424,6 +442,13 @@ def read_report(path):
         rows, report_total = block["rows"], block["total"]
         if len(rows) != want:
             lga_problems.append(f"{state}: {len(rows)} councils, expected {want}")
+        added = [f for f in fields if f not in ("ecology", "ecology_transfer", "total")]
+        t = len(fields) - 1
+        parts_of = [sum(dict(zip(fields, f))[a] for a in added) for _, f in rows]
+        if not close(sum(f[t] for _, f in rows), report_total[t]) and close(sum(parts_of), report_total[t]):
+            # May 2026: the total beside each Kano council leaves out its VAT.
+            notes.append(f"{state}: the total printed beside each council does not add up, but the parts add to the state total. Totals are the sum of the parts")
+            rows = [(n, f[:t] + [p]) for (n, f), p in zip(rows, parts_of)]
         for i, field in enumerate(fields):
             got = sum(f[i] for _, f in rows)
             again = summary.get(state)
@@ -431,7 +456,6 @@ def read_report(path):
                 notes.append(f"{state} {field}: the report prints two totals, {report_total[i]} and {again[i]}. The councils add to the second")
             elif not close(got, report_total[i]):
                 lga_problems.append(f"{state} {field}: rows add to {got}, report says {report_total[i]}")
-        added = [f for f in fields if f not in ("ecology", "ecology_transfer", "total")]
         for name, figures in rows:
             values = dict(zip(fields, figures))
             parts = sum(values[f] for f in added)

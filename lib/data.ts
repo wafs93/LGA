@@ -143,5 +143,6 @@ export const federalSplit = (() => {
 
 export const reportUrl = (key: string) => reports[key]?.url || null
 
-/** From February 2026 the reports list Abuja's VAT with the states. */
-export const abujaNote = latest.national >= '2026-02' ? "Abuja (FCT) is in the federal share, except its VAT, which the report lists with the states." : 'The federal share includes Abuja (FCT).'
+/** Some months the report lists Abuja's VAT with the states instead of the federal share. */
+export const abujaNote = Number(reports[latest.national].national.federal_net.fct) + 1e9 < Number(reports[latest.national].states['FCT ABUJA']?.total_net ?? 0)
+  ? 'Abuja (FCT) is in the federal share, except its VAT, which the report lists with the states.' : 'The federal share includes Abuja (FCT).'

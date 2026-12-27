@@ -131,5 +131,54 @@
    "KANO statutory: the report prints two totals, 9219277360.87 and 9219277410.86. The councils add to the second"
   ],
   "problems": []
+ },
+ "2026-04": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [
+   "FCT includes 226680028.22 listed in the states table"
+  ],
+  "problems": []
+ },
+ "2026-05": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [
+   "KANO: the total printed beside each council does not add up, but the parts add to the state total. Totals are the sum of the parts"
+  ],
+  "problems": []
+ },
+ "2026-06": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2026-07": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
+ },
+ "2026-08": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [],
+  "problems": []
  }
 }
