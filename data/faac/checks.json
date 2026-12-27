@@ -132,6 +132,18 @@
   ],
   "problems": []
  },
+ "2026-03": {
+  "national_ok": true,
+  "states_ok": true,
+  "lgas_ok": true,
+  "state_count": 37,
+  "lga_count": 774,
+  "notes": [
+   "FCT includes 9365285011.89 listed in the states table",
+   "KANO statutory: the report prints two totals, 13304073925.00 and 13304073895.00. The councils add to the second"
+  ],
+  "problems": []
+ },
  "2026-04": {
   "national_ok": true,
   "states_ok": true,
