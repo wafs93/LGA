@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div><p className="wordmark">Naija<span>Track</span></p><p>An independent site that shows public money in plain numbers. It supports no party and no candidate.</p></div>
           <div><h2>Explore</h2><Link href="/states">All states</Link><Link href="/federal">Federal Government</Link><Link href="/about">How we check the figures</Link></div>
           <div><h2>Sources</h2><a href={REPORTS}>Official monthly reports (OAGF)</a><a href="https://github.com/wafs93/LGA">Our code and data</a><p>Figures run to {period(latest.states)}.</p></div>
+          <p className="credit">Designed by <a href="https://wafstech.com" target="_blank" rel="noopener">Wafs Tech</a></p>
         </div></footer>
       </body>
     </html>
