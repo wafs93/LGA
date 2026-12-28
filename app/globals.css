@@ -70,7 +70,7 @@ dialog > div { padding: 12px 16px 16px; } .bar { display: flex; justify-content:
 .footer .wrap { display: grid; gap: 28px 48px; grid-template-columns: minmax(0, 1fr); } @media (min-width: 760px) { .footer .wrap { grid-template-columns: 1.4fr 1fr 1fr; } }
 .footer .wordmark { color: var(--white); margin-bottom: 8px; } .footer .wordmark span { color: var(--gold); }
 .footer h2 { font-size: 15px; color: var(--white); letter-spacing: 0; margin-bottom: 4px; } .footer a { display: block; color: #E8F0EC; padding: 7px 0; } .footer div > p:last-child { max-width: 38em; }
-.footer .credit { grid-column: 1 / -1; max-width: none; border-top: 1px solid rgba(255, 255, 255, .15); padding-top: 16px; } .footer .credit a { display: inline-block; text-decoration: underline; }
+.footer .wrap > p.credit:last-child { grid-column: 1 / -1; max-width: none; border-top: 1px solid rgba(255, 255, 255, .15); padding-top: 16px; } .footer .credit a { display: inline-block; text-decoration: underline; }
 
 /* Homepage */
 .hero { background: var(--forest); color: var(--white); }
